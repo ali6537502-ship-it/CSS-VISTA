@@ -1,0 +1,35 @@
+name: Current Affairs and Vistagram freshness
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/check-publishing-freshness.mjs'
+      - 'tests/publishingFreshness.test.mjs'
+      - '.github/workflows/publishing-freshness.yml'
+  schedule:
+    # 01:30 in Asia/Karachi, after both previous-day publication windows.
+    - cron: '30 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/publishingFreshness.test.mjs
+      - if: github.event_name != 'pull_request'
+        run: node scripts/check-publishing-freshness.mjs
+      - if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: publishing-freshness
+          path: test-artifacts/publishing-freshness.json
+          retention-days: 14
