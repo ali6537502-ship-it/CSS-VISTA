@@ -115,6 +115,7 @@ async function check(width,height,exam) {
       await page.reload()
       await agenda.getByText('Test PMS-only manual revision',{exact:true}).waitFor()
       await page.getByRole('button',{name:'CSS preparation',exact:true}).click()
+      await page.getByRole('heading',{name:'CSS Vista',exact:true,level:1}).waitFor()
       assert.equal(await agenda.getByText('Test PMS-only manual revision',{exact:true}).count(),0,'PMS manual task stays outside the CSS agenda')
       await page.goto(origin+path)
       await page.locator('.vg-hero h2').waitFor()
