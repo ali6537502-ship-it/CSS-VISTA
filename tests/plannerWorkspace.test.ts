@@ -21,6 +21,16 @@ test('calendar uses valid local date keys and Monday-to-Sunday weeks across year
   assert.equal(shiftDay('2026-12-31', 1), '2027-01-01')
   assert.deepEqual(weekDays('2027-01-03'), ['2026-12-28','2026-12-29','2026-12-30','2026-12-31','2027-01-01','2027-01-02','2027-01-03'])
 })
+test('legacy PMS links keep the exam when moving to the daily agenda or another planner view', () => {
+  const legacy = new URLSearchParams('view=pms&subject=optional-punjabi')
+  for (const view of ['today', 'week', 'settings', 'syllabus'] as const) {
+    const next = new URL(plannerHref('/account/tasks', legacy, view), 'https://www.css-vista.com')
+    assert.equal(next.searchParams.get('exam'), 'pms-punjab')
+    assert.equal(next.searchParams.get('view'), view)
+    assert.equal(next.searchParams.get('subject'), 'optional-punjabi')
+  }
+  assert.equal(legacy.get('exam'), null)
+})
 function task(id: string, time: string | undefined, minutes: number, status: StudyScheduleTask['status'] = 'in-progress'): StudyScheduleTask {
   return { id, time, minutes, status, date:'2026-10-25', subject:'Political Science', paper:'Paper I', topic:id, section:'Theory', syllabusItemId:`political-science:0:${id}`, createdAt:'2026-10-24T12:00:00Z' }
 }

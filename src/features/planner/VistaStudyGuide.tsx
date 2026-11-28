@@ -140,6 +140,7 @@ export default function VistaStudyGuide({ exam, mode = 'syllabus' }: { exam: Vis
   const activeTasks = snapshot.activeTasks.filter(t=>taskExam(t)===exam)
   const today = dayKey()
   const todayRows = activeTasks.filter(t=>t.date===today)
+  const todayIsRestDay = prefs.restDays.includes(new Date(`${today}T12:00:00`).getDay())
   const nextPmsSession = exam==='pms-punjab' ? activeTasks.filter(t=>t.date>today && t.status!=='completed').sort((a,b)=>a.date.localeCompare(b.date))[0] : undefined
   const revisions = activeTasks.filter(t=>t.activity==='revision' && t.status!=='completed' && t.date>=today).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,6)
   const hasStatus = (u:VistaUnit) =>
@@ -340,7 +341,7 @@ export default function VistaStudyGuide({ exam, mode = 'syllabus' }: { exam: Vis
       <div className="vg-section-head"><div><p className="pl-kicker">YOUR PMS DAILY PLAN</p><h3>Today's PMS tasks</h3><p>{readableDay(today)} · {todayRows.filter(task=>task.status==='completed').length} of {todayRows.length} scheduled tasks completed</p></div><Link className="pl-secondary" to={todayLink}>Open PMS Today</Link></div>
       {todayRows.length
         ? <div className="vg-today">{todayRows.slice(0,4).map(task=><PlannerTask key={task.id} task={task} refresh={refresh}/>)}</div>
-        : <p className="pl-note">No PMS task is scheduled for today. {nextPmsSession ? 'Your next saved PMS session is '+readableDay(nextPmsSession.date,true)+'. Existing sessions have not been moved.' : 'Generate a schedule or review your chosen rest days and start date.'} <Link className="underline" to={weekLink}>Review my PMS week</Link>.</p>}
+        : <p className="pl-note">{todayIsRestDay ? 'Your saved PMS routine reserves today for rest.' : 'No PMS task is scheduled for today.'} {nextPmsSession ? 'Your next saved PMS session is '+readableDay(nextPmsSession.date,true)+'.' : !todayIsRestDay && 'Generate a schedule or review your start date.'} <Link className="underline" to={weekLink}>Review my PMS week</Link>.</p>}
       {todayRows.length>4&&<p className="pl-muted mt-2">{todayRows.length-4} more PMS tasks are available in Today.</p>}
     </section>}
     {syncError && <p className="pl-warning" role="alert">Account sync needs attention. <Link to="/account/settings">Review account settings</Link>.</p>}

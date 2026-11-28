@@ -3,10 +3,15 @@ import type { ReviewSchedule } from '../../lib/progress.ts'
 
 export const plannerViews = ['today', 'week', 'syllabus', 'revision', 'goals', 'pms', 'settings'] as const
 export type PlannerView = typeof plannerViews[number]
+export function plannerViewParams(params: URLSearchParams, view: PlannerView) {
+  const next = new URLSearchParams(params)
+  if (params.get('view') === 'pms' || view === 'pms') next.set('exam', 'pms-punjab')
+  next.set('view', view)
+  return next
+}
 export function plannerHref(path: string, params: URLSearchParams, view: PlannerView, hash = '') {
   const destination = ['/account/tasks', '/account/plan', '/study-planner'].includes(path) ? path : '/study-planner'
-  const next = new URLSearchParams(params); next.set('view', view)
-  return `${destination}?${next.toString()}${hash}`
+  return `${destination}?${plannerViewParams(params, view).toString()}${hash}`
 }
 export function plannerView(path: string, params: URLSearchParams, hash = ''): PlannerView {
   const requested = params.get('view')
