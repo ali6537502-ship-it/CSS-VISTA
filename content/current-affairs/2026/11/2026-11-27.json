@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "published_at": "2026-11-27T21:30:00+05:00",
+  "edition": "CSS VISTA — Daily Current Affairs | 27 November 2026 | Archive edition",
+  "archive_backfill": {
+    "prepared_on": "2026-11-28",
+    "note": "Retrospective coverage. The timestamp is the edition’s place in the daily archive."
+  },
+  "stories": [
+    {
+      "id": "ca-2026-11-27-measles-mortality",
+      "category": "Global — Public Health",
+      "headline": "WHO estimates a historic low in global measles deaths for 2025",
+      "summary": "WHO reported an estimated 72,000 measles deaths globally in 2025, a 91% decline from 2000. Its release warned that remaining immunity gaps continue to threaten progress.",
+      "why_it_matters": "A global decline in mortality can coexist with local outbreaks. Effective monitoring includes district-level coverage, access to a second vaccine dose and surveillance of the communities most likely to miss services.",
+      "quick_gk": [
+        "WHO estimated 72,000 measles deaths globally in 2025."
+      ],
+      "question_angles": [
+        "What explains persistent local measles outbreaks when global mortality is falling?"
+      ],
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "Historic low in measles deaths, but immunization gaps threaten progress",
+          "url": "https://www.who.int/tokelau/news/detail-global/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-27-customs-enforcement",
+      "category": "Pakistan — Governance and Security",
+      "headline": "Pakistan Customs reports seizures in Gadani and Hyderabad",
+      "summary": "Pakistan Customs reported enforcement operations involving its Gadani and Hyderabad jurisdictions and said officers recovered narcotics and other contraband. The source is the agency’s public account of the operations.",
+      "why_it_matters": "Seizures indicate enforcement activity. Evaluating outcomes also requires information on completed investigations, prosecution, revenue protection and the effect on legitimate trade.",
+      "quick_gk": [
+        "Pakistan Customs reported anti-smuggling operations in Gadani and Hyderabad on 27 November 2026."
+      ],
+      "question_angles": [
+        "Which measures would help determine whether customs enforcement reduces illicit trade over time?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Pakistan Customs disrupts multiple smuggling attempts in Gadani and Hyderabad",
+          "url": "https://pid.gov.pk/site/press_detail/35005"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-27-child-marriage-prevention",
+      "category": "Pakistan — Social Policy",
+      "headline": "Pakistan’s First Lady calls for action on child, early and forced marriage",
+      "summary": "In a message dated 27 November 2026, First Lady Bibi Aseefa Bhutto Zardari emphasized girls’ access to education and the ability to make their own choices as adults. The message addressed prevention of child, early and forced marriage.",
+      "why_it_matters": "Marriage law and its enforcement should be examined alongside school retention, protected reporting channels, birth registration and support for girls at risk. The statement identifies a public-policy concern without itself changing the law.",
+      "quick_gk": [
+        "Pakistan’s First Lady issued a message for the International Day for the Elimination of Child, Early and Forced Marriage on 27 November 2026."
+      ],
+      "question_angles": [
+        "How can birth registration and school retention strengthen child-protection policy?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Message from First Lady Bibi Asifa Bhutto Zardari on the International Day for the Elimination of Child, Early and Forced Marriage (27 November 2026)",
+          "url": "https://pid.gov.pk/site/press_detail/35011"
+        }
+      ]
+    }
+  ]
+}

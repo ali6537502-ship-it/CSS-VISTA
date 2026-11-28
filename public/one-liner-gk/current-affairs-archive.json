@@ -1,7 +1,7 @@
 {
   "slug": "current-affairs-archive",
   "name": "Current Affairs Archive",
-  "count": 818,
+  "count": 830,
   "notes": [
     {
       "id": "current-affairs-archive-1",
@@ -5666,6 +5666,78 @@
       "id": "ca-gk-2026-11-23-australia-ai-foreign-policy",
       "text": "Australia's foreign minister identified in Reuters' 23 November 2026 AI foreign-policy report was Penny Wong.",
       "subcategory": "Current Affairs 2026 — 2026-11-23",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-24-miga-trade-facility",
+      "text": "Pakistan’s Finance Division announced financing partners for a US$500 million facility backed by MIGA on 24 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-24",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-24-who-cuba-immunization",
+      "text": "WHO announced US$2 million in support of Cuba’s national immunization activities on 24 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-24",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-25-shenzhou-24-pakistan",
+      "text": "The Shenzhou-24 mission carried Pakistan’s first astronaut, Muhammad Zeeshan Ali, toward China’s Tiangong space station.",
+      "subcategory": "Current Affairs 2026 — 2026-11-25",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-25-violence-against-women-cedaw",
+      "text": "The International Day for the Elimination of Violence against Women falls on 25 November each year.",
+      "subcategory": "Current Affairs 2026 — 2026-11-25",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-26-unctad-maritime-trade",
+      "text": "UNCTAD released its 2026 Review of Maritime Transport on 26 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-26",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-26-iran-eco-summit-invitation",
+      "text": "Iran reiterated its invitation to Pakistan for the 18th Economic Cooperation Organization summit in Tehran on 26 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-26",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-26-foodag-export-linkages",
+      "text": "FoodAg Pakistan 2026 was held in Karachi from 23 to 26 November by the Trade Development Authority of Pakistan.",
+      "subcategory": "Current Affairs 2026 — 2026-11-26",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-27-measles-mortality",
+      "text": "WHO estimated 72,000 measles deaths globally in 2025.",
+      "subcategory": "Current Affairs 2026 — 2026-11-27",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-27-customs-enforcement",
+      "text": "Pakistan Customs reported anti-smuggling operations in Gadani and Hyderabad on 27 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-27",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-27-child-marriage-prevention",
+      "text": "Pakistan’s First Lady issued a message for the International Day for the Elimination of Child, Early and Forced Marriage on 27 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-27",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-28-cpec-export-research",
+      "text": "Pakistani and Chinese officials discussed CPEC special economic zones and export research in Beijing on 28 November 2026.",
+      "subcategory": "Current Affairs 2026 — 2026-11-28",
+      "timeSensitive": true
+    },
+    {
+      "id": "ca-gk-2026-11-28-southeast-asia-immunity-gaps",
+      "text": "WHO reported that its South-East Asia Region accounted for 47% of estimated global measles cases in 2025.",
+      "subcategory": "Current Affairs 2026 — 2026-11-28",
       "timeSensitive": true
     }
   ]

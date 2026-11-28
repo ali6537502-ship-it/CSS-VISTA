@@ -3,10 +3,10 @@
 ## Push once, available in every account
 
 1. Produce a verified, sourced edition matching the schema below.
-2. Add it at `content/current-affairs/YYYY/MM/YYYY-MM-DD.json` in this private repository.
+2. Add it at `content/current-affairs/YYYY/MM/YYYY-MM-DD.json` in this repository. Edition sources are visible in public Git history. Keep student data, private editorial drafts and credentials outside Git.
 3. Push through the existing main/Hostinger production workflow.
 4. The build validates the edition and packages it as guarded server-only PHP. It does **not** emit public JSON.
-5. After deployment, the next authenticated briefing/admin request imports changed editions into MySQL **before returning the briefing**. All accounts read the same published edition with their own bookmarks and reading history.
+5. After deployment, the next public or authenticated briefing request imports changed editions into MySQL **before returning the briefing**. All accounts read the same published edition with their own bookmarks and reading history.
 
 No per-student inserts, daily page editing, manual import command, new hosting service or additional publishing credential is needed. Existing open dashboards refresh when the tab regains focus and periodically while visible.
 
@@ -16,7 +16,7 @@ A Git push must successfully reach Hostinger production. GitHub CI success alone
 
 - Source example: `content/current-affairs/2026/09/2026-09-12.json`.
 - Runtime content: existing Hostinger MySQL, in `current_affairs_days` and `current_affairs_items`.
-- Browser access: authenticated `/api/current-affairs.php`.
+- Browser access: `/api/daily-briefing.php` for published content and authenticated `/api/current-affairs.php` for the account experience.
 - Build packaging: `scripts/package-current-affairs.mjs`, automatically called by `npm run build` and `npm run build:hostinger`.
 - Guarded server release: `dist/api/_briefing_release/`. Direct retrieval is denied by both PHP guards and Apache rules.
 - The filename and enclosing year/month must match the dataset date.
@@ -96,11 +96,11 @@ A successful JSON response contains `ok`, `status` (published/unchanged), `date`
 
 ## Account and data protection
 
-Supabase Auth remains the login provider. The existing backend validates its session and issues a secure HttpOnly Hostinger cookie. Personal endpoints require that server session, scope all records to its user ID, enforce CSRF on writes and reject account mismatches during tab/account switching.
+The Hostinger PHP API authenticates native accounts and issues a secure HttpOnly session cookie. Personal endpoints scope records to the session’s user ID, enforce CSRF on writes and reject account mismatches during tab or account switching. See [the native accounts runbook](hostinger-native-accounts.md).
 
 MySQL has no Supabase-style RLS. Protection comes from prepared server queries and authenticated endpoints; browsers never connect to MySQL. Tables cover days/items, combined private bookmarks and reading history, preferences, ingestion runs, limited tokens and Git release bookkeeping. Existing student profiles are reused.
 
-Private responses use no-store headers. Account routes are noindex and absent from sitemaps. No protected stories are embedded in React bundles or static HTML. Self-service account deletion is not exposed: it requires coordinated removal from Supabase Auth and the existing Hostinger student records, including revocation of both sessions.
+Private responses use no-store headers. Account routes are noindex and absent from sitemaps. The public briefing endpoint returns only approved published fields. The current build packages the edition source behind a server-side guard and keeps personal reading records in the native database.
 
 ## Verification
 

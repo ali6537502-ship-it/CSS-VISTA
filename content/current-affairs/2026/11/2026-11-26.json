@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-26",
+  "published_at": "2026-11-26T21:30:00+05:00",
+  "edition": "CSS VISTA — Daily Current Affairs | 26 November 2026 | Archive edition",
+  "archive_backfill": {
+    "prepared_on": "2026-11-28",
+    "note": "Retrospective coverage. The timestamp is the edition’s place in the daily archive."
+  },
+  "stories": [
+    {
+      "id": "ca-2026-11-26-unctad-maritime-trade",
+      "category": "Global — Trade and Environment",
+      "headline": "UNCTAD projects flat maritime trade volume as voyages grow longer",
+      "summary": "UN Trade and Development’s 2026 Review of Maritime Transport projected little change in worldwide seaborne trade volumes for 2026 amid route disruptions and trade uncertainty. Transport demand measured in ton-miles was forecast to rise as vessels travelled farther.",
+      "why_it_matters": "A ton-mile measures both cargo weight and distance. Longer journeys can raise fuel demand, transport costs and emissions even when the weight of cargo carried remains level. Trade-dependent economies face different impacts depending on their routes and alternatives.",
+      "quick_gk": [
+        "UNCTAD released its 2026 Review of Maritime Transport on 26 November 2026."
+      ],
+      "question_angles": [
+        "Why may seaborne volumes and transport demand move in different directions during a shipping disruption?"
+      ],
+      "sources": [
+        {
+          "publisher": "UN Trade and Development (UNCTAD)",
+          "title": "Review of maritime transport 2026: Shipping at a crossroads – navigating risks, sustainability and resilience",
+          "url": "https://unctad.org/publication/review-maritime-transport-2026"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-26-iran-eco-summit-invitation",
+      "category": "Pakistan — Foreign Relations",
+      "headline": "Iran reiterates invitation to Pakistan for December ECO summit",
+      "summary": "Pakistan’s Foreign Ministry reported that Senator Mohammad Ishaq Dar spoke with Iran’s Foreign Minister Seyyed Abbas Araghchi. Iran reiterated an invitation to the 18th Economic Cooperation Organization summit, scheduled for 3–4 December in Tehran as of the date of the call.",
+      "why_it_matters": "A summit invitation shows diplomatic engagement. The significance for commerce and connectivity depends on decisions actually taken and on whether members implement them.",
+      "quick_gk": [
+        "Iran reiterated its invitation to Pakistan for the 18th Economic Cooperation Organization summit in Tehran on 26 November 2026."
+      ],
+      "question_angles": [
+        "Which practical barriers can limit the effect of regional cooperation declarations on cross-border trade?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Islamabad: November 26, 2026",
+          "url": "https://pid.gov.pk/site/press_detail/35002"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-26-foodag-export-linkages",
+      "category": "Pakistan — Agriculture and Trade",
+      "headline": "FoodAg meetings examine export opportunities for Pakistani producers",
+      "summary": "The government reported diplomatic and business engagement at FoodAg Pakistan 2026 in Karachi, where the programme brought Pakistani producers and overseas buyers together to discuss agricultural and food exports.",
+      "why_it_matters": "Trade exhibitions can lower the cost of finding buyers. Export growth also depends on consistently meeting food safety and traceability requirements and on reliable cold storage and logistics.",
+      "quick_gk": [
+        "FoodAg Pakistan 2026 was held in Karachi from 23 to 26 November by the Trade Development Authority of Pakistan."
+      ],
+      "question_angles": [
+        "How can contracting, certification and cold-chain investment turn a trade exhibition into sustained agri-food exports?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Karachi: November 26, 2026",
+          "url": "https://pid.gov.pk/site/press_detail/34980"
+        },
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Islamabad: November 23, 2026",
+          "url": "https://pid.gov.pk/site/press_detail/34930"
+        }
+      ]
+    }
+  ]
+}

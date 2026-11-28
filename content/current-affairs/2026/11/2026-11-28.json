@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-28",
+  "published_at": "2026-11-28T21:30:00+05:00",
+  "edition": "CSS VISTA — Daily Current Affairs | 28 November 2026 | Archive edition",
+  "archive_backfill": {
+    "prepared_on": "2026-11-28",
+    "note": "Retrospective coverage. The timestamp is the edition’s place in the daily archive."
+  },
+  "stories": [
+    {
+      "id": "ca-2026-11-28-cpec-export-research",
+      "category": "Pakistan — Economy and Foreign Relations",
+      "headline": "Pakistan and China discuss CPEC industrial zones and export research",
+      "summary": "Separate meetings in Beijing on 28 November covered proposals to accelerate CPEC special economic zones and research cooperation to strengthen Pakistan’s exports. Planning Minister Ahsan Iqbal met China’s Vice Minister of Commerce Yan Dong and Development Research Center President Lu Hao.",
+      "why_it_matters": "Zone outcomes depend on the firms attracted, their local supply links, actual exports and the public cost of incentives. The meetings advanced discussions. The official statements did not announce that new zones had opened.",
+      "quick_gk": [
+        "Pakistani and Chinese officials discussed CPEC special economic zones and export research in Beijing on 28 November 2026."
+      ],
+      "question_angles": [
+        "Which outcomes should policy-makers track to evaluate an export-oriented special economic zone?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Beijing: November 28, 2026",
+          "url": "https://pid.gov.pk/site/press_detail/35019"
+        },
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Beijing: November 28, 2026",
+          "url": "https://pid.gov.pk/site/press_detail/35018"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-28-southeast-asia-immunity-gaps",
+      "category": "Global — Public Health",
+      "headline": "WHO South-East Asia urges attention to local measles immunity gaps",
+      "summary": "WHO’s South-East Asia office said the region accounted for 47% of estimated global measles cases in 2025 despite high reported vaccination coverage. It called for action focused on remaining gaps in immunity.",
+      "why_it_matters": "Coverage averages can mask neighbourhoods or age groups with many susceptible people. The WHO administrative region is the scope of the estimate and should be distinguished from a claim about any single country.",
+      "quick_gk": [
+        "WHO reported that its South-East Asia Region accounted for 47% of estimated global measles cases in 2025."
+      ],
+      "question_angles": [
+        "Why is district-level coverage more informative than a regional average for deciding where to target catch-up vaccination?"
+      ],
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "WHO urges action to close measles immunity gaps as South-East Asia countries account for 47% of global cases despite highest immunization coverage",
+          "url": "https://www.who.int/southeastasia/news/detail/28-11-2026-who-urges-action-to-close-measles-immunity-gaps-as-south-east-asia-countries-account-for-47--of-global-cases-despite-highest-immunization-coverage_"
+        }
+      ]
+    }
+  ]
+}

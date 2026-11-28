@@ -1663,5 +1663,185 @@
     "s": "Current Affairs - November 2026",
     "d": "Intermediate",
     "sourceUrl": "https://www.reuters.com/world/asia-pacific/australia-treat-ai-key-foreign-policy-challenge-2026-11-23/"
+  },
+  {
+    "id": "current-affairs-20261124-miga-trade-facility",
+    "q": "Which institution backed the trade finance facility announced by Pakistan on 24 November 2026?",
+    "o": [
+      "Asian Development Bank",
+      "Multilateral Investment Guarantee Agency",
+      "Islamic Development Bank",
+      "International Monetary Fund"
+    ],
+    "a": 1,
+    "e": "Pakistan’s Finance Division announced financing partners for a US$500 million facility backed by MIGA on 24 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/34961"
+  },
+  {
+    "id": "current-affairs-20261124-who-cuba-immunization",
+    "q": "Which country was the focus of the immunization support announced by WHO on 24 November 2026?",
+    "o": [
+      "Cuba",
+      "Haiti",
+      "Honduras",
+      "Ecuador"
+    ],
+    "a": 0,
+    "e": "WHO announced US$2 million in support of Cuba’s national immunization activities on 24 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://www.who.int/philippines/news/detail-global/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba"
+  },
+  {
+    "id": "current-affairs-20261125-shenzhou-24-pakistan",
+    "q": "Which mission carried Pakistan’s first astronaut toward the Tiangong station?",
+    "o": [
+      "Shenzhou-21",
+      "Shenzhou-22",
+      "Shenzhou-24",
+      "Tianzhou-10"
+    ],
+    "a": 2,
+    "e": "The Shenzhou-24 mission carried Pakistan’s first astronaut, Muhammad Zeeshan Ali, toward China’s Tiangong space station.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/34968"
+  },
+  {
+    "id": "current-affairs-20261125-violence-against-women-cedaw",
+    "q": "On what date does the International Day for the Elimination of Violence against Women fall?",
+    "o": [
+      "8 March",
+      "11 October",
+      "10 December",
+      "25 November"
+    ],
+    "a": 3,
+    "e": "The International Day for the Elimination of Violence against Women falls on 25 November each year.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/34954"
+  },
+  {
+    "id": "current-affairs-20261126-unctad-maritime-trade",
+    "q": "Which institution published the 2026 Review of Maritime Transport?",
+    "o": [
+      "UN Trade and Development",
+      "World Trade Organization",
+      "International Civil Aviation Organization",
+      "World Customs Organization"
+    ],
+    "a": 0,
+    "e": "UNCTAD released its 2026 Review of Maritime Transport on 26 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://unctad.org/publication/review-maritime-transport-2026"
+  },
+  {
+    "id": "current-affairs-20261126-iran-eco-summit-invitation",
+    "q": "Which city was named in Iran’s invitation to the 18th ECO summit?",
+    "o": [
+      "Dushanbe",
+      "Islamabad",
+      "Tehran",
+      "Ankara"
+    ],
+    "a": 2,
+    "e": "Iran reiterated its invitation to Pakistan for the 18th Economic Cooperation Organization summit in Tehran on 26 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/35002"
+  },
+  {
+    "id": "current-affairs-20261126-foodag-export-linkages",
+    "q": "Which institution organized FoodAg Pakistan 2026?",
+    "o": [
+      "Pakistan Bureau of Statistics",
+      "State Bank of Pakistan",
+      "Federal Board of Revenue",
+      "Trade Development Authority of Pakistan"
+    ],
+    "a": 3,
+    "e": "FoodAg Pakistan 2026 was held in Karachi from 23 to 26 November by the Trade Development Authority of Pakistan.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/34980"
+  },
+  {
+    "id": "current-affairs-20261127-measles-mortality",
+    "q": "How many global measles deaths did WHO estimate for 2025 in its 27 November 2026 release?",
+    "o": [
+      "27,000",
+      "72,000",
+      "172,000",
+      "720,000"
+    ],
+    "a": 1,
+    "e": "WHO estimated 72,000 measles deaths globally in 2025.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://www.who.int/tokelau/news/detail-global/27-11-2026-historic-low-in-measles-deaths--but-immunization-gaps-threaten-progress"
+  },
+  {
+    "id": "current-affairs-20261127-customs-enforcement",
+    "q": "Which agency reported anti-smuggling enforcement activity in Gadani and Hyderabad?",
+    "o": [
+      "Pakistan Customs",
+      "State Bank of Pakistan",
+      "Pakistan Railways",
+      "National Highway Authority"
+    ],
+    "a": 0,
+    "e": "Pakistan Customs reported anti-smuggling operations in Gadani and Hyderabad on 27 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/35005"
+  },
+  {
+    "id": "current-affairs-20261127-child-marriage-prevention",
+    "q": "When was the International Day for the Elimination of Child, Early and Forced Marriage marked in Pakistan’s November 2026 government message?",
+    "o": [
+      "25 October",
+      "5 December",
+      "27 November",
+      "29 November"
+    ],
+    "a": 2,
+    "e": "Pakistan’s First Lady issued a message for the International Day for the Elimination of Child, Early and Forced Marriage on 27 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/35011"
+  },
+  {
+    "id": "current-affairs-20261128-cpec-export-research",
+    "q": "Where did the 28 November 2026 meetings on CPEC industrial zones and export research take place?",
+    "o": [
+      "Shanghai",
+      "Lahore",
+      "Islamabad",
+      "Beijing"
+    ],
+    "a": 3,
+    "e": "Pakistani and Chinese officials discussed CPEC special economic zones and export research in Beijing on 28 November 2026.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://pid.gov.pk/site/press_detail/35019"
+  },
+  {
+    "id": "current-affairs-20261128-southeast-asia-immunity-gaps",
+    "q": "What share of estimated global 2025 measles cases did WHO attribute to its South-East Asia Region?",
+    "o": [
+      "37%",
+      "47%",
+      "57%",
+      "67%"
+    ],
+    "a": 1,
+    "e": "WHO reported that its South-East Asia Region accounted for 47% of estimated global measles cases in 2025.",
+    "s": "Current Affairs - November 2026",
+    "d": "Intermediate",
+    "sourceUrl": "https://www.who.int/southeastasia/news/detail/28-11-2026-who-urges-action-to-close-measles-immunity-gaps-as-south-east-asia-countries-account-for-47--of-global-cases-despite-highest-immunization-coverage_"
   }
 ]
