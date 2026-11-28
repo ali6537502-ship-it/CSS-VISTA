@@ -6,7 +6,7 @@ import { HostingerApiError } from '@/lib/hostingerApi'
 import { readDraft, useAutosavedDraft } from '@/hooks/useAutosavedDraft'
 import { learningRequest, saveIdentity, type SaveResult } from '@/features/learning/api'
 import { inputStyle, panelStyle, primaryStyle, secondaryStyle } from '@/features/handwriting/styles'
-import WritingAnalyzer from './WritingAnalyzer'
+import WritingAnalyzer from './PrecisWritingAnalyzer'
 import {
   blankScratch,
   draftKey,

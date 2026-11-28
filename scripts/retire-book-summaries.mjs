@@ -1,7 +1,8 @@
 /** Owner-requested public removal. Source files/history and personal records are retained. */
 import { readFile, writeFile, rm, readdir } from 'node:fs/promises'
 import { join } from 'node:path'
-const dist = new URL('../dist/', import.meta.url).pathname
+import { fileURLToPath } from 'node:url'
+const dist = fileURLToPath(new URL('../dist/', import.meta.url))
 for (const path of ['book-summaries', 'seo/book-summaries', 'seo/routes/book-summaries.html']) await rm(join(dist, path), { recursive: true, force: true })
 for (const name of await readdir(dist)) {
  if (!/^sitemap.*\.xml$/.test(name)) continue
