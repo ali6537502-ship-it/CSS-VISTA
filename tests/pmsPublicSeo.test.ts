@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
 import { pmsVistaSubjects } from '../src/data/pmsVistaPublic.generated.mjs'
 import { pmsVistaSubjectMeta } from '../src/data/pmsVistaMeta.mjs'
 import { CANONICAL_ORIGIN, findRouteDefinition } from '../src/data/routeRegistry.mjs'
@@ -68,6 +69,21 @@ test('PMS Vista hub and forty individual subject routes can be indexed; personal
   const planner=findRouteDefinition('/account/tasks')
   assert.equal(planner?.indexable,false)
   assert.equal(planner?.sitemap,false)
+})
+
+test('the checked PPSC sources, supplied PDFs and stable study records agree', () => {
+  const manifest = JSON.parse(readFileSync('content/pms-punjab/source-manifest.json', 'utf8'))
+  const catalogue = JSON.parse(readFileSync('public/pms-punjab/catalogue.json', 'utf8'))
+  assert.equal(manifest.documents.length, 40)
+  for (const document of manifest.documents) {
+    const subject = catalogue.subjects.find((entry: { id: string }) => entry.id === document.id)
+    assert.equal(subject.sourceUrl, document.sourceUrl)
+    assert.equal(createHash('sha256').update(readFileSync('public' + document.file)).digest('hex'), document.sha256)
+  }
+  const history = catalogue.subjects.find((entry: { id: string }) => entry.id === 'optional-history')
+  assert.match(history.topics.find((topic: { id: string }) => topic.id === 'pms-punjab:2026-10:optional-history:96b19c30f9e6:1').title, /Transformation From Old Regimes/)
+  const generalKnowledge = publicSubjects.find(subject => subject.id === 'compulsory-general-knowledge')!
+  assert.equal(generalKnowledge.readings.length, 31)
 })
 
 test('homepage, navigation and prerender use the same public PMS Vista destination',()=>{

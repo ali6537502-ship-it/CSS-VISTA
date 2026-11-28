@@ -5,7 +5,7 @@
  * These are preparation headings, not invented past-paper questions.
  */
 export const PMS_MENTAL_ID = 'compulsory-mental-ability-and-reasoning-test'
-export const PMS_MENTAL_SOURCE = 'https://www.ppsc.gop.pk/Misc_Uploading/Guidelines%20for%20Mental%20Ability%20and%20Reasoning%20Test_26110615291.pdf'
+export const PMS_MENTAL_SOURCE = 'https://www.ppsc.gop.pk/Forms/PMS/C/2%20Guidelines%20for%20Mental%20Ability%20and%20Reasoning%20Test.pdf'
 const categories = [
   {
     title: 'Logical and Analytical Reasoning',

@@ -162,23 +162,19 @@ Suggested Readings:
 
 16. Computers: Understanding Technology          Floyd Fuller and Brian Larson
 
-17. Pakistan Affairs                             Ikram Rabbani
-
-18. General Science and Ability                  Mian Shafiq Ahmad
-
-19. Environmental Science: Earth as a Living     Daniel B. Botkin and Edward A. Keller
+17. Environmental Science: Earth as a Living     Daniel B. Botkin and Edward A. Keller
     Planet
-20. Campbell Biology: Concepts and Connections Martha R. Taylor et al.
+18. Campbell Biology: Concepts and Connections Martha R. Taylor et al.
 
-21. Pakistan Economic Survey                     Government of Pakistan
+19. Pakistan Economic Survey                     Government of Pakistan
 
-22. Fundamentals of Mathematics                  Wade Ellis
+20. Fundamentals of Mathematics                  Wade Ellis
 
-23. Basic Mathematics                            Serge Lang
+21. Basic Mathematics                            Serge Lang
 
-24. Higher Algebra                               Hall and Knight
+22. Higher Algebra                               Hall and Knight
 
-25. Elementary Food Science                      R. K. Owusu-Apenten and E. R. Vieira (Springer,
+23. Elementary Food Science                      R. K. Owusu-Apenten and E. R. Vieira (Springer,
                                                  2023)
 
 

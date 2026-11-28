@@ -232,7 +232,7 @@ test('the November PPSC Mental Ability guidebook is a separate, source-backed co
   assert.equal(subjects.length,41)
   assert.equal(mental.sections.length,4)
   assert.equal(guideUnits(mental,'pms-punjab').length,34)
-  assert.match(mental.sourceUrl||'',/^https:\/\/www\.ppsc\.gop\.pk\/Misc_Uploading\//)
+  assert.equal(decodeURI(mental.sourceUrl || ''), 'https://www.ppsc.gop.pk/Forms/PMS/C/2 Guidelines for Mental Ability and Reasoning Test.pdf')
   assert.ok(mental.sections.some(s=>s.title==='Problem Solving and Decision Making'))
   assert.equal(source.subjects.length,40,'the original syllabus bundle remains unchanged')
   const plan=generateVistaPlan(subjects,'pms-punjab',prefs({
