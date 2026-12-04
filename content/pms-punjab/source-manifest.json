@@ -18,16 +18,16 @@
         "General Knowledge",
         "Download"
       ],
-      "bytes": 485645,
-      "sha256": "1a011c506d6bdab94371c6c018a6e45d4e2352ec8ed64cc2480d832e007af292",
-      "lastModified": "Fri, 30 Oct 2026 04:59:55 GMT",
+      "bytes": 482996,
+      "sha256": "1ae35f477d0732832bd809fc4766ffa9d53899c377bbf16658cefb82339eedbc",
+      "lastModified": "Thu, 19 Nov 2026 07:26:15 GMT",
       "contentType": "application/pdf"
     },
     {
       "id": "compulsory-english-essay",
       "designation": "compulsory",
       "title": "English Essay",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/2%20English%20Essay.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/3%20English%20Essay.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-english-essay.pdf",
       "sourceCells": [
@@ -44,7 +44,7 @@
       "id": "compulsory-english-precis-comprehension-grammar-and-translation-etc",
       "designation": "compulsory",
       "title": "English (Precis, Comprehension, Grammar, and Translation etc.)",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/3%20English%20(Precis%2C%20Comprehension%2C%20Grammar%2C%20and%20Translation%20etc.).pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/4%20English%20(Precis,%20Comprehension,%20Grammar,%20and%20Translation%20etc.).pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-english-precis-comprehension-grammar-and-translation-etc.pdf",
       "sourceCells": [
@@ -61,7 +61,7 @@
       "id": "compulsory-urdu-essay-precis-comprehension-grammar-and-translation-etc",
       "designation": "compulsory",
       "title": "Urdu (Essay, Precis, Comprehension, Grammar and Translation etc.)",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/4%20Urdu%20(Essay%2C%20Precis%2C%20Comprehension%2C%20Grammar%20and%20Translation%20etc.).pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/5%20Urdu%20(Essay,%20Precis,%20Comprehension,%20Grammar%20and%20Translation%20etc.).pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-urdu-essay-precis-comprehension-grammar-and-translation-etc.pdf",
       "sourceCells": [
@@ -78,7 +78,7 @@
       "id": "compulsory-islamic-studies",
       "designation": "compulsory",
       "title": "Islamic Studies",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/5%20Islamic%20Studies.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/6%20Islamic%20Studies.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-islamic-studies.pdf",
       "sourceCells": [
@@ -95,7 +95,7 @@
       "id": "compulsory-ethics-for-non-muslim-candidates",
       "designation": "compulsory",
       "title": "Ethics for Non-Muslim Candidates",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/6%20Ethics%20for%20Non-Muslims%20Candidates.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/7%20Ethics%20for%20Non-Muslims%20Candidates.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-ethics-for-non-muslim-candidates.pdf",
       "sourceCells": [
@@ -112,7 +112,7 @@
       "id": "compulsory-pakistan-studies-i",
       "designation": "compulsory",
       "title": "Pakistan Studies-I",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/7%20Pakistan%20Studies-I.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/8%20Pakistan%20Studies-I.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-pakistan-studies-i.pdf",
       "sourceCells": [
@@ -129,7 +129,7 @@
       "id": "compulsory-pakistan-studies-ii",
       "designation": "compulsory",
       "title": "Pakistan Studies-II",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/8%20Pakistan%20Studies-II.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/9%20Pakistan%20Studies-II.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-pakistan-studies-ii.pdf",
       "sourceCells": [
@@ -146,7 +146,7 @@
       "id": "compulsory-international-affairs",
       "designation": "compulsory",
       "title": "International Affairs",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/9%20International%20Affairs.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/10%20International%20Affairs.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-international-affairs.pdf",
       "sourceCells": [
@@ -163,7 +163,7 @@
       "id": "compulsory-economy-and-development",
       "designation": "compulsory",
       "title": "Economy and Development",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/10%20Economy%20and%20Development.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/C/11%20Economy%20and%20Development.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSCompulsoryPapers.aspx",
       "file": "/pms-punjab/syllabus/compulsory-economy-and-development.pdf",
       "sourceCells": [
@@ -282,7 +282,7 @@
       "id": "optional-compuer-science",
       "designation": "optional",
       "title": "Compuer Science",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/O/7%20Compuer%20Science.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/O/7%20Computer%20Science.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSOptionalPapers.aspx",
       "file": "/pms-punjab/syllabus/optional-compuer-science.pdf",
       "sourceCells": [
@@ -333,7 +333,7 @@
       "id": "optional-engineering-fundamentals-and-engineering-managemnet",
       "designation": "optional",
       "title": "Engineering Fundamentals and Engineering Managemnet",
-      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/O/10%20Engineering%20Fundamentals%20and%20Engineering%20Managemnet.pdf",
+      "sourceUrl": "https://www.ppsc.gop.pk/Forms/PMS/O/10%20Engineering%20Fundamentals%20and%20Engineering%20Management.pdf",
       "sourcePage": "https://www.ppsc.gop.pk/PMSOptionalPapers.aspx",
       "file": "/pms-punjab/syllabus/optional-engineering-fundamentals-and-engineering-managemnet.pdf",
       "sourceCells": [
@@ -409,9 +409,9 @@
         "History",
         "Download"
       ],
-      "bytes": 439022,
-      "sha256": "ca8b94e314fc1e5e1d07b352e004ad813e24e4825111612618a1fb95241e6bef",
-      "lastModified": "Fri, 30 Oct 2026 04:57:59 GMT",
+      "bytes": 438285,
+      "sha256": "e41cdf7fae571e14e8edcd295af38d735c51e76f40534ae8685f1bb7b665b173",
+      "lastModified": "Thu, 19 Nov 2026 07:29:37 GMT",
       "contentType": "application/pdf"
     },
     {
@@ -686,5 +686,6 @@
       "lastModified": "Thu, 29 Oct 2026 07:25:08 GMT",
       "contentType": "application/pdf"
     }
-  ]
+  ],
+  "verifiedOn": "2026-11-28"
 }

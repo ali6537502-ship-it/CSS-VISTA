@@ -25,14 +25,20 @@ export default function PlannerDashboard({ view = 'today', onCreate, exam }: { v
   const [restoreError, setRestoreError] = useState('')
   const today = dayKey()
   const selectedDay = validDay(params.get('date') || '') ? params.get('date')! : today
+  const day = view === 'week' ? selectedDay : today
+  const weekday = new Date(`${day}T12:00:00`).getDay()
   const dates = weekDays(selectedDay)
   const activeTasks = exam ? snapshot.activeTasks.filter(task => taskExam(task) === exam) : snapshot.activeTasks
   let dailyHours = snapshot.state.studyPlanner?.dailyHours
+  let restDay = snapshot.state.studyPlanner?.restDay === weekday
   if (exam === 'pms-punjab') {
+    restDay = false
     try {
       const legacy = readPmsSettings(JSON.parse(localStorage.getItem(preparationPhysicalKey(PMS_SETTINGS_KEY)) || 'null'))
       const preferences = JSON.parse(localStorage.getItem(preparationPhysicalKey('cssvista:tool:vista-guide:v1:pms-punjab')) || 'null')
-      dailyHours = readVistaPreferences(preferences,{dailyMinutes:legacy.dailyMinutes}).dailyMinutes / 60
+      const pms = readVistaPreferences(preferences, { dailyMinutes: legacy.dailyMinutes, restDays: legacy.restDays })
+      dailyHours = pms.dailyMinutes / 60
+      restDay = pms.restDays.includes(weekday)
     } catch { dailyHours = undefined }
   }
   const tasks = [...activeTasks].sort(taskOrder)
@@ -46,7 +52,6 @@ export default function PlannerDashboard({ view = 'today', onCreate, exam }: { v
     for (const [date, rows] of grouped) for (const id of dayWorkload(rows, date).overlaps) ids.add(id)
     return ids
   }, [snapshot.activeTasks])
-  const day = view === 'week' ? selectedDay : today
   const workload = dayWorkload(tasks, day, dailyHours)
   const combinedWorkload = dayWorkload(snapshot.activeTasks, day, dailyHours)
   const subjects = [...new Set(tasks.map(task => task.subject))].sort()
@@ -80,7 +85,7 @@ export default function PlannerDashboard({ view = 'today', onCreate, exam }: { v
       <section className="pl-agenda-section" aria-labelledby={`pl-${view}-title`}>
         <div className="pl-section-heading"><div><p className="pl-kicker">{view === 'today' ? 'YOUR DAILY AGENDA' : 'SELECTED DAY'}</p><h2 id={`pl-${view}-title`}>{view === 'today' ? 'Today’s tasks' : readableDay(day)}</h2></div><span className="pl-count">{selectedTasks.length} task{selectedTasks.length === 1 ? '' : 's'}</span></div>
         <div className="pl-filter-row"><label><span className="sr-only">Filter by subject</span><select aria-label="Filter planner by subject" value={subject} onChange={e => setSubject(e.target.value)}><option value="all">All subjects</option>{subjects.map(name => <option key={name}>{name}</option>)}</select></label><label><span className="sr-only">Filter task status</span><select aria-label="Filter planner by status" value={status} onChange={e => setStatus(e.target.value)}><option value="all">All statuses</option><option value="not-started">Not started</option><option value="in-progress">In progress</option><option value="completed">Completed</option></select></label>{(subject !== 'all' || status !== 'all') && <button className="pl-text-button" onClick={() => { setSubject('all'); setStatus('all') }}>Clear filters</button>}</div>
-        {selectedTasks.length ? renderTasks(selectedTasks) : <div className="pl-empty"><CalendarDays size={34}/><h3>{subject !== 'all' || status !== 'all' ? 'No tasks match these filters' : 'Your agenda is open'}</h3><p>{subject !== 'all' || status !== 'all' ? 'Try another subject or task status.' : 'Add a focused session, import your schedule or choose a syllabus topic.'}</p>{onCreate && subject === 'all' && status === 'all' && <button className="pl-primary" onClick={onCreate}>Add a study task</button>}</div>}
+        {selectedTasks.length ? renderTasks(selectedTasks) : <div className="pl-empty"><CalendarDays size={34}/><h3>{subject !== 'all' || status !== 'all' ? 'No tasks match these filters' : restDay ? 'Scheduled rest day' : 'Your agenda is open'}</h3><p>{subject !== 'all' || status !== 'all' ? 'Try another subject or task status.' : restDay ? 'Your saved routine reserves this day for rest. You can still add a session.' : 'Add a focused session, import your schedule or choose a syllabus topic.'}</p>{onCreate && subject === 'all' && status === 'all' && <button className="pl-primary" onClick={onCreate}>Add a study task</button>}</div>}
       </section>
       {view === 'today' && <>
         <section className="pl-agenda-section"><div className="pl-section-heading"><div><p className="pl-kicker">MAKE ROOM TO CATCH UP</p><h2>Carried forward</h2></div><span className="pl-count">{overdue.length}</span></div>{overdue.length ? renderTasks(overdue) : <p className="pl-muted">No unfinished tasks from earlier dates.</p>}</section>
@@ -93,7 +98,7 @@ export default function PlannerDashboard({ view = 'today', onCreate, exam }: { v
     <aside className="pl-day-context" aria-label="Selected day summary">
       <div className="pl-context-art" aria-hidden="true"><CalendarDays size={35}/><span/><i/><b/></div><p className="pl-kicker">{day === today ? 'TODAY’S STUDY SPACE' : readableDay(day, true)}</p><h2>{formatMinutes(workload.minutes)}<small> planned</small></h2><p className="pl-muted">Scheduled duration, including completed tasks. Actual study time is recorded separately.</p>
       <dl><div><dt><CheckCheck size={16}/>Completed</dt><dd>{workload.rows.filter(task => task.status === 'completed').length} / {workload.rows.length}</dd></div><div><dt><Clock3 size={16}/>Daily availability</dt><dd>{workload.capacity === null ? 'Not set' : formatMinutes(workload.capacity)}</dd></div></dl>
-      {exam !== 'pms-punjab' && snapshot.state.studyPlanner && new Date(`${day}T12:00:00`).getDay() === snapshot.state.studyPlanner.restDay && <p className="pl-note">Your chosen light-study day. Keep the workload comfortable.</p>}
+      {restDay && workload.rows.length > 0 && <p className="pl-note">Your routine sets this as a rest day. Existing sessions remain on the agenda.</p>}
       {exam && combinedWorkload.minutes !== workload.minutes && <p className="pl-note">Across CSS and PMS: {formatMinutes(combinedWorkload.minutes)} scheduled, including completed tasks.</p>}
       {combinedWorkload.overBy > 0 && <p className="pl-warning" role="status">{formatMinutes(combinedWorkload.overBy)} above the daily availability in these settings across your timetables. Edit a task to adjust the load.</p>}
       {combinedWorkload.overlaps.size > 0 && <p className="pl-warning">{combinedWorkload.overlaps.size} unfinished tasks have overlapping times across your timetables.</p>}

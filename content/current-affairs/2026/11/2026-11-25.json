@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-25",
+  "published_at": "2026-11-25T21:30:00+05:00",
+  "edition": "CSS VISTA — Daily Current Affairs | 25 November 2026 | Archive edition",
+  "archive_backfill": {
+    "prepared_on": "2026-11-28",
+    "note": "Retrospective coverage. The timestamp is the edition’s place in the daily archive."
+  },
+  "stories": [
+    {
+      "id": "ca-2026-11-25-shenzhou-24-pakistan",
+      "category": "Pakistan — Science and Technology",
+      "headline": "Pakistan’s first astronaut takes part in the Shenzhou-24 mission",
+      "summary": "Pakistan’s government reported that the 25 November launch of China’s Shenzhou-24 mission carried Muhammad Zeeshan Ali, Pakistan’s first astronaut, to the Tiangong space station. The presidents of Pakistan and China exchanged congratulatory letters on the milestone.",
+      "why_it_matters": "A crewed mission gives Pakistan an opportunity to develop research experience through an international partnership. Its long-term effect depends on how flight opportunities link to ground-based research, technical training and follow-up experiments.",
+      "quick_gk": [
+        "The Shenzhou-24 mission carried Pakistan’s first astronaut, Muhammad Zeeshan Ali, toward China’s Tiangong space station."
+      ],
+      "question_angles": [
+        "How can a developing country convert participation in a partner’s space programme into lasting domestic scientific capacity?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "President Zardari and President Xi exchange letters on landmark Pakistan-China space cooperation",
+          "url": "https://pid.gov.pk/site/press_detail/34968"
+        },
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Pakistan’s First Astronaut to Embark on Space Mission on November 25; Moon Landing Target Set for 2035: Ahsan Iqbal",
+          "url": "https://pid.gov.pk/site/press_detail/34406"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-25-violence-against-women-cedaw",
+      "category": "Pakistan and Global — Governance and Rights",
+      "headline": "Pakistan and the United Nations mark the day to end violence against women",
+      "summary": "Pakistan’s prime minister reaffirmed commitments under the Convention on the Elimination of All Forms of Discrimination against Women in a message for 25 November. In a separate message, the UN Secretary-General highlighted the ways digital tools amplify abuse and harassment.",
+      "why_it_matters": "Treaty participation signals an international commitment. Implementation can be assessed through reporting access, survivor services, law enforcement and the capacity to address abuse across online and offline settings.",
+      "quick_gk": [
+        "The International Day for the Elimination of Violence against Women falls on 25 November each year."
+      ],
+      "question_angles": [
+        "Which institutions should cooperate to prevent digital gender-based violence and improve access to remedies?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Prime Minister Muhammad Shehbaz Sharif's Message on the International Day for the Elimination of Violence Against Women, 25 November 2026",
+          "url": "https://pid.gov.pk/site/press_detail/34954"
+        },
+        {
+          "publisher": "United Nations",
+          "title": "The Secretary-General -- Message for the International Day for the Elimination of Violence Against Women 2026",
+          "url": "https://yemen.un.org/en/326377-secretary-general-message-international-day-elimination-violence-against-women-2026"
+        }
+      ]
+    }
+  ]
+}

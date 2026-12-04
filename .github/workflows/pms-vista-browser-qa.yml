@@ -4,8 +4,11 @@ on:
     branches: [main]
     paths:
       - 'src/features/planner/**'
+      - 'src/components/PlannerDashboard.tsx'
+      - 'src/components/ScheduledSyllabusBoard.tsx'
       - 'public/pms-punjab/vista-syllabus.json'
       - 'tests/browser/vista-guide.mjs'
+      - 'tests/plannerWorkspace.test.ts'
       - '.github/workflows/pms-vista-browser-qa.yml'
   workflow_dispatch:
 
@@ -25,7 +28,7 @@ jobs:
       - name: Typecheck and validate syllabus structure
         run: |
           npm run typecheck
-          node --test tests/vistaGuide.test.ts
+          node --test tests/vistaGuide.test.ts tests/plannerWorkspace.test.ts
       - name: Build actual Hostinger artifact
         run: npm run build:hostinger
       - name: Install isolated browser dependencies and Chromium

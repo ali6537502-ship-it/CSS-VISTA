@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-24",
+  "published_at": "2026-11-24T21:30:00+05:00",
+  "edition": "CSS VISTA — Daily Current Affairs | 24 November 2026 | Archive edition",
+  "archive_backfill": {
+    "prepared_on": "2026-11-28",
+    "note": "Retrospective coverage. The timestamp is the edition’s place in the daily archive."
+  },
+  "stories": [
+    {
+      "id": "ca-2026-11-24-miga-trade-facility",
+      "category": "Pakistan — Economy",
+      "headline": "Pakistan selects banks for MIGA-backed trade finance facility",
+      "summary": "Pakistan’s Finance Division named Commerzbank, J.P. Morgan and Standard Chartered as financing partners for a proposed US$500 million trade finance facility backed by the Multilateral Investment Guarantee Agency (MIGA). The government said the arrangement would support financing for essential imports and trade-related expenditure.",
+      "why_it_matters": "A multilateral guarantee can make some risks acceptable to lenders while leaving the borrower responsible for repayment. The announced facility is financing capacity. Its use and the ultimate financing cost depend on implementation.",
+      "quick_gk": [
+        "Pakistan’s Finance Division announced financing partners for a US$500 million facility backed by MIGA on 24 November 2026."
+      ],
+      "question_angles": [
+        "How can multilateral guarantees expand access to trade finance, and which fiscal risks should the borrower continue to monitor?"
+      ],
+      "sources": [
+        {
+          "publisher": "Press Information Department, Government of Pakistan",
+          "title": "Government Opens New Avenues for International Financing Through USD 500 Million MIGA-Backed Trade Finance Facility",
+          "url": "https://pid.gov.pk/site/press_detail/34961"
+        }
+      ]
+    },
+    {
+      "id": "ca-2026-11-24-who-cuba-immunization",
+      "category": "Global — Public Health",
+      "headline": "WHO announces immunization support during Cuba visit",
+      "summary": "The World Health Organization announced US$2 million to support national immunization activities in Cuba and reported providing essential equipment to health facilities during Director-General Tedros Adhanom Ghebreyesus’s visit.",
+      "why_it_matters": "Emergency procurement and routine vaccination serve different needs. Equipment can address immediate service constraints, while a sustained immunization programme also depends on distribution, cold-chain capacity, trained staff and vaccination records.",
+      "quick_gk": [
+        "WHO announced US$2 million in support of Cuba’s national immunization activities on 24 November 2026."
+      ],
+      "question_angles": [
+        "What indicators would distinguish a short-term equipment contribution from a durable improvement in routine immunization?"
+      ],
+      "sources": [
+        {
+          "publisher": "World Health Organization",
+          "title": "WHO Director-General announces support for vaccines, medical equipment during official visit to Cuba",
+          "url": "https://www.who.int/philippines/news/detail-global/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba"
+        }
+      ]
+    }
+  ]
+}

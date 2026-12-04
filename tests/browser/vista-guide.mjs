@@ -7,9 +7,10 @@ import { chromium } from 'playwright-core'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
 import { startArtifactPreview } from './artifact-preview.mjs'
 
-const root = new URL('../../', import.meta.url).pathname.replace(/\/$/, '')
+const root = fileURLToPath(new URL('../../', import.meta.url))
 const { server, origin } = await startArtifactPreview(resolve(root,'dist'))
 const browser = await chromium.launch({
   executablePath: process.env.CSSV_BROWSER_EXECUTABLE || '/usr/bin/chromium',
@@ -103,6 +104,19 @@ async function check(width,height,exam) {
       await page.getByRole('heading',{name:"Today’s tasks",exact:true}).waitFor()
       assert.equal(await page.locator('.pl-agenda-section').first().locator('[data-task-id]').count(),todayPms.length,'PMS Today fetches confirmed saved sessions')
       assert.equal((await page.locator('.pl-agenda-section').first().textContent()).includes('Political theory: liberty'),false,'PMS Today excludes unrelated CSS work')
+      await page.goto(origin+'/study-planner?view=pms')
+      await page.getByRole('link',{name:'Open PMS Today'}).click()
+      assert.equal(new URL(page.url()).searchParams.get('exam'),'pms-punjab','legacy PMS link preserves the exam')
+      const agenda=page.locator('.pl-agenda-section').first()
+      await page.getByRole('button',{name:'Add a manual task'}).click()
+      await page.getByLabel('What will you study?').fill('Test PMS-only manual revision')
+      await page.getByRole('button',{name:'Add task',exact:true}).click()
+      await agenda.getByText('Test PMS-only manual revision',{exact:true}).waitFor()
+      await page.reload()
+      await agenda.getByText('Test PMS-only manual revision',{exact:true}).waitFor()
+      await page.getByRole('button',{name:'CSS preparation',exact:true}).click()
+      await page.getByRole('heading',{name:'CSS Vista',exact:true,level:1}).waitFor()
+      assert.equal(await agenda.getByText('Test PMS-only manual revision',{exact:true}).count(),0,'PMS manual task stays outside the CSS agenda')
       await page.goto(origin+path)
       await page.locator('.vg-hero h2').waitFor()
     }

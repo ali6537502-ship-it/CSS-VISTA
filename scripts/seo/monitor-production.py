@@ -21,6 +21,11 @@ CRAWLER = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(CRAWLER)
 ORIGIN = 'https://www.css-vista.com'
 LOADER = 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js'
+RETIRED_BOOK_PATHS = (
+    '/book-summaries',
+    '/book-summaries/why-nations-fail',
+    '/book-summaries/development-as-freedom',
+)
 
 
 def inspect_page(response, expected_url, *, indexable, ads_allowed):
@@ -53,6 +58,29 @@ def inspect_page(response, expected_url, *, indexable, ads_allowed):
 def same_origin(url):
     parsed = urllib.parse.urlsplit(url)
     return f'{parsed.scheme}://{parsed.netloc}' == ORIGIN and not parsed.username and not parsed.password
+
+
+def is_retired_book_url(url):
+    path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).lower().rstrip('/')
+    return path == '/book-summaries' or path.startswith('/book-summaries/')
+
+
+def inspect_retired_book(response, url):
+    page = CRAWLER.Page()
+    page.feed(response.get('_body', ''))
+    headers = {key.lower(): value for key, value in response.get('headers', {}).items()}
+    robots = ' '.join([*page.robots, headers.get('x-robots-tag', '')]).lower()
+    loader = any(LOADER in asset for asset in page.assets)
+    errors = []
+    if response.get('status') != 410 or response.get('redirects'):
+        errors.append('Expected a direct HTTP 410 response for a retired book URL')
+    if response.get('error') or response.get('truncated'):
+        errors.append('Fetch failed or response was truncated')
+    if 'noindex' not in robots:
+        errors.append('Retired book URL lost its noindex directive')
+    if loader:
+        errors.append('Retired book URL includes the initial ad loader')
+    return {'url': url, 'status': response.get('status'), 'robots': robots, 'adLoader': loader, 'errors': errors}
 
 
 def main():
@@ -103,13 +131,15 @@ def main():
         except (ET.ParseError, ValueError) as error: errors.append(f'{url}: {error}')
     report['sitemapFiles'] = len(sitemap_files)
     report['sitemapUrls'] = len(seen)
-    core = ['/', '/start-css', '/grammar-course', '/css-eligibility-calculator', '/book-summaries/why-nations-fail',
-            '/book-summaries/development-as-freedom', '/study-material/optional/accounting-and-auditing/paper-i-financial-accounting-50-marks',
+    retired_sitemap_urls = {url for url in seen if is_retired_book_url(url)}
+    errors.extend('Retired book URL is listed in a sitemap: ' + url for url in sorted(retired_sitemap_urls))
+    core = ['/', '/start-css', '/grammar-course', '/css-eligibility-calculator',
+            '/study-material/optional/accounting-and-auditing/paper-i-financial-accounting-50-marks',
             '/study-material/islamic-studies/introduction-to-islam/01-concept-of-islam-submission-faith-and-excellence']
     selected = [ORIGIN + path for path in core]
     for url in selected:
         if url not in seen: errors.append('Important canonical page is missing from sitemap: ' + url)
-    candidates = sorted(seen.difference(selected))
+    candidates = sorted(seen.difference(selected, retired_sitemap_urls))
     offset = (datetime.date.today().toordinal() // 7 * 17) % max(1, len(candidates))
     selected.extend((candidates[offset:] + candidates[:offset])[:max(0, args.sample - len(selected))])
     selected.extend([ORIGIN + '/account', ORIGIN + '/account/dashboard'])
@@ -125,6 +155,12 @@ def main():
             record['errors'].append('Public sitemap URL is blocked in robots.txt')
         report['pages'].append(record)
         errors.extend(url + ': ' + error for error in record['errors'])
+    retired_urls = [ORIGIN + path for path in RETIRED_BOOK_PATHS]
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        retired_responses = list(pool.map(CRAWLER.fetch, retired_urls))
+    report['retiredPages'] = [inspect_retired_book(response, url) for url, response in zip(retired_urls, retired_responses)]
+    for page in report['retiredPages']:
+        errors.extend(page['url'] + ': ' + error for error in page['errors'])
     missing = CRAWLER.fetch(ORIGIN + '/seo-monitor-nonexistent-20261016')
     if missing.get('status') != 404: errors.append('Missing URL no longer returns a genuine HTTP 404')
     report['passed'] = not errors

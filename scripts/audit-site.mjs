@@ -19,6 +19,9 @@ const routePatterns = [...appSource.matchAll(/<Route\s+path="([^"]+)"/g)]
   .map((match) => match[1])
   .filter((route) => route !== '*')
 
+// Historical reader source is retained. The separate retirement audit checks the public 410 response.
+const retiredBookReader = join(sourceRoot, 'pages', 'BookSummaries.tsx')
+
 async function collectFiles(directory) {
   const entries = await readdir(directory)
   const files = []
@@ -55,6 +58,7 @@ for (const file of sourceFiles) {
   for (const match of contents.matchAll(/(?:to|path)\s*[:=]\s*['"](\/[^'"?#]*)/g)) {
     const pathname = match[1].replace(/\/$/, '') || '/'
     if (/\.[a-z0-9]{2,5}$/i.test(pathname)) continue
+    if (file === retiredBookReader && pathname === '/book-summaries') continue
     if (!matchesRoute(pathname)) unresolvedRoutes.add(`${relative(root, file)}: ${pathname}`)
   }
   for (const match of contents.matchAll(/['"`](\/[^'"`$?]+\.(?:pdf|png|jpe?g|webp|woff2|json|xlsx?))['"`]/gi)) {

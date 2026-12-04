@@ -6,7 +6,7 @@ import { ProfileGate } from '@/components/ProfileGate'
 import { StudentProfilePanel } from '@/components/StudentProfilePanel'
 import { AuthenticatedAccountAd } from '@/components/Ads'
 import { useAccount } from '@/lib/accountContext'
-import AccessForm from '@/features/account/AccessForm'
+import AccessForm from '@/features/account/AccountAccessForm'
 import RegistrationForm from '@/features/account/RegistrationForm'
 import { accountDestination, accessIssues, type AccessValues, type AccountMode } from '@/features/account/accessForm'
 

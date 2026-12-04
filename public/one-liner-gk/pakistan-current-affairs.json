@@ -1,7 +1,7 @@
 {
   "slug": "pakistan-current-affairs",
   "name": "Pakistan Current Affairs Archive",
-  "count": 319,
+  "count": 327,
   "notes": [
     {
       "id": "pakistan-current-affairs-1",
@@ -2207,6 +2207,54 @@
       "id": "pak-ca-gk-2026-11-23-kp-fiscal-transfers",
       "text": "A 23 November 2026 Dawn report put KP's estimated annual contribution under a federal-provincial memorandum at Rs157 billion.",
       "subcategory": "Pakistan Current Affairs 2026 — 2026-11-23",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-24-miga-trade-facility",
+      "text": "Pakistan’s Finance Division announced financing partners for a US$500 million facility backed by MIGA on 24 November 2026.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-24",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-25-shenzhou-24-pakistan",
+      "text": "The Shenzhou-24 mission carried Pakistan’s first astronaut, Muhammad Zeeshan Ali, toward China’s Tiangong space station.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-25",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-25-violence-against-women-cedaw",
+      "text": "The International Day for the Elimination of Violence against Women falls on 25 November each year.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-25",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-26-iran-eco-summit-invitation",
+      "text": "Iran reiterated its invitation to Pakistan for the 18th Economic Cooperation Organization summit in Tehran on 26 November 2026.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-26",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-26-foodag-export-linkages",
+      "text": "FoodAg Pakistan 2026 was held in Karachi from 23 to 26 November by the Trade Development Authority of Pakistan.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-26",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-27-customs-enforcement",
+      "text": "Pakistan Customs reported anti-smuggling operations in Gadani and Hyderabad on 27 November 2026.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-27",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-27-child-marriage-prevention",
+      "text": "Pakistan’s First Lady issued a message for the International Day for the Elimination of Child, Early and Forced Marriage on 27 November 2026.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-27",
+      "timeSensitive": true
+    },
+    {
+      "id": "pak-ca-gk-2026-11-28-cpec-export-research",
+      "text": "Pakistani and Chinese officials discussed CPEC special economic zones and export research in Beijing on 28 November 2026.",
+      "subcategory": "Pakistan Current Affairs 2026 — 2026-11-28",
       "timeSensitive": true
     }
   ]

@@ -1,5 +1,5 @@
 import type { StudyScheduleTask, SyllabusItemStatus } from '../../lib/store.ts'
-import { dayWorkload, shiftDay, validDay } from './model.ts'
+import { shiftDay, validDay } from './model.ts'
 export const PMS_SETTINGS_KEY = 'cssvista:tool:pms-planner:v1'
 export type ExamTrack = 'css' | 'pms-punjab'
 export type PmsTopic = { id: string; title: string; detail: string; section: string; page: number; transcription?: 'visual' }
@@ -33,16 +33,19 @@ export function distributePmsTopics(subjects: PmsSubject[], selected: Set<string
   if (settings.targetDate && (!validDay(settings.targetDate) || settings.targetDate < start)) throw new Error('Your target must be on or after the schedule start.')
   const queue = subjects.map(s => ({ subject: s, topics: s.topics.filter(t => selected.has(t.id)) }))
   const result: PmsDraftTask[] = [], scheduled = new Set(existing.filter(t => t.status !== 'completed').map(t => t.syllabusItemId))
+  const minutesByDate = new Map<string, number>()
+  for (const task of existing) minutesByDate.set(task.date, (minutesByDate.get(task.date) ?? 0) + task.minutes)
   let date = start, scans = 0
   while (queue.some(row => row.topics.length)) {
     for (const row of queue) {
       const topic = row.topics.shift(); if (!topic || scheduled.has(topic.id)) continue
-      while (settings.restDays.includes(new Date(`${date}T12:00:00`).getDay()) || dayWorkload([...existing, ...result.map((t, i) => ({ ...t, id: `draft-${i}`, status: 'not-started' as const, createdAt: '' }))], date).minutes + settings.sessionMinutes > settings.dailyMinutes) {
+      while (settings.restDays.includes(new Date(`${date}T12:00:00`).getDay()) || (minutesByDate.get(date) ?? 0) + settings.sessionMinutes > settings.dailyMinutes) {
         date = shiftDay(date, 1)
         if (++scans > 3660) throw new Error('The selected workload cannot fit within ten years. Reduce the selection or increase your availability.')
       }
       if (settings.targetDate && date > settings.targetDate) throw new Error('These topics do not fit before your chosen target. Reduce the selection or adjust your availability.')
       result.push({ syllabusItemId: topic.id, subject: row.subject.title, paper: 'PMS Punjab', section: topic.section, topic: topic.title, date, minutes: settings.sessionMinutes, ...(revision ? { activity: 'revision' as const } : {}) })
+      minutesByDate.set(date, (minutesByDate.get(date) ?? 0) + settings.sessionMinutes)
       scheduled.add(topic.id)
     }
   }

@@ -7,14 +7,13 @@ import { loadGeneratedPastPapers } from './lib/past-paper-registry.mjs'
 const root = fileURLToPath(new URL('..', import.meta.url))
 const publicDir = join(root, 'public')
 const contentDirectories = [
-  'book-summaries', 'books', 'checked-mocks', 'css-subject-mcqs',
+  'books', 'checked-mocks', 'css-subject-mcqs',
   'fpsc-syllabus-scans', 'language-grammar', 'magazines', 'mcq',
   'note-previews', 'one-liner-gk', 'opinions', 'past-papers',
   'recent-affairs', 'samples', 'videos',
 ]
 
 const categoryNames = {
-  'book-summaries': 'Book Summaries',
   books: 'Books',
   'checked-mocks': 'Checked Mocks',
   'css-subject-mcqs': 'CSS Subject MCQs',

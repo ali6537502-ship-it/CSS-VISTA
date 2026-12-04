@@ -22,6 +22,7 @@ on:
       - 'public/api/*lucky_draw*'
       - 'public/api/*lucky-draw*'
       - 'public/api/admin/lucky-draw.php'
+      - '.github/workflows/lucky-draw-verification.yml'
 
 permissions:
   contents: read
@@ -48,7 +49,7 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - name: Check existing TypeScript project including lucky draw
         run: npm run typecheck
-      - name: Build the production artifact required by route verification
-        run: npm run build:hostinger:strict
+      - name: Build with the same Hostinger configuration used in production
+        run: npm run build:hostinger
       - name: Verify route integrity
         run: npm run audit:routes
