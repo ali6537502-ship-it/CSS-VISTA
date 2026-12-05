@@ -264,6 +264,7 @@ function PastPaperArchive() {
         description={pageDescription}
       >
         <div className="no-print mt-4 flex flex-wrap items-center gap-2">
+          <Link to="/css-mcqs/past-papers" className="inline-flex min-h-9 items-center rounded-md bg-white px-3 text-sm font-semibold text-pine">Practise CSS past-paper MCQs</Link>
           <PrintMenu answersAvailable={false} label="Print list" />
           <button
             onClick={() => setSavedOnly(!savedOnly)}

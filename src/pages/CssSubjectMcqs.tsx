@@ -5,6 +5,7 @@ import {
   ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, Layers3, Loader2,
   RotateCcw, Search, ShieldCheck,
 } from 'lucide-react'
+import { Link } from 'react-router'
 import { PageHeader } from '@/components/shared'
 import McqCard from '@/components/McqCard'
 import QuestionPagination from '@/components/QuestionPagination'
@@ -290,6 +291,7 @@ export default function CssSubjectMcqs() {
             <div>
               <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">CSS written subjects</p>
               <h2 className="mt-2 max-w-2xl font-display text-xl font-bold leading-tight sm:text-2xl">Pick your subject. Challenge your recall. Master the paper.</h2>
+              <Link to="/css-mcqs/past-papers" className="mt-3 inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-4 text-sm font-bold text-pine">Practise past-paper MCQs <ArrowRight size={15}/></Link>
             </div>
             <div className="grid grid-cols-2 gap-2 text-center">
               <div className="rounded-xl bg-white/10 px-4 py-3"><strong className="block text-xl">{index?.subjects.length ?? '–'}</strong><span className="text-[10px] text-emerald-100">Active subjects</span></div>

@@ -28,6 +28,7 @@ const SubjectSelector = lazy(() => import('./pages/SubjectSelector'))
 const NotesLibrary = lazy(() => import('./pages/NotesLibrary'))
 const NoteViewer = lazy(() => import('./pages/NoteViewer'))
 const PastPapers = lazy(() => import('./pages/PastPapers'))
+const PastPaperPractice = lazy(() => import('./pages/PastPaperPractice'))
 const CssSubjectMcqs = lazy(() => import('./pages/CssSubjectMcqs'))
 const EssayModule = lazy(() => import('./pages/EssayModule'))
 const EssayThemes = lazy(() => import('./pages/EssayThemes'))
@@ -175,6 +176,7 @@ export default function App() {
         <Route path="/notes/view/:productId/:documentId" element={<S><NoteViewer /></S>} />
         <Route path="/past-papers" element={<S><PastPapers /></S>} />
         <Route path="/past-papers/:exam/:year" element={<S><PastPapers /></S>} />
+        <Route path="/css-mcqs/past-papers" element={<S><PastPaperPractice /></S>} />
         <Route path="/css-mcqs" element={<S><CssSubjectMcqs /></S>} />
         <Route path="/essay" element={<S><EssayModule /></S>} />
         <Route path="/study-material" element={<S><StudyMaterial /></S>} />
