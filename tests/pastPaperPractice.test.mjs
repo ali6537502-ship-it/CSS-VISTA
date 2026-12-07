@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { test } from 'node:test'
 
 const folder = new URL('../src/features/past-paper-practice/', import.meta.url)
@@ -7,58 +7,51 @@ const read = name => JSON.parse(readFileSync(new URL(name, folder), 'utf8'))
 const subjects = read('catalogue.json')
 const pack = subject => read('packs/' + subject + '.json')
 
-test('every catalogue entry opens a source-linked transcript and counts only usable choices', () => {
+test('only referenced, answerable MCQs reach a published pack', () => {
+  assert.deepEqual(readdirSync(new URL('packs/', folder)).sort(), subjects.map(s => s.id + '.json').sort())
   for (const subject of subjects) {
     const papers = pack(subject.id)
-    assert.equal(Object.keys(papers).length, subject.papers.length)
+    assert.ok(subject.papers.length > 0)
+    assert.deepEqual(Object.keys(papers).sort(), subject.papers.map(p => p.id).sort())
     for (const entry of subject.papers) {
       const { questions, extracts } = papers[entry.id]
-      assert.ok(extracts.length)
+      assert.ok(questions.length > 0)
       assert.equal(entry.count, questions.length)
       assert.equal(new Set(questions.map(q => q.id)).size, questions.length)
-      for (const extract of extracts) {
-        assert.match(extract.url, /^https?:\/\//)
-        assert.ok(extract.lines.length)
+      assert.deepEqual(new Set(extracts.map(e => e.id)), new Set(questions.map(q => q.extract)))
+      for (const source of extracts) {
+        assert.ok(source.source.trim())
+        assert.equal(new URL(source.url).protocol, 'https:')
+        assert.equal(source.lines, undefined)
       }
+      const reviews = read('../../../scripts/past-paper-reviews/' + subject.id + '-' + entry.id + '.json')
+      const keyed = new Map(reviews.filter(r => r.answer).map(r => [r.id, r]))
+      assert.deepEqual(new Set(questions.map(q => q.id)), new Set(keyed.keys()))
       for (const q of questions) {
-        assert.ok(extracts.some(e => e.id === q.extract && !e.review))
-        assert.ok(q.choices.length >= 3 && q.choices.every(c => c.trim()))
-        if (q.key) assert.ok(q.choices[q.key.choice] && new URL(q.key.url).protocol === 'https:')
+        assert.ok(q.stem.trim() && q.choices.length >= 3 && q.choices.every(c => c.trim()))
+        assert.equal(new Set(q.choices).size, q.choices.length)
+        assert.ok(Number.isInteger(q.key.choice))
+        assert.equal(q.choices[q.key.choice], keyed.get(q.id).answer)
+        assert.ok(q.review.explanation.trim().length > 20)
+        assert.ok(q.review.references.length > 0)
+        for (const ref of q.review.references) {
+          assert.ok(ref.label.trim())
+          assert.equal(new URL(ref.url).protocol, 'https:')
+        }
       }
     }
   }
 })
 
-test('recovered papers keep the printed numbering and references inside choices', () => {
-  const numbers = Array.from({ length: 20 }, (_, i) => String(i + 1))
-  for (const [subject, id] of [['sociology','2001'], ['mercantile-law','2002'], ['physics','2026-paper-ii']]) {
-    assert.deepEqual(pack(subject)[id].questions.map(q => q.number), numbers)
-  }
-  assert.equal(pack('sociology')['2001'].questions[4].choices.length, 3)
-  assert.equal(pack('physics')['2026-paper-ii'].questions[8].choices[3], 'Both (B) & (C)')
-  const broken = pack('international-relations')['2002']
-  assert.equal(broken.questions.at(-1).number, '5')
-  assert.doesNotMatch(broken.questions.at(-1).choices.at(-1), /available original/)
-  assert.ok(broken.extracts.some(e => e.lines.some(l => l.includes('after question 5'))))
+test('Sociology keeps its 17 sourced answers and original question numbers', () => {
+  const qs = pack('sociology')['2001'].questions
+  assert.deepEqual(qs.map(q => Number(q.number)), [1,2,3,4,5,6,7,9,11,12,13,14,15,16,17,18,20])
+  assert.equal(qs.map(q => 'ABCD'[q.key.choice]).join(''), 'BACABBAABBAABAABB')
 })
 
-test('vocabulary directions and reference answers stay with the right question', () => {
+test('English keeps the original vocabulary directions and 13 sourced answers', () => {
   const qs = pack('english-precis-and-composition')['2026'].questions
-  assert.match(qs[9].instruction, /similar/)
-  assert.match(qs[10].instruction, /opposite/)
-  assert.equal(qs[0].choices[qs[0].key.choice], 'Conundrum')
-  assert.equal(qs[10].choices[qs[10].key.choice], 'Evasiveness')
-  assert.equal(qs[11].key, undefined)
-})
-
-test('Sociology 2001 keys match the independent review and expose the three uncertain items', () => {
-  const paper = pack('sociology')['2001']
-  assert.equal(paper.questions.map(q => q.key ? 'ABCD'[q.key.choice] : '-').join(''), 'BACABBA-A-BBAABAAB-B')
-  assert.deepEqual(paper.questions.filter(q => !q.key).map(q => q.number), ['8','10','19'])
-  for (const q of paper.questions) {
-    assert.ok(q.review.explanation.length > 40)
-    assert.ok(q.review.references.every(ref => ref.label && new URL(ref.url).protocol === 'https:'))
-    if (q.key) assert.equal(q.key.url, q.review.references[0].url)
-  }
-  assert.match(paper.questions[18].review.explanation, /levirate/)
+  assert.deepEqual(qs.map(q => Number(q.number)), [1,2,3,5,6,7,10,11,13,15,16,17,18])
+  for (const q of qs) assert.match(q.instruction, Number(q.number) <= 10 ? /similar/ : /opposite/)
+  assert.deepEqual(qs.map(q => q.choices[q.key.choice]), ['Conundrum','Clichéd','Elixir','Mysterious','Daydream','Luxurious','Tailored','Evasiveness','Melancholy','Conscious','Impair','Malicious','Stillness'])
 })

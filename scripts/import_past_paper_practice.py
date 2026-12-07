@@ -14,14 +14,6 @@ PLAIN_OPTION = re.compile(r'(?:^|(?<=\s))([a-e])[.)]\s+', re.I)
 INSTRUCTION = re.compile(r'^(?:\([a-z]\)\s*)?(?:choose|select|identify|pick|give|find|mark)\b.*(?:meaning|synonym|antonym|capitalized|opposite|underlined)', re.I)
 FOOTER = re.compile(r'^(?:Page\s+\d|PART\s*[-–]|Time allowed|COMPETITIVE EXAMINATION|FEDERAL PUBLIC SERVICE|Q\.\s*No\.)', re.I)
 COMPULSORY = {'English (Precis and Composition)', 'Current Affairs', 'Pakistan Affairs', 'General Science and Ability', 'Islamic Studies', 'Comparative Study of Major Religions'}
-# Editorial answers verified against Cambridge Dictionary for these exact printed prompts and choices.
-VOCABULARY = {
-    'ENIGMA': 'Conundrum', 'HACKNEYED': 'Clichéd', 'PANACEA': 'Elixir',
-    'INSCRUTABLE': 'Mysterious', 'REVERIE': 'Daydream', 'SUMPTUOUS': 'Luxurious',
-    'BESPOKE': 'Tailored', 'CANDOUR': 'Evasiveness', 'EUPHORIA': 'Melancholy',
-    'OBLIVIOUS': 'Conscious', 'AMELIORATE': 'Impair', 'BENIGN': 'Malicious',
-    'CACOPHONY': 'Stillness',
-}
 REFERENCE_PAIR = re.compile(r'\b(?:both|either|neither)\s*\([a-e]\)\s*(?:&|and|or|nor)\s*\([a-e]\)', re.I)
 PAGE_END = re.compile(r'(?:\*{3,}|\bpage\s+\d+\s+of\s+\d+|the available original ends|the surviving copy breaks off)', re.I)
 
@@ -31,7 +23,8 @@ def slug(value):
 
 
 def safe_url(value):
-    assert urlsplit(value).scheme in {'http', 'https'} and urlsplit(value).hostname, value
+    if urlsplit(value).scheme not in {'http', 'https'} or not urlsplit(value).hostname:
+        raise ValueError(f'Invalid source URL: {value}')
     return value
 
 
@@ -48,7 +41,6 @@ def read_questions(row, context):
         previous = i
         if row['review']:
             continue
-        # Ambiguous source lines stay readable in the full transcript.
         block = []
         for line in lines[i:end]:
             if INSTRUCTION.match(line) or FOOTER.match(line):
@@ -80,9 +72,6 @@ def read_questions(row, context):
         q = {'id': ident, 'number': number, 'stem': stem, 'choices': options, 'extract': row['seq']}
         if context and row['subject'].startswith('English (Precis'):
             q['instruction'] = context
-        word = stem.rstrip(':.').upper()
-        if row['subject'].startswith('English (Precis') and row['year'] == 2026 and VOCABULARY.get(word) in options:
-            q['key'] = {'choice': options.index(VOCABULARY[word]), 'url': 'https://dictionary.cambridge.org/dictionary/english/' + word.lower()}
         questions.append(q)
     return questions, context
 
@@ -94,17 +83,21 @@ def write(path, data):
 
 def apply_review(questions, review_path):
     reviews = {r['id']: r for r in json.loads(review_path.read_text(encoding='utf8'))}
-    if set(reviews) != {q['id'] for q in questions}:
+    if reviews.keys() - {q['id'] for q in questions}:
         raise ValueError(f'Question text changed; recheck the editorial review in {review_path}')
     for q in questions:
-        review = reviews[q['id']]
+        review = reviews.get(q['id'])
+        if not review or 'answer' not in review:
+            continue
         if correction := review.get('displayCorrection'):
             i = correction['index']
             assert q['choices'][i] == correction['from']
             q['choices'][i] = correction['to']
-        q['review'] = {'explanation': review['explanation'], 'references': review['references']}
-        if 'answer' in review:
-            q['key'] = {'choice': q['choices'].index(review['answer']), 'url': safe_url(review['references'][0]['url'])}
+        references = review['references']
+        if not references or not review['explanation'].strip() or not all(ref['label'].strip() and safe_url(ref['url']) for ref in references):
+            raise ValueError(f'Incomplete answer review for {q["id"]}')
+        q['review'] = {'explanation': review['explanation'], 'references': references}
+        q['key'] = {'choice': q['choices'].index(review['answer'])}
 
 
 def build(rows):
@@ -117,11 +110,14 @@ def build(rows):
         entries = []
         for (year, name), rows in sorted(papers.items(), key=lambda item: (-item[0][0], item[0][1])):
             paper_id = str(year) + ('-' + slug(name) if name else '')
+            review_path = Path(__file__).parent / 'past-paper-reviews' / f'{slug(subject)}-{paper_id}.json'
+            if not review_path.exists():
+                continue
             extracts, questions, seen = [], [], set()
             context = ''
             for row in rows:
                 extract = {'id': row['seq'], 'source': row['source'], 'url': safe_url(row['url']), 'page': row['sourcepage'],
-                           'review': row['review'], 'lines': row['lines'], 'part': row.get('partlabel', '')}
+                           'part': row.get('partlabel', '')}
                 if row.get('second'):
                     extract['second'] = safe_url(row['second'])
                 extracts.append(extract)
@@ -130,15 +126,29 @@ def build(rows):
                     if q['id'] not in seen:
                         questions.append(q)
                         seen.add(q['id'])
-            review_path = Path(__file__).parent / 'past-paper-reviews' / f'{slug(subject)}-{paper_id}.json'
-            if review_path.exists():
-                apply_review(questions, review_path)
-            pack[paper_id] = {'questions': questions, 'extracts': extracts}
+            apply_review(questions, review_path)
+            questions = [q for q in questions if 'key' in q]
+            if not questions:
+                continue
+            sources = {q['extract'] for q in questions}
+            pack[paper_id] = {'questions': questions, 'extracts': [e for e in extracts if e['id'] in sources]}
             entries.append({'id': paper_id, 'year': year, 'name': name, 'count': len(questions)})
+        if not entries:
+            continue
         key = slug(subject)
         index.append({'id': key, 'name': subject, 'kind': 'Compulsory' if subject in COMPULSORY else 'Optional', 'papers': entries})
         write(ROOT / 'packs' / (key+'.json'), pack)
-    write(ROOT / 'catalogue.json', index)
+    if not index:
+        raise ValueError('Input contains no reviewed quizzes')
+    catalogue = ROOT / 'catalogue.json'
+    if catalogue.exists():
+        previous = {subject['id'] for subject in json.loads(catalogue.read_text(encoding='utf8'))}
+        for key in previous - {subject['id'] for subject in index}:
+            path = (ROOT / 'packs' / f'{key}.json').resolve()
+            if path.parent != (ROOT / 'packs').resolve() or key != slug(key):
+                raise ValueError(f'Invalid generated pack path: {key}')
+            path.unlink(missing_ok=True)
+    write(catalogue, index)
 
 
 if __name__ == '__main__':

@@ -10,8 +10,6 @@ export interface Extract {
   second?: string
   page: number | null
   part: string
-  review: boolean
-  lines: string[]
 }
 export interface Question {
   id: string
@@ -20,8 +18,8 @@ export interface Question {
   choices: string[]
   extract: number
   instruction?: string
-  review?: { explanation: string; references: { label: string; url: string }[] }
-  key?: { choice: number; url: string }
+  review: { explanation: string; references: { label: string; url: string }[] }
+  key: { choice: number }
 }
 export interface PaperContent { questions: Question[]; extracts: Extract[] }
 

@@ -1,51 +1,84 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { chromium } from 'playwright-core'
 
 const origin = process.env.CSSV_PRACTICE_ORIGIN || 'http://127.0.0.1:4318'
+const base = origin + '/css-mcqs/past-papers'
 const browser = await chromium.launch({ executablePath: process.env.CSSV_BROWSER_EXECUTABLE, headless: true })
 try {
   const phone = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true })
   const page = await phone.newPage()
+  page.setDefaultTimeout(30000)
   const errors = []
   page.on('pageerror', e => errors.push(e.message))
-  // This practice exercise uses an anonymous tab and never submits answers to a service.
-  await page.goto(origin + '/css-mcqs/past-papers?subject=sociology&year=2001', { waitUntil: 'domcontentloaded' })
-  await page.getByRole('link', { name: /Sociology.*20 practice questions/ }).click({ timeout: 45000 })
-  const options = [1,0,2,0,1,1,0,0,0,1,1,1,0,0,1,0,0,1,0,1]
-  const review = () => page.getByRole('button', { name: 'Review answers', exact: true }).first()
+  const visit = url => page.goto(url, { waitUntil: 'domcontentloaded' })
+  const check = value => page.getByText(value, { exact: true }).waitFor()
+  const view = name => page.getByRole('navigation', { name: 'Paper views' }).getByRole('button', { name, exact: true })
   const region = page.getByRole('region', { name: 'Current question' })
-  for (let i = 0; i < options.length; i++) {
-    await region.getByRole('heading', { name: new RegExp('^' + (i+1) + '\\.') }).waitFor()
-    if (i === 1) {
-      await region.getByRole('button', {name: 'Skip question'}).click()
-      continue
+  await visit(base)
+  await check('2 papers · 30 questions')
+  await visit(base + '?subject=physics&paper=2026-paper-ii')
+  await check('This selection has no published answer set. Choose an available paper below.')
+  await check('2 papers · 30 questions')
+
+  for (const [subject, year] of [['sociology','2001'], ['english-precis-and-composition','2026']]) {
+    const packUrl = new URL('../../src/features/past-paper-practice/packs/' + subject + '.json', import.meta.url)
+    const { questions: qs } = JSON.parse(readFileSync(packUrl, 'utf8'))[year]
+    const n = qs.length
+    const key = 'cssv:paper-practice:v1:' + subject + ':' + year
+    await visit(base + '?subject=' + subject + '&year=' + year)
+    await check('1 paper · ' + n + ' questions')
+    await page.evaluate(({key, id, choice}) => {
+      sessionStorage.setItem(key, JSON.stringify({ answers: { [id]: choice, obsolete: 2 }, current: 'obsolete', view: 'transcript' }))
+    }, {key, id:qs[0].id, choice:qs[0].key.choice})
+    await page.getByRole('link', {name: new RegExp(n + ' practice questions')}).click()
+    await region.getByRole('heading', {name:qs[0].stem, exact:true}).waitFor()
+    assert.ok(await region.getByRole('radio').nth(qs[0].key.choice).isChecked())
+    assert.equal(await page.getByRole('button', { name: 'Full transcript' }).count(), 0)
+    assert.equal(await page.getByRole('complementary', {name:'Question navigator'}).getByRole('button').count(), n)
+    assert.deepEqual(await page.evaluate(key => JSON.parse(sessionStorage.getItem(key)).answers, key), {[qs[0].id]:qs[0].key.choice})
+
+    for (const [i,q] of qs.entries()) {
+      await region.getByRole('heading', {name:q.stem, exact:true}).waitFor()
+      await check('Question ' + (i+1) + ' of ' + n + ' · Paper Q' + q.number)
+      if (q.instruction) await region.getByText(q.instruction, {exact:true}).waitFor()
+      assert.ok(await region.getByRole('link').count() > 0)
+      if (i === 1) {
+        await region.getByRole('button', {name:'Skip question'}).click()
+        continue
+      }
+      const choice = i === 2 ? (q.key.choice + 1) % q.choices.length : q.key.choice
+      await region.getByRole('radio').nth(choice).check()
+      await region.getByRole('button', {name:i === n-1 ? 'Review answers' : 'Next question'}).click()
     }
-    await region.getByRole('radio').nth(options[i]).check()
-    await region.getByRole('button', {name: i === 19 ? 'Review answers' : 'Next question'}).click()
+    await check('Score: ' + (n-2) + ' / ' + n)
+    await check((n-1) + ' answered · ' + (n-2) + ' correct · 1 incorrect · 1 skipped')
+    await page.reload({waitUntil:'domcontentloaded'})
+    await check('Score: ' + (n-2) + ' / ' + n)
+    const list = page.getByRole('list').filter({has:page.getByRole('button', {name:'Q1. ' + qs[0].stem, exact:true})})
+    for (const [i,q] of qs.entries()) {
+      const row = list.getByRole('listitem').nth(i)
+      await row.getByText('Answer · ' + String.fromCharCode(65 + q.key.choice) + '. ' + q.choices[q.key.choice], {exact:true}).waitFor()
+      await row.getByText(q.review.explanation, {exact:true}).waitFor()
+      for (const ref of q.review.references) assert.equal(await row.getByRole('link', {name:ref.label, exact:true}).getAttribute('href'), ref.url)
+    }
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
+    await page.getByRole('button', {name:'Go to first unanswered'}).click()
+    await region.getByRole('radio').nth(qs[1].key.choice).check()
+    await region.getByRole('button', {name:'Next question'}).click()
+    await region.getByRole('radio').nth(qs[2].key.choice).check()
+    await view('Review answers').click()
+    await check('Score: ' + n + ' / ' + n)
+    page.once('dialog', d => d.accept())
+    await page.getByRole('button', {name:'Start again'}).click()
+    await check('0 of ' + n + ' answered')
+    assert.equal(await region.locator('input:checked').count(), 0)
+    await page.getByRole('link', {name:'Browse papers'}).click()
+    await check('2 papers · 30 questions')
+    console.log(subject + ' ' + year + ': checked all ' + n + ' answers and explanations, scoring, saved progress, and restart.')
   }
-  const check = async (s) => page.getByText(s, {exact:true}).waitFor()
-  await check('19 answered · 1 unanswered')
-  await check('16 correct out of 16 answers with a reference key.')
-  const list = page.locator('ol').filter({ has: page.getByRole('button',{name:/Affinal Kin/}) })
-  for (const i of [7,9,18]) await list.locator(':scope > li').nth(i).getByText('Ungraded', {exact:true}).waitFor()
-  assert.match(await list.locator(':scope > li').nth(18).innerText(), /young hare[\s\S]*levirate/)
-  await page.getByRole('button', {name: 'Go to first unanswered'}).click()
-  await region.getByRole('radio').nth(1).check()
-  await review().click()
-  await check('20 answered · 0 unanswered')
-  await check('16 correct out of 17 answers with a reference key.')
-  await page.reload({waitUntil:'domcontentloaded'})
-  await check('16 correct out of 17 answers with a reference key.')
-  await list.getByRole('button', {name:/2\. Culture Complex/}).click()
-  await region.getByRole('radio').first().check()
-  await review().click()
-  await check('17 correct out of 17 answers with a reference key.')
-  for (const row of await list.locator(':scope > li').all()) assert.ok(await row.getByRole('link').count() >= 1)
-  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true)
-  await page.getByRole('button',{name:'Full transcript'}).click()
-  await page.getByRole('region',{name:'Paper transcript'}).getByText('19. Leveret means',{exact:true}).waitFor()
   assert.deepEqual(errors,[])
-  console.log('Verified 20 Sociology responses, skip and revisit, an incorrect answer, 3 ungraded items, all references, refresh, original transcript, and 17/17 final score at 390px on ' + origin)
+  console.log('Mobile practice checks passed on ' + origin)
 } finally {
   await browser.close()
 }
