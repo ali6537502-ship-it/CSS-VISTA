@@ -98,20 +98,42 @@ def apply_review(questions, review_path):
             raise ValueError(f'Incomplete answer review for {q["id"]}')
         q['review'] = {'explanation': review['explanation'], 'references': references}
         q['key'] = {'choice': q['choices'].index(review['answer'])}
+    return set(reviews)
+
+
+def apply_publisher_key(questions, sources, editorial_ids):
+    by_id = {q['id']: q for q in questions}
+    seen = set()
+    for url, entries in sources.items():
+        safe_url(url)
+        if urlsplit(url).hostname != 'cssprep.com.pk':
+            raise ValueError(f'Unexpected publisher: {url}')
+        for ident, (answer, number) in entries.items():
+            if ident in seen or ident in editorial_ids or ident not in by_id:
+                raise ValueError(f'Stale or conflicting publisher key: {ident}')
+            q = by_id[ident]
+            if q['choices'].count(answer) != 1 or not re.fullmatch(r'[0-9]{1,2}', number):
+                raise ValueError(f'Invalid published answer for {ident}')
+            q['key'] = {'choice': q['choices'].index(answer)}
+            q['review'] = {'publisher': True, 'references': [{'label': f'CSSPrep · Q{number}', 'url': url}]}
+            seen.add(ident)
 
 
 def build(rows):
     subjects = defaultdict(lambda: defaultdict(list))
     for row in rows:
         subjects[row['subject']][row['year'], row['name']].append(row)
+    reviews_dir = Path(__file__).parent / 'past-paper-reviews'
+    published = json.loads((reviews_dir / 'publisher-keys.json').read_text(encoding='utf8'))
     index = []
     for subject, papers in sorted(subjects.items()):
         pack = {}
         entries = []
         for (year, name), rows in sorted(papers.items(), key=lambda item: (-item[0][0], item[0][1])):
             paper_id = str(year) + ('-' + slug(name) if name else '')
-            review_path = Path(__file__).parent / 'past-paper-reviews' / f'{slug(subject)}-{paper_id}.json'
-            if not review_path.exists():
+            review_path = reviews_dir / f'{slug(subject)}-{paper_id}.json'
+            sources = published.get(slug(subject), {}).get(paper_id, {})
+            if not sources and not review_path.exists():
                 continue
             extracts, questions, seen = [], [], set()
             context = ''
@@ -126,7 +148,8 @@ def build(rows):
                     if q['id'] not in seen:
                         questions.append(q)
                         seen.add(q['id'])
-            apply_review(questions, review_path)
+            editorial_ids = apply_review(questions, review_path) if review_path.exists() else set()
+            apply_publisher_key(questions, sources, editorial_ids)
             questions = [q for q in questions if 'key' in q]
             if not questions:
                 continue

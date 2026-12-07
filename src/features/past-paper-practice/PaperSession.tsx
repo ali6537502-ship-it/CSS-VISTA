@@ -35,6 +35,8 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
   const current = questions[position]
   const source = extracts.find(e => e.id === current.extract)
   const firstUnanswered = questions.findIndex(q => answers[q.id] === undefined)
+  const publisherCount = questions.filter(q => q.review.publisher).length
+  const repeatedNumbers = new Set(questions.map(q => q.number)).size < questions.length
   const answered = questions.filter(q => answers[q.id] !== undefined)
   const correct = answered.filter(q => answers[q.id] === q.key.choice).length
   const heading = useRef<HTMLHeadingElement>(null)
@@ -54,13 +56,14 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
     setProgress(p => ({ ...p, view: next }))
   }
   return <>
+    <p className="mb-4 text-sm text-slate-600">Answer sources · {questions.length - publisherCount} independently checked · {publisherCount} from a third-party key</p>
     <nav aria-label="Paper views" className="mb-5 flex flex-wrap gap-2">
       <button type="button" aria-pressed={view === 'practice'} className={view === 'practice' ? primary : button} onClick={() => show('practice')}>Practice</button>
       <button type="button" aria-pressed={view === 'review'} className={view === 'review' ? primary : button} onClick={() => show('review')}>Review answers</button>
     </nav>
     {view === 'practice' && current && <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_16rem]">
       <section className="min-w-0 rounded-2xl border bg-white p-5 sm:p-7" aria-label="Current question">
-        <p className="text-sm font-semibold text-emerald-800">Question {position + 1} of {questions.length} · Paper Q{current.number}</p>
+        <p className="text-sm font-semibold text-emerald-800">Question {position + 1} of {questions.length} · Paper Q{current.number}{repeatedNumbers && source?.page && ` · Source p. ${source.page}`}</p>
         {current.instruction && <p dir="auto" className="mt-4 text-sm text-slate-600">{current.instruction}</p>}
         <h2 ref={heading} tabIndex={-1} id="practice-stem" dir="auto" className="my-4 break-words font-serif text-xl font-semibold leading-snug text-pine sm:text-2xl">{current.stem}</h2>
         <fieldset aria-labelledby="practice-stem" className="space-y-2">
@@ -76,10 +79,10 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
         {source && <Sources extract={source}/>}
       </section>
       <aside aria-label="Question navigator" className="rounded-xl border bg-white p-4">
-        <h3 className="font-semibold text-pine">Paper question numbers</h3>
+        <h3 className="font-semibold text-pine">{repeatedNumbers ? 'Quiz question numbers' : 'Paper question numbers'}</h3>
         <p role="status" className="my-2 text-sm text-slate-600">{answered.length} of {questions.length} answered</p>
         <progress className="mb-3 h-2 w-full accent-emerald-700" max={questions.length} value={answered.length}/>
-        <div className="grid grid-cols-5 gap-1.5">{questions.map((q,i) => <button key={q.id} onClick={() => move(i)} aria-label={`Paper question ${q.number}, ${answers[q.id] === undefined ? 'unanswered' : 'answered'}`} aria-current={i === position ? 'step' : undefined} className={`min-h-9 rounded border text-xs font-semibold ${i === position ? 'ring-2 ring-emerald-700' : ''} ${answers[q.id] === undefined ? 'bg-white' : 'bg-emerald-100'}`}>{q.number}{answers[q.id] !== undefined && <Check size={10} className="inline"/>}</button>)}</div>
+        <div className="grid grid-cols-5 gap-1.5">{questions.map((q,i) => <button key={q.id} onClick={() => move(i)} aria-label={`${repeatedNumbers ? 'Quiz question ' + (i + 1) : 'Paper question ' + q.number}, ${answers[q.id] === undefined ? 'unanswered' : 'answered'}`} aria-current={i === position ? 'step' : undefined} className={`min-h-9 rounded border text-xs font-semibold ${i === position ? 'ring-2 ring-emerald-700' : ''} ${answers[q.id] === undefined ? 'bg-white' : 'bg-emerald-100'}`}>{repeatedNumbers ? i + 1 : q.number}{answers[q.id] !== undefined && <Check size={10} className="inline"/>}</button>)}</div>
         <p className="mt-3 text-xs text-slate-600">Choices stay in this browser tab.</p>
       </aside>
     </div>}
@@ -101,7 +104,8 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
         <button onClick={() => move(i)} className="text-start font-semibold text-pine underline decoration-emerald-800/40 underline-offset-2"><span dir="auto">Q{q.number}. {q.stem}</span></button>
         <p className="mt-1 text-sm text-slate-600">{answers[q.id] === undefined ? 'Skipped' : (answers[q.id] === q.key.choice ? 'Correct' : 'Incorrect') + ' · You chose ' + q.choices[answers[q.id]]}</p>
         <p className="mt-2 text-sm font-semibold text-emerald-800">Answer · {String.fromCharCode(65 + q.key.choice)}. {q.choices[q.key.choice]}</p>
-        <p className="mt-1 text-sm leading-relaxed text-slate-700">{q.review.explanation}</p>
+        <p className="mt-1 text-xs font-semibold text-slate-600">{q.review.publisher ? 'Third-party answer key' : 'Independently checked'}</p>
+        {q.review.explanation && <p className="mt-1 text-sm leading-relaxed text-slate-700">{q.review.explanation}</p>}
         <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm">{q.review.references.map(ref => <a key={ref.url} href={ref.url} target="_blank" rel="noreferrer" className="text-emerald-800 underline">{ref.label}</a>)}</div>
       </li>)}</ol>
     </section>}

@@ -3,6 +3,9 @@ import { readFileSync } from 'node:fs'
 import { chromium } from 'playwright-core'
 
 const origin = process.env.CSSV_PRACTICE_ORIGIN || 'http://127.0.0.1:4318'
+const catalogue = JSON.parse(readFileSync(new URL('../../src/features/past-paper-practice/catalogue.json', import.meta.url), 'utf8'))
+const papers = catalogue.flatMap(s => s.papers)
+const allPapers = papers.length + ' papers · ' + papers.reduce((sum, p) => sum + p.count, 0) + ' questions'
 const base = origin + '/css-mcqs/past-papers'
 const browser = await chromium.launch({ executablePath: process.env.CSSV_BROWSER_EXECUTABLE, headless: true })
 try {
@@ -16,12 +19,17 @@ try {
   const view = name => page.getByRole('navigation', { name: 'Paper views' }).getByRole('button', { name, exact: true })
   const region = page.getByRole('region', { name: 'Current question' })
   await visit(base)
-  await check('2 papers · 30 questions')
-  await visit(base + '?subject=physics&paper=2026-paper-ii')
+  await check(allPapers)
+  await page.getByRole('navigation', {name:'Paper list pages'}).getByRole('button', {name:'Next'}).click()
+  await check('Page 2 of ' + Math.ceil(papers.length / 12))
+  await page.getByLabel('Subject', {exact:true}).selectOption('pakistan-affairs')
+  await page.getByLabel('Exam year', {exact:true}).selectOption('2024')
+  await check('1 paper · 16 questions')
+  await visit(base + '?subject=physics&paper=missing')
   await check('This selection has no published answer set. Choose an available paper below.')
-  await check('2 papers · 30 questions')
+  await check(allPapers)
 
-  for (const [subject, year] of [['sociology','2001'], ['english-precis-and-composition','2026']]) {
+  for (const [subject, year] of [['sociology','2001'], ['english-precis-and-composition','2026'], ['pakistan-affairs','2024']]) {
     const packUrl = new URL('../../src/features/past-paper-practice/packs/' + subject + '.json', import.meta.url)
     const { questions: qs } = JSON.parse(readFileSync(packUrl, 'utf8'))[year]
     const n = qs.length
@@ -55,11 +63,12 @@ try {
     await check((n-1) + ' answered · ' + (n-2) + ' correct · 1 incorrect · 1 skipped')
     await page.reload({waitUntil:'domcontentloaded'})
     await check('Score: ' + (n-2) + ' / ' + n)
-    const list = page.getByRole('list').filter({has:page.getByRole('button', {name:'Q1. ' + qs[0].stem, exact:true})})
+    const list = page.getByRole('list').filter({has:page.getByRole('button', {name:'Q' + qs[0].number + '. ' + qs[0].stem, exact:true})})
     for (const [i,q] of qs.entries()) {
       const row = list.getByRole('listitem').nth(i)
       await row.getByText('Answer · ' + String.fromCharCode(65 + q.key.choice) + '. ' + q.choices[q.key.choice], {exact:true}).waitFor()
-      await row.getByText(q.review.explanation, {exact:true}).waitFor()
+      await row.getByText(q.review.publisher ? 'Third-party answer key' : 'Independently checked', {exact:true}).waitFor()
+      if (q.review.explanation) await row.getByText(q.review.explanation, {exact:true}).waitFor()
       for (const ref of q.review.references) assert.equal(await row.getByRole('link', {name:ref.label, exact:true}).getAttribute('href'), ref.url)
     }
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
@@ -74,8 +83,8 @@ try {
     await check('0 of ' + n + ' answered')
     assert.equal(await region.locator('input:checked').count(), 0)
     await page.getByRole('link', {name:'Browse papers'}).click()
-    await check('2 papers · 30 questions')
-    console.log(subject + ' ' + year + ': checked all ' + n + ' answers and explanations, scoring, saved progress, and restart.')
+    await check(allPapers)
+    console.log(subject + ' ' + year + ': checked all ' + n + ' answer choices and source labels, scoring, saved progress, and restart.')
   }
   assert.deepEqual(errors,[])
   console.log('Mobile practice checks passed on ' + origin)

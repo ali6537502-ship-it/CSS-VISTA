@@ -1,0 +1,13 @@
+[
+  {
+    "id": "0455de25a539834175",
+    "answer": "20",
+    "explanation": "Each binary-search comparison roughly halves the remaining interval. Since 2²⁰ is 1,048,576, about 20 comparisons cover a million items.",
+    "references": [
+      {
+        "label": "NIST · Binary search",
+        "url": "https://xlinux.nist.gov/dads/HTML/binarySearch.html"
+      }
+    ]
+  }
+]
