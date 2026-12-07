@@ -47,6 +47,7 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
   const source = current && extracts.find(e => e.id === current.extract)
   const firstUnanswered = questions.findIndex(q => answers[q.id] === undefined)
   const answered = questions.filter(q => answers[q.id] !== undefined)
+  const keyedCount = questions.filter(q => q.key).length
   const marked = answered.filter(q => q.key)
   const correct = marked.filter(q => answers[q.id] === q.key?.choice)
   const heading = useRef<HTMLHeadingElement>(null)
@@ -77,6 +78,7 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
         <p className="text-sm font-semibold text-emerald-800">Question {position + 1} of {questions.length}{source?.part && ' · ' + source.part}</p>
         {current.instruction && <p dir="auto" className="mt-4 text-sm text-slate-600">{current.instruction}</p>}
         <h2 ref={heading} tabIndex={-1} id="practice-stem" dir="auto" className="my-4 break-words font-serif text-xl font-semibold leading-snug text-pine sm:text-2xl">{current.number}. {current.stem}</h2>
+        {current.review && !current.key && <p className="mb-3 text-sm text-amber-800">Ungraded · The source wording is ambiguous. You can still choose an answer.</p>}
         <fieldset aria-labelledby="practice-stem" className="space-y-2">
           {current.choices.map((choice, i) => <label key={current.id + i} className={`flex min-h-12 cursor-pointer items-start gap-3 rounded-lg border px-4 py-3 text-sm leading-relaxed focus-within:ring-2 focus-within:ring-emerald-700 ${answers[current.id] === i ? 'border-emerald-700 bg-emerald-50' : 'border-slate-200 hover:border-emerald-600'}`}>
             <input type="radio" name={'choice-' + current.id} className="mt-1 accent-emerald-800" checked={answers[current.id] === i} onChange={() => setProgress(p => ({ ...p, answers: { ...p.answers, [current.id]: i } }))}/>
@@ -101,7 +103,7 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
       <h2 ref={heading} tabIndex={-1} className="font-serif text-2xl font-semibold text-pine">Answer review</h2>
       <p className="my-2 text-sm">{answered.length} answered · {questions.length - answered.length} unanswered</p>
       {marked.length > 0 && <p className="text-sm font-semibold text-emerald-800">{correct.length} correct out of {marked.length} answers with a reference key.</p>}
-      <p className="mb-4 text-sm text-slate-600">Questions without a reference key are ungraded.</p>
+      <p className="mb-4 text-sm text-slate-600">{keyedCount} of {questions.length} questions have a reference key. Skipped and ungraded questions are excluded from your score.</p>
       <div className="mb-4 flex flex-wrap gap-2">
         {firstUnanswered >= 0 && <button type="button" className={button} onClick={() => move(firstUnanswered)}>Go to first unanswered</button>}
         {answered.length > 0 && <button type="button" className={button} onClick={() => {
@@ -114,7 +116,12 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
       <ol className="divide-y">{questions.map((q,i) => <li key={q.id} className="py-3">
         <button onClick={() => move(i)} className="text-start font-semibold text-pine underline decoration-emerald-800/40 underline-offset-2"><span dir="auto">{q.number}. {q.stem}</span></button>
         <p className="mt-1 text-sm">{answers[q.id] === undefined ? 'Unanswered' : 'Your choice · ' + q.choices[answers[q.id]]}</p>
-        {q.key && answers[q.id] !== undefined && <p className="mt-1 text-sm">{answers[q.id] === q.key.choice ? 'Correct' : 'Correct choice · ' + q.choices[q.key.choice]} · <a href={q.key.url} target="_blank" rel="noreferrer" className="text-emerald-800 underline">Dictionary reference</a></p>}
+        {q.key && answers[q.id] !== undefined && <p className="mt-1 text-sm">{answers[q.id] === q.key.choice ? 'Correct' : 'Correct choice · ' + q.choices[q.key.choice]}{!q.review && <> · <a href={q.key.url} target="_blank" rel="noreferrer" className="text-emerald-800 underline">Dictionary reference</a></>}</p>}
+        {!q.key && <p className="mt-1 text-sm font-semibold text-amber-800">Ungraded</p>}
+        {q.review && (!q.key || answers[q.id] !== undefined) && <div className="mt-2 text-sm text-slate-700">
+          <p>{q.review.explanation}</p>
+          <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1">{q.review.references.map(ref => <a key={ref.url} href={ref.url} target="_blank" rel="noreferrer" className="text-emerald-800 underline">{ref.label}</a>)}</div>
+        </div>}
       </li>)}</ol>
     </section>}
   </>

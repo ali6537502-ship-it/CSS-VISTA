@@ -20,6 +20,7 @@ export interface Question {
   choices: string[]
   extract: number
   instruction?: string
+  review?: { explanation: string; references: { label: string; url: string }[] }
   key?: { choice: number; url: string }
 }
 export interface PaperContent { questions: Question[]; extracts: Extract[] }

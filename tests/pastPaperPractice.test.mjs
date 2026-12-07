@@ -50,3 +50,15 @@ test('vocabulary directions and reference answers stay with the right question',
   assert.equal(qs[10].choices[qs[10].key.choice], 'Evasiveness')
   assert.equal(qs[11].key, undefined)
 })
+
+test('Sociology 2001 keys match the independent review and expose the three uncertain items', () => {
+  const paper = pack('sociology')['2001']
+  assert.equal(paper.questions.map(q => q.key ? 'ABCD'[q.key.choice] : '-').join(''), 'BACABBA-A-BBAABAAB-B')
+  assert.deepEqual(paper.questions.filter(q => !q.key).map(q => q.number), ['8','10','19'])
+  for (const q of paper.questions) {
+    assert.ok(q.review.explanation.length > 40)
+    assert.ok(q.review.references.every(ref => ref.label && new URL(ref.url).protocol === 'https:'))
+    if (q.key) assert.equal(q.key.url, q.review.references[0].url)
+  }
+  assert.match(paper.questions[18].review.explanation, /levirate/)
+})

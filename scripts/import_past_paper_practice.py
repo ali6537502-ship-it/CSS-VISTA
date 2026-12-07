@@ -92,6 +92,21 @@ def write(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf8')
 
 
+def apply_review(questions, review_path):
+    reviews = {r['id']: r for r in json.loads(review_path.read_text(encoding='utf8'))}
+    if set(reviews) != {q['id'] for q in questions}:
+        raise ValueError(f'Question text changed; recheck the editorial review in {review_path}')
+    for q in questions:
+        review = reviews[q['id']]
+        if correction := review.get('displayCorrection'):
+            i = correction['index']
+            assert q['choices'][i] == correction['from']
+            q['choices'][i] = correction['to']
+        q['review'] = {'explanation': review['explanation'], 'references': review['references']}
+        if 'answer' in review:
+            q['key'] = {'choice': q['choices'].index(review['answer']), 'url': safe_url(review['references'][0]['url'])}
+
+
 def build(rows):
     subjects = defaultdict(lambda: defaultdict(list))
     for row in rows:
@@ -115,6 +130,9 @@ def build(rows):
                     if q['id'] not in seen:
                         questions.append(q)
                         seen.add(q['id'])
+            review_path = Path(__file__).parent / 'past-paper-reviews' / f'{slug(subject)}-{paper_id}.json'
+            if review_path.exists():
+                apply_review(questions, review_path)
             pack[paper_id] = {'questions': questions, 'extracts': extracts}
             entries.append({'id': paper_id, 'year': year, 'name': name, 'count': len(questions)})
         key = slug(subject)
