@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "Native notes: create, autosave and refresh retain the exact text",
+    "Published Current Affairs: direct reader, native save, refresh, reopen and removal",
+    "Published public briefing deep link opens and refreshes with HTTP 200",
+    "Revision flashcard reveals a published fact and opens its source story"
+  ],
+  "errors": []
+}

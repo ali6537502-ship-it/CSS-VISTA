@@ -1,0 +1,30 @@
+[
+  {
+    "check": "typecheck",
+    "exit": 0,
+    "seconds": 17.9,
+    "log": "before-typecheck.log",
+    "node": "v26.13.0"
+  },
+  {
+    "check": "lint",
+    "exit": 0,
+    "seconds": 26.63,
+    "log": "before-lint.log",
+    "node": "v26.13.0"
+  },
+  {
+    "check": "test:all",
+    "exit": 1,
+    "seconds": 2.09,
+    "log": "before-test-all.log",
+    "node": "v26.13.0"
+  },
+  {
+    "check": "build",
+    "exit": 1,
+    "seconds": 35.18,
+    "log": "before-build.log",
+    "node": "v26.13.0"
+  }
+]

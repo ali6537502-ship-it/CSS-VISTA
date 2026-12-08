@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { Bookmark, BookOpenText, Clock3, FolderPlus, Search, Sparkles, Tags, X } from 'lucide-react'
@@ -100,7 +101,7 @@ export default function AccountVistagram() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-50/60">
+    <MainContent className="min-h-screen bg-slate-50/60">
       <div className="mx-auto max-w-6xl px-4 py-8 sm:py-11">
         <header className="rounded-3xl border border-emerald-900/10 bg-gradient-to-br from-emerald-950 to-emerald-800 p-6 text-white shadow-sm sm:p-8">
           <div className="flex flex-wrap items-start justify-between gap-5">
@@ -162,6 +163,6 @@ export default function AccountVistagram() {
           </section>
         )}
       </div>
-    </main>
+    </MainContent>
   )
 }

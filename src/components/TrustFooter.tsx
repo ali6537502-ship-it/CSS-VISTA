@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { MPT_HIBERNATED } from '@/lib/featureHibernation'
 import { useLocation } from 'react-router'
 import { site } from '@/data/site'
+import NotificationCenter from './NotificationCenter'
 import PrivacyChoicesButton from './PrivacyChoicesButton'
 
 export default function TrustFooter() {
@@ -28,7 +29,7 @@ export default function TrustFooter() {
             <Link className="hover:text-pine" to="/privacy-policy">Privacy</Link>
             <Link className="hover:text-pine" to="/terms-and-conditions">Terms</Link>
             <Link className="hover:text-pine" to="/contact">Contact</Link>
-            <PrivacyChoicesButton key={location.key} className="hover:text-pine" />
+            <NotificationCenter/><PrivacyChoicesButton key={location.key} className="hover:text-pine" />
           </nav>
         </footer>
       </>
@@ -38,7 +39,7 @@ export default function TrustFooter() {
   return (
     <>
       <style>{`.cssv-site-footer{display:none!important}`}</style>
-      <footer className="border-t bg-white pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-0" aria-label="CSS Vista footer">
+      <footer className="vista-public-footer border-t bg-white pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-0" aria-label="CSS Vista footer">
         <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 sm:grid-cols-2 lg:grid-cols-4">
           <section>
             <Link to="/" className="inline-flex items-center" aria-label="CSS Vista home">
@@ -64,6 +65,7 @@ export default function TrustFooter() {
               <li><Link className="hover:text-pine" to="/about">About CSS Vista</Link></li>
               <li><Link className="hover:text-pine" to="/contact">Contact</Link></li>
               <li><Link className="hover:text-pine" to="/mentors">Mentors</Link></li>
+              <li><NotificationCenter/></li>
               <li><Link className="hover:text-pine" to="/editorial-policy">Editorial & Corrections Policy</Link></li>
               <li><a className="hover:text-pine" href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener noreferrer">FPSC Official Website</a></li>
             </ul>

@@ -144,18 +144,18 @@ export default function AnswerWriting() {
                 {secondsLeft === 0 && <Badge tone="red">Time up</Badge>}
               </div>
 
-              <div className="grid gap-4 p-4 lg:grid-cols-4">
+              <div className="answer-manuscript">
                 <label className="block text-xs font-semibold uppercase tracking-wide text-muted-foreground">Outline
-                  <textarea value={outline} onChange={(e) => setOutline(e.target.value)} rows={12} placeholder="I. Introduction&#10;II. Background&#10;III. …" className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
+                  <textarea value={outline} onChange={(e) => setOutline(e.target.value)} rows={5} placeholder="I. Introduction&#10;II. Background&#10;III. …" className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
                 </label>
                 <label className="block text-xs font-semibold uppercase tracking-wide text-muted-foreground">Introduction
-                  <textarea value={intro} onChange={(e) => setIntro(e.target.value)} rows={12} className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
+                  <textarea value={intro} onChange={(e) => setIntro(e.target.value)} rows={5} className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
                 </label>
                 <label className="block text-xs font-semibold uppercase tracking-wide text-muted-foreground">Main answer
                   <textarea value={body} onChange={(e) => setBody(e.target.value)} rows={12} className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
                 </label>
                 <label className="block text-xs font-semibold uppercase tracking-wide text-muted-foreground">Conclusion
-                  <textarea value={conclusion} onChange={(e) => setConclusion(e.target.value)} rows={12} className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
+                  <textarea value={conclusion} onChange={(e) => setConclusion(e.target.value)} rows={5} className="mt-1.5 w-full rounded-md border border-input p-3 text-sm font-normal normal-case tracking-normal outline-none focus:ring-2 focus:ring-ring" />
                 </label>
               </div>
 

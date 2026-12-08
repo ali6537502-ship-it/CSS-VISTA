@@ -88,13 +88,13 @@ test('the checked PPSC sources, supplied PDFs and stable study records agree', (
 
 test('homepage, navigation and prerender use the same public PMS Vista destination',()=>{
   const home=readFileSync('src/pages/Home.tsx','utf8')
-  const menu=readFileSync('src/components/Layout.tsx','utf8')
+  const menu=readFileSync('src/features/redesign/navigation.ts','utf8')
   const cards=readFileSync('src/data/homeCards.ts','utf8')
   const app=readFileSync('src/App.tsx','utf8')
   const prerender=readFileSync('scripts/prerender/routes.tsx','utf8')
-  assert.match(home,/Free Punjab PMS preparation/)
-  assert.match(home,/<Link to="\/pms-vista"/)
-  assert.match(menu,/PMS Vista — Free PMS Preparation/)
+  assert.match(home,/Explore PMS Vista/)
+  assert.match(home,/to="\/pms-vista"/)
+  assert.match(menu,/PMS preparation/)
   assert.match(cards,/id: 'pms-vista'/)
   assert.match(app,/path="\/pms-vista"/)
   assert.match(app,/path="\/pms-vista\/syllabus\/:subject"/)

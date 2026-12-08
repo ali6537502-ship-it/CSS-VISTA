@@ -1,6 +1,8 @@
+import { PageHeader } from '@/components/shared'
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
-import { BookOpenText, Search, Sparkles, UserRound, X } from 'lucide-react'
+import { BookOpenText, Search, UserRound, X } from 'lucide-react'
 import { useAccount } from '@/lib/accountContext'
 import { loadVistagramIndex, vistagramIndexNow } from '@/features/vistagram/api'
 import VistagramPostCard from '@/features/vistagram/PostCard'
@@ -52,24 +54,15 @@ export default function Vistagram() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-50/60">
-      <section className="border-b border-emerald-900/10 bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-800 text-white">
-        <div className="mx-auto max-w-6xl px-4 py-10 sm:py-14">
-          <div className="flex flex-wrap items-start justify-between gap-6">
-            <div className="max-w-3xl">
-              <p className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-[.18em] text-amber-300"><Sparkles className="h-4 w-4" /> CSS Vistagram</p>
-              <h1 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-5xl">Read something worth remembering.</h1>
-              <p className="mt-4 max-w-2xl text-sm leading-7 text-emerald-50/85 sm:text-base">A public stream of concepts, explainers, articles, data and exam-relevant ideas published by CSS VISTA. Read freely, then use a free account to save, organise and revisit what matters to you.</p>
-            </div>
+    <MainContent className="min-h-screen bg-slate-50/60">
+      <PageHeader title="CSS Vistagram" description="Explore CSS concepts, data and exam explainers by topic. Open an article to read it, save it to a collection or follow its topic.">
             <Link
               to={user ? '/account/vistagram' : '/account?returnTo=%2Faccount%2Fvistagram'}
-              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 text-sm font-bold text-white backdrop-blur hover:bg-white/15"
+              className="inline-flex min-h-11 items-center gap-2 vista-publication-link"
             >
               <UserRound className="h-4 w-4" /> {user ? 'Open My CSS Vistagram' : 'Sign in for My Vistagram'}
             </Link>
-          </div>
-        </div>
-      </section>
+      </PageHeader>
 
       <div className="mx-auto max-w-6xl px-4 py-7 sm:py-10">
         <section className="rounded-2xl border border-slate-200 bg-white p-3 shadow-sm sm:p-4" aria-label="Search and filter Vistagram">
@@ -115,6 +108,6 @@ export default function Vistagram() {
           <section className="mt-8 rounded-2xl border border-dashed bg-white p-10 text-center text-sm text-slate-500">No Vistagram post matches this search or category.</section>
         )}
       </div>
-    </main>
+    </MainContent>
   )
 }

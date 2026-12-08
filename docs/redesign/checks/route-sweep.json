@@ -1,0 +1,3497 @@
+{
+  "conditions": "Local loopback preview; synthetic account API fixture; unknown API requests explicitly return 503. Rendering and errors are separate from native functional verification.",
+  "result": [
+    {
+      "family": "/",
+      "template": "Home",
+      "route": "/",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "000-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "000-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/",
+      "title": "Everything you need to prepare. One platform. Completely free.",
+      "feedback": []
+    },
+    {
+      "family": "/100-million-trees",
+      "template": "PunjabTrees",
+      "route": "/100-million-trees",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "001-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "001-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/100-million-trees",
+      "title": "100 million trees.One greener Punjab.",
+      "feedback": []
+    },
+    {
+      "family": "/start-css",
+      "template": "StartCSS",
+      "route": "/start-css",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "002-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "002-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/start-css",
+      "title": "Start CSS",
+      "feedback": []
+    },
+    {
+      "family": "/pms-vista",
+      "template": "PmsVista",
+      "route": "/pms-vista",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "003-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "003-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/pms-vista",
+      "title": "Free PMS preparation in Punjab - PMS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/pms-vista/syllabus/:subject",
+      "template": "PmsVistaSubject",
+      "route": "/pms-vista/syllabus/optional-law",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "004-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "004-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/pms-vista/syllabus/optional-law",
+      "title": "PMS Law syllabus - free study guide",
+      "feedback": []
+    },
+    {
+      "family": "/pms-vista/syllabus/:subject",
+      "template": "PmsVistaSubject",
+      "route": "/pms-vista/syllabus/compulsory-urdu-essay-precis-comprehension-grammar-and-translation-etc",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "005-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "005-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/pms-vista/syllabus/compulsory-urdu-essay-precis-comprehension-grammar-and-translation-etc",
+      "title": "PMS Urdu (Essay, Precis, Comprehension, Grammar and Translation etc.) syllabus - free study guide",
+      "feedback": []
+    },
+    {
+      "family": "/css-vista",
+      "template": "CssVista",
+      "route": "/css-vista",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "006-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "006-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-vista",
+      "title": "CSS optional subjects, organized for daily study",
+      "feedback": []
+    },
+    {
+      "family": "/css-vista/syllabus/:subject",
+      "template": "CssVistaSubject",
+      "route": "/css-vista/syllabus/law",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "007-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "007-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-vista/syllabus/law",
+      "title": "Law - syllabus and preparation commands",
+      "feedback": []
+    },
+    {
+      "family": "/css-vista/syllabus/:subject",
+      "template": "CssVistaSubject",
+      "route": "/css-vista/syllabus/town-planning-urban-management",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "008-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "008-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-vista/syllabus/town-planning-urban-management",
+      "title": "Town Planning & Urban Management - syllabus and preparation commands",
+      "feedback": []
+    },
+    {
+      "family": "/gsa-tutor",
+      "template": "GSATutor",
+      "route": "/gsa-tutor",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "009-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "009-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/gsa-tutor",
+      "title": "GSA Tutor",
+      "feedback": []
+    },
+    {
+      "family": "/subjects/compulsory",
+      "template": "CompulsoryList",
+      "route": "/subjects/compulsory",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "010-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "010-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/subjects/compulsory",
+      "title": "Compulsory Subjects",
+      "feedback": []
+    },
+    {
+      "family": "/subjects/compulsory/precis-composition",
+      "template": "Redirect",
+      "route": "/subjects/compulsory/precis-composition",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "011-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "011-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/precis",
+      "title": "CSS Vista Preci Mentor",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry handbook"
+      ]
+    },
+    {
+      "family": "/subjects/compulsory/:slug",
+      "template": "SubjectDetail",
+      "route": "/subjects/compulsory/essay",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "012-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "012-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/subjects/compulsory/essay",
+      "title": "English Essay",
+      "feedback": []
+    },
+    {
+      "family": "/subjects/compulsory/:slug",
+      "template": "SubjectDetail",
+      "route": "/subjects/compulsory/general-science-ability",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "013-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "013-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/subjects/compulsory/general-science-ability",
+      "title": "General Science & Ability",
+      "feedback": []
+    },
+    {
+      "family": "/subjects/optional",
+      "template": "OptionalSubjects",
+      "route": "/subjects/optional",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "014-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "014-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/subjects/optional",
+      "title": "Optional Subjects Directory",
+      "feedback": []
+    },
+    {
+      "family": "/subjects/selector",
+      "template": "SubjectSelector",
+      "route": "/subjects/selector",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "015-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "015-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/subjects/selector",
+      "title": "Optional Subject Selection Tool",
+      "feedback": []
+    },
+    {
+      "family": "/notes",
+      "template": "NotesLibrary",
+      "route": "/notes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "016-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "016-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/notes",
+      "title": "CSS Notes by Sir Ali Hassan Sargana",
+      "feedback": []
+    },
+    {
+      "family": "/notes/view/:productId/:documentId",
+      "template": "NoteViewer",
+      "route": "/notes/view/european-history/french-revolution",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "017-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "017-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/notes/view/european-history/french-revolution",
+      "title": "Events of the French Revolution (1789–1799)",
+      "feedback": []
+    },
+    {
+      "family": "/past-papers",
+      "template": "PastPapers",
+      "route": "/past-papers",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "018-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "018-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/past-papers",
+      "title": "Past Papers",
+      "feedback": []
+    },
+    {
+      "family": "/past-papers/:exam/:year",
+      "template": "PastPapers",
+      "route": "/past-papers/css/2016",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "019-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "019-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/past-papers/css/2016",
+      "title": "CSS 2016 Past Papers",
+      "feedback": []
+    },
+    {
+      "family": "/past-papers/:exam/:year",
+      "template": "PastPapers",
+      "route": "/past-papers/view/ppsc-2023-21-code-72-deputy-secretary-controller-of-examinations-assistant-secretary-assistant-controller-of-examinations-boards-of-intermediate-and-secondary-education",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "020-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "020-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/past-papers/view/ppsc-2023-21-code-72-deputy-secretary-controller-of-examinations-assistant-secretary-assistant-controller-of-examinations-boards-of-intermediate-and-secondary-education",
+      "title": "PPSC 2023 Code-72 Deputy Secretary Controller of Examinations Assistant Secretary Assistant Controller of Examinations Boards of Intermediate and Secondary Education Past Paper",
+      "feedback": []
+    },
+    {
+      "family": "/css-mcqs",
+      "template": "CssSubjectMcqs",
+      "route": "/css-mcqs",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "021-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "021-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-mcqs",
+      "title": "All CSS Subject MCQs",
+      "feedback": []
+    },
+    {
+      "family": "/essay",
+      "template": "EssayModule",
+      "route": "/essay",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "022-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "022-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/essay",
+      "title": "Learn English Essay with Miss Sadia Zahoor, PAS",
+      "feedback": []
+    },
+    {
+      "family": "/study-material",
+      "template": "StudyMaterial",
+      "route": "/study-material",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "023-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "023-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material",
+      "title": "Islamic Studies references and essay themes",
+      "feedback": []
+    },
+    {
+      "family": "/resources",
+      "template": "ResearchResources",
+      "route": "/resources",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "024-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "024-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/resources",
+      "title": "Research & Data Library",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/essay-themes",
+      "template": "EssayThemes",
+      "route": "/study-material/essay-themes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "025-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "025-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/essay-themes",
+      "title": "Essay Themes 2027 - Research Roadmap",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/essay-themes/:slug",
+      "template": "EssayThemeDetail",
+      "route": "/study-material/essay-themes/extremism-intolerance-and-social-cohesion",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "026-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "026-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/essay-themes/extremism-intolerance-and-social-cohesion",
+      "title": "Extremism, Intolerance & Social Cohesion",
+      "feedback": [
+        "The full roadmap could not be downloaded. Check your connection and reload the page."
+      ]
+    },
+    {
+      "family": "/study-material/essay-themes/:slug",
+      "template": "EssayThemeDetail",
+      "route": "/study-material/essay-themes/palestine-international-law-and-crisis-of-global-governance",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "027-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "027-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/essay-themes/palestine-international-law-and-crisis-of-global-governance",
+      "title": "Palestine, International Law & Crisis of Global Governance",
+      "feedback": [
+        "The full roadmap could not be downloaded. Check your connection and reload the page."
+      ]
+    },
+    {
+      "family": "/study-material/islamic-studies",
+      "template": "IslamicReferences",
+      "route": "/study-material/islamic-studies",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "028-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "028-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/islamic-studies",
+      "title": "Islamic Studies Reference Bank",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/islamic-studies/:chapter",
+      "template": "IslamicReferenceChapter",
+      "route": "/study-material/islamic-studies/islam-and-the-world",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "029-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "029-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/islamic-studies/islam-and-the-world",
+      "title": "Islam and the World",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/islamic-studies/:chapter",
+      "template": "IslamicReferenceChapter",
+      "route": "/study-material/islamic-studies/public-administration-and-governance",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "030-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "030-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/islamic-studies/public-administration-and-governance",
+      "title": "Public Administration and Governance in Islam",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/islamic-studies/:chapter/:topic",
+      "template": "IslamicReferenceTopic",
+      "route": "/study-material/islamic-studies/sirah-of-the-prophet/diplomat",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "031-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "031-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/islamic-studies/sirah-of-the-prophet/diplomat",
+      "title": "Diplomat",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/islamic-studies/:chapter/:topic",
+      "template": "IslamicReferenceTopic",
+      "route": "/study-material/islamic-studies/public-administration-and-governance/letters-attributed-to-umar-and-ali-texts-and-provenance",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "032-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "032-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/islamic-studies/public-administration-and-governance/letters-attributed-to-umar-and-ali-texts-and-provenance",
+      "title": "Letters attributed to Umar and Ali: texts and provenance",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/optional",
+      "template": "OptionalNotes",
+      "route": "/study-material/optional",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "033-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "033-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/optional",
+      "title": "CSS Optional Subject Notes",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/optional/:subject",
+      "template": "OptionalSubjectNotes",
+      "route": "/study-material/optional/law",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "034-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "034-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/optional/law",
+      "title": "Law",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/optional/:subject",
+      "template": "OptionalSubjectNotes",
+      "route": "/study-material/optional/town-planning-and-urban-management",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "035-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "035-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/optional/town-planning-and-urban-management",
+      "title": "Town Planning & Urban Management",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/optional/:subject/:topic",
+      "template": "OptionalTopicNotes",
+      "route": "/study-material/optional/botany/cytology",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "036-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "036-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/optional/botany/cytology",
+      "title": "VII. Cytology",
+      "feedback": []
+    },
+    {
+      "family": "/study-material/optional/:subject/:topic",
+      "template": "OptionalTopicNotes",
+      "route": "/study-material/optional/history-of-pakistan-and-india/constitutional-and-political-reforms-under-the-british-1858-1947",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "037-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "037-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-material/optional/history-of-pakistan-and-india/constitutional-and-political-reforms-under-the-british-1858-1947",
+      "title": "3. Constitutional and Political Reforms under the British (1858–1947)",
+      "feedback": []
+    },
+    {
+      "family": "/mpt",
+      "template": "MPTPrep",
+      "route": "/mpt",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "038-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "038-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/",
+      "title": "Everything you need to prepare. One platform. Completely free.",
+      "feedback": []
+    },
+    {
+      "family": "/mpt/bank/:bankId",
+      "template": "MPTQuestionBank",
+      "route": "/mpt/bank/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "039-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "039-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/",
+      "title": "Everything you need to prepare. One platform. Completely free.",
+      "feedback": []
+    },
+    {
+      "family": "/current-affairs",
+      "template": "CurrentAffairs",
+      "route": "/current-affairs",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "040-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "040-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/current-affairs",
+      "title": "Global Pakistan Affairs Expanded",
+      "feedback": []
+    },
+    {
+      "family": "/vistagram",
+      "template": "Vistagram",
+      "route": "/vistagram",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "041-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "041-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/vistagram",
+      "title": "CSS Vistagram",
+      "feedback": []
+    },
+    {
+      "family": "/vistagram/:slug",
+      "template": "VistagramArticle",
+      "route": "/vistagram/vaccines-immune-memory-gsa",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "042-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "042-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/vistagram/vaccines-immune-memory-gsa",
+      "title": "How Vaccines Build Immune Memory: Antigens, Antibodies and Protection",
+      "feedback": []
+    },
+    {
+      "family": "/vistagram/:slug",
+      "template": "VistagramArticle",
+      "route": "/vistagram/vocational-skills-in-pakistan-competency-standards-apprenticeships-and-recognition-of-learning",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "043-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "043-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/vistagram/vocational-skills-in-pakistan-competency-standards-apprenticeships-and-recognition-of-learning",
+      "title": "Vocational Skills in Pakistan: Competency Standards, Apprenticeships and Recognition of Learning",
+      "feedback": []
+    },
+    {
+      "family": "/answer-writing",
+      "template": "AnswerWriting",
+      "route": "/answer-writing",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "044-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "044-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/answer-writing",
+      "title": "Answer-Writing Practice",
+      "feedback": []
+    },
+    {
+      "family": "/test-series",
+      "template": "TestSeries",
+      "route": "/test-series",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "045-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "045-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/test-series",
+      "title": "Customized Written Test Series",
+      "feedback": []
+    },
+    {
+      "family": "/study-tools",
+      "template": "StudyTools",
+      "route": "/study-tools",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "046-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "046-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-tools",
+      "title": "Study Tools",
+      "feedback": []
+    },
+    {
+      "family": "/lucky-draw",
+      "template": "LuckyDraw",
+      "route": "/lucky-draw",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "047-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "047-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/lucky-draw",
+      "title": "Lucky Draw & Name Picker",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture."
+      ]
+    },
+    {
+      "family": "/css-eligibility-calculator",
+      "template": "CssEligibilityCalculator",
+      "route": "/css-eligibility-calculator",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "048-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "048-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-eligibility-calculator",
+      "title": "CSS Age & Attempts Calculator",
+      "feedback": []
+    },
+    {
+      "family": "/photo-compressor",
+      "template": "PhotoCompressor",
+      "route": "/photo-compressor",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "049-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "049-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/photo-compressor",
+      "title": "Photo Size Reducer",
+      "feedback": []
+    },
+    {
+      "family": "/games",
+      "template": "Games",
+      "route": "/games",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "050-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "050-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/games",
+      "title": "Interactive Practice",
+      "feedback": []
+    },
+    {
+      "family": "/psych-viva",
+      "template": "PsychViva",
+      "route": "/psych-viva",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "051-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "051-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/psych-viva",
+      "title": "Psychological Assessment & Viva Voce",
+      "feedback": []
+    },
+    {
+      "family": "/fpsc-updates",
+      "template": "FpscUpdates",
+      "route": "/fpsc-updates",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "052-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "052-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/fpsc-updates",
+      "title": "FPSC Notifications & CSS Results",
+      "feedback": []
+    },
+    {
+      "family": "/mentors",
+      "template": "Mentors",
+      "route": "/mentors",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "053-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "053-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/mentors",
+      "title": "Mentors & Contact",
+      "feedback": []
+    },
+    {
+      "family": "/services",
+      "template": "Services",
+      "route": "/services",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "054-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "054-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/services",
+      "title": "CSS Services Guide",
+      "feedback": []
+    },
+    {
+      "family": "/analysis",
+      "template": "Analysis",
+      "route": "/analysis",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "055-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "055-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/analysis",
+      "title": "Success & Failure Analysis",
+      "feedback": []
+    },
+    {
+      "family": "/grammar-vocabulary",
+      "template": "GrammarVocab",
+      "route": "/grammar-vocabulary",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "056-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "056-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/grammar-vocabulary",
+      "title": "Vocabulary and Daily Challenge",
+      "feedback": []
+    },
+    {
+      "family": "/dashboard",
+      "template": "Dashboard",
+      "route": "/dashboard",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "057-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "057-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/dashboard",
+      "title": "My Performance",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/daily-challenge",
+      "template": "GrammarVocab",
+      "route": "/daily-challenge",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "058-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "058-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/daily-challenge",
+      "title": "Vocabulary and Daily Challenge",
+      "feedback": []
+    },
+    {
+      "family": "/gk",
+      "template": "GKWorld",
+      "route": "/gk",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "059-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "059-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/gk",
+      "title": "GK World",
+      "feedback": []
+    },
+    {
+      "family": "/one-liner-gk",
+      "template": "OneLinerGK",
+      "route": "/one-liner-gk",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "060-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "060-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/one-liner-gk",
+      "title": "One-Liner GK Questions",
+      "feedback": []
+    },
+    {
+      "family": "/language-grammar",
+      "template": "LanguageGrammar",
+      "route": "/language-grammar",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "061-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "061-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/language-grammar",
+      "title": "Urdu & English Grammar",
+      "feedback": []
+    },
+    {
+      "family": "/grammar-course",
+      "template": "GrammarCourse",
+      "route": "/grammar-course",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "062-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "062-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/grammar-course",
+      "title": "English Grammar Master Course",
+      "feedback": []
+    },
+    {
+      "family": "/lectures",
+      "template": "Lectures",
+      "route": "/lectures",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "063-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "063-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/lectures",
+      "title": "CSS Vista Lectures",
+      "feedback": []
+    },
+    {
+      "family": "/handwritten-notes",
+      "template": "HandwrittenNotes",
+      "route": "/handwritten-notes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "064-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "064-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/handwritten-notes",
+      "title": "Handwritten Notes by Miss Sadia Zahoor, PAS",
+      "feedback": []
+    },
+    {
+      "family": "/study-planner",
+      "template": "StudyPlanner",
+      "route": "/study-planner",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "065-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "065-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/study-planner",
+      "title": "CSS Vista",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/answer-evaluation",
+      "template": "AnswerEvaluation",
+      "route": "/answer-evaluation",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "066-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "066-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/answer-evaluation",
+      "title": "Answer Evaluation by Miss Sadia Zahoor, PAS",
+      "feedback": []
+    },
+    {
+      "family": "/past-papers/view/:id",
+      "template": "PastPaperOpen",
+      "route": "/past-papers/view/mpt-2022",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "067-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "067-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/past-papers/view/mpt-2022",
+      "title": "CSS MPT 2022 Screening Test Past Paper",
+      "feedback": []
+    },
+    {
+      "family": "/past-papers/view/:id",
+      "template": "PastPaperOpen",
+      "route": "/past-papers/view/ppsc-2023-21-code-72-deputy-secretary-controller-of-examinations-assistant-secretary-assistant-controller-of-examinations-boards-of-intermediate-and-secondary-education",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "068-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "068-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/past-papers/view/ppsc-2023-21-code-72-deputy-secretary-controller-of-examinations-assistant-secretary-assistant-controller-of-examinations-boards-of-intermediate-and-secondary-education",
+      "title": "PPSC 2023 Code-72 Deputy Secretary Controller of Examinations Assistant Secretary Assistant Controller of Examinations Boards of Intermediate and Secondary Education Past Paper",
+      "feedback": []
+    },
+    {
+      "family": "/live-theme-demos",
+      "template": "LiveThemeDemos",
+      "route": "/live-theme-demos",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "069-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "069-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/live-theme-demos",
+      "title": "Choose the motion, not a new logo",
+      "feedback": []
+    },
+    {
+      "family": "/fpsc-syllabus",
+      "template": "FpscSyllabus",
+      "route": "/fpsc-syllabus",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "070-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "070-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/fpsc-syllabus",
+      "title": "FPSC Syllabus & Study Planner",
+      "feedback": []
+    },
+    {
+      "family": "/css-past-paper-analysis",
+      "template": "CssPastPaperAnalysis",
+      "route": "/css-past-paper-analysis",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "071-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "071-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-past-paper-analysis",
+      "title": "CSS Past Paper Analysis",
+      "feedback": []
+    },
+    {
+      "family": "/gk/cat/:slug",
+      "template": "GKCategory",
+      "route": "/gk/cat/flags",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "072-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "072-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/gk/cat/flags",
+      "title": "Flags",
+      "feedback": []
+    },
+    {
+      "family": "/gk/cat/:slug",
+      "template": "GKCategory",
+      "route": "/gk/cat/international-organisations",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "073-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "073-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/gk/cat/international-organisations",
+      "title": "International Organisations",
+      "feedback": []
+    },
+    {
+      "family": "/gk/quiz",
+      "template": "GKQuiz",
+      "route": "/gk/quiz",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "074-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "074-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/gk/quiz",
+      "title": "Random GK Quiz",
+      "feedback": []
+    },
+    {
+      "family": "/five-minute",
+      "template": "GKQuiz",
+      "route": "/five-minute",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "075-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "075-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/five-minute",
+      "title": "Daily Five-Minute Challenge",
+      "feedback": []
+    },
+    {
+      "family": "/mistakes",
+      "template": "Mistakes",
+      "route": "/mistakes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "076-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "076-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/mistakes",
+      "title": "Mistake Notebook",
+      "feedback": []
+    },
+    {
+      "family": "/answer-timer",
+      "template": "AnswerTimer",
+      "route": "/answer-timer",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "077-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "077-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/answer-timer",
+      "title": "Handwritten Answer Timer",
+      "feedback": []
+    },
+    {
+      "family": "/checklists",
+      "template": "Checklists",
+      "route": "/checklists",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "078-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "078-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/checklists",
+      "title": "CSS MPT Application Checklist",
+      "feedback": []
+    },
+    {
+      "family": "/books",
+      "template": "BooksPage",
+      "route": "/books",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "079-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "079-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/books",
+      "title": "Books by Sir Ali",
+      "feedback": []
+    },
+    {
+      "family": "/journal",
+      "template": "VistaJournal",
+      "route": "/journal",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "080-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "080-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal",
+      "title": "VISTA Journal",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-ali-hassan",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-ali-hassan",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "081-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "081-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-ali-hassan",
+      "title": "When the Pacific Breathes Fire, Pakistan Burns",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-eid-eve-chaman-phatak",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-eid-eve-chaman-phatak",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "082-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "082-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-eid-eve-chaman-phatak",
+      "title": "When Eid Turns to Ash - the Chaman Phatak Bombing",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-machines-at-war",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-machines-at-war",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "083-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "083-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-machines-at-war",
+      "title": "Machines at War: The AI Question Nobody in Islamabad Is Asking",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-power-without-peace",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-power-without-peace",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "084-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "084-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-power-without-peace",
+      "title": "Power Without Peace",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-the-next-48-hours",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-the-next-48-hours",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "085-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "085-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-the-next-48-hours",
+      "title": "The Next 48 Hours - Between Blockade and Bargain",
+      "feedback": []
+    },
+    {
+      "family": "/journal/opinion-harassers-calculus",
+      "template": "JournalArchiveArticle",
+      "route": "/journal/opinion-harassers-calculus",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "086-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "086-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal/opinion-harassers-calculus",
+      "title": "Why Harassers Dare - the Harasser’s Calculus",
+      "feedback": []
+    },
+    {
+      "family": "/opinions",
+      "template": "Redirect",
+      "route": "/opinions",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "087-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "087-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/journal",
+      "title": "VISTA Journal",
+      "feedback": []
+    },
+    {
+      "family": "/account",
+      "template": "Account",
+      "route": "/account",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "088-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "088-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/dashboard",
+      "template": "AccountHome",
+      "route": "/account/dashboard",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "089-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "089-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/subjects",
+      "template": "AccountSubjects",
+      "route": "/account/subjects",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "090-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "090-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/subjects",
+      "title": "My Subjects",
+      "feedback": []
+    },
+    {
+      "family": "/account/practice",
+      "template": "AccountPractice",
+      "route": "/account/practice",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "091-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "091-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/practice",
+      "title": "General Science lessons and quizzes",
+      "feedback": []
+    },
+    {
+      "family": "/account/directory",
+      "template": "AccountDirectory",
+      "route": "/account/directory",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "092-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "092-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/directory",
+      "title": "Feature finder",
+      "feedback": []
+    },
+    {
+      "family": "/account/more",
+      "template": "AccountMore",
+      "route": "/account/more",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "093-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "093-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/more",
+      "title": "All account features",
+      "feedback": []
+    },
+    {
+      "family": "/account/plan",
+      "template": "StudyPlanner",
+      "route": "/account/plan",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "094-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "094-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/plan",
+      "title": "CSS Vista",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/account/tasks",
+      "template": "AccountTasks",
+      "route": "/account/tasks",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "095-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "095-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/tasks",
+      "title": "CSS Vista",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/account/progress",
+      "template": "AccountProgress",
+      "route": "/account/progress",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "096-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "096-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/progress",
+      "title": "My Performance",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/account/gsa-tutor",
+      "template": "GSATutor",
+      "route": "/account/gsa-tutor",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "097-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "097-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/gsa-tutor",
+      "title": "GSA Tutor",
+      "feedback": []
+    },
+    {
+      "family": "/account/fitness-coach",
+      "template": "FitnessCoach",
+      "route": "/account/fitness-coach",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "098-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "098-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/fitness-coach",
+      "title": "Personal Fitness Coach",
+      "feedback": []
+    },
+    {
+      "family": "/account/english",
+      "template": "AccountEnglish",
+      "route": "/account/english",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "099-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "099-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/english",
+      "title": "Daily English",
+      "feedback": []
+    },
+    {
+      "family": "/account/resources",
+      "template": "AccountResources",
+      "route": "/account/resources",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "100-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "100-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/resources",
+      "title": "My Vista Resources",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/expression",
+      "template": "AccountExpression",
+      "route": "/account/expression",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "101-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "101-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/expression",
+      "title": "English Expression",
+      "feedback": []
+    },
+    {
+      "family": "/account/precis",
+      "template": "AccountPrecis",
+      "route": "/account/precis",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "102-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "102-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/precis",
+      "title": "CSS Vista Preci Mentor",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry handbook"
+      ]
+    },
+    {
+      "family": "/account/argumentation",
+      "template": "AccountSkills",
+      "route": "/account/argumentation",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "103-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "103-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/argumentation",
+      "title": "Argumentation Skills Builder",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/analytical-skills",
+      "template": "AccountSkills",
+      "route": "/account/analytical-skills",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "104-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "104-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/analytical-skills",
+      "title": "Analytical Skills Builder",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/essay-builder",
+      "template": "AccountSkills",
+      "route": "/account/essay-builder",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "105-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "105-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/essay-builder",
+      "title": "Essay Themes Builder",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/handwriting",
+      "template": "AccountHandwriting",
+      "route": "/account/handwriting",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "106-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "106-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/handwriting",
+      "title": "Earlier handwritten work",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture."
+      ]
+    },
+    {
+      "family": "/account/ask-vista",
+      "template": "AccountTutor",
+      "route": "/account/ask-vista",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "107-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "107-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/ask-vista",
+      "title": "Earlier tutoring responses",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture."
+      ]
+    },
+    {
+      "family": "/account/answer-performance",
+      "template": "AccountAnswerPerformance",
+      "route": "/account/answer-performance",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "108-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "108-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/answer-performance",
+      "title": "My Answer Performance",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/preparation",
+      "template": "AccountLearning",
+      "route": "/account/preparation",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "109-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "109-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/preparation",
+      "title": "My Preparation",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Try again"
+      ]
+    },
+    {
+      "family": "/account/general-ability/*",
+      "template": "Redirect",
+      "route": "/account/general-ability/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "110-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "110-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/practice",
+      "title": "General Science lessons and quizzes",
+      "feedback": []
+    },
+    {
+      "family": "/account/membership/*",
+      "template": "Redirect",
+      "route": "/account/membership/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "111-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "111-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/settings",
+      "title": "Account & sync",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/ai-usage/*",
+      "template": "Redirect",
+      "route": "/account/ai-usage/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "112-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "112-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/progress",
+      "title": "My Performance",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture.Retry attempts"
+      ]
+    },
+    {
+      "family": "/account/revision",
+      "template": "AccountRevision",
+      "route": "/account/revision",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "113-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "113-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/revision",
+      "title": "Revision",
+      "feedback": []
+    },
+    {
+      "family": "/account/library",
+      "template": "RevisionRedirect",
+      "route": "/account/library",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "114-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "114-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/revision",
+      "title": "Revision",
+      "feedback": []
+    },
+    {
+      "family": "/account/notes",
+      "template": "MyVistaNotes / NotesProtectionPending",
+      "route": "/account/notes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "115-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "115-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/notes",
+      "title": "My Notes",
+      "feedback": [
+        "This service is unavailable in the local presentation fixture."
+      ]
+    },
+    {
+      "family": "/account/vistagram",
+      "template": "AccountVistagram",
+      "route": "/account/vistagram",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "116-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "116-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/vistagram",
+      "title": "My CSS Vistagram",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt",
+      "template": "MptArea",
+      "route": "/account/mpt",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "117-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "117-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/history",
+      "template": "MptHistory",
+      "route": "/account/mpt/history",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "118-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "118-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/performance",
+      "template": "MptPerformance",
+      "route": "/account/mpt/performance",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "119-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "119-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/mistakes",
+      "template": "MptMistakes",
+      "route": "/account/mpt/mistakes",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "120-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "120-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/question-bank",
+      "template": "MptQuestionBank",
+      "route": "/account/mpt/question-bank",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "121-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "121-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/question-bank/:mock",
+      "template": "MptQuestionBankPaper",
+      "route": "/account/mpt/question-bank/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "122-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "122-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/apply/:mock",
+      "template": "MptApply",
+      "route": "/account/mpt/apply/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "123-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "123-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/applications/:code",
+      "template": "MptApplication",
+      "route": "/account/mpt/applications/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "124-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "124-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/entrance/:mock",
+      "template": "MptEntrance",
+      "route": "/account/mpt/entrance/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "125-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "125-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/exam/:mock",
+      "template": "MptExam",
+      "route": "/account/mpt/exam/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "126-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "126-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/mpt/results/:code",
+      "template": "MptResult",
+      "route": "/account/mpt/results/test-unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "127-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "127-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/dashboard",
+      "title": "My CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/account/*",
+      "template": "AccountWorkspace",
+      "route": "/account/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "128-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "128-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 404,
+      "landed": "/account/unavailable",
+      "title": "No h1",
+      "feedback": []
+    },
+    {
+      "family": "/daily-briefing",
+      "template": "DailyBriefingIntro",
+      "route": "/daily-briefing",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "129-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "129-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/daily-briefing",
+      "title": "Understand the day.Remember what matters.",
+      "feedback": [
+        "We couldn’t load this briefingThe briefing could not be loaded. Please try again. Try again"
+      ]
+    },
+    {
+      "family": "/daily-briefing/:storyId",
+      "template": "DailyBriefingIntro",
+      "route": "/daily-briefing/00000000-0000-4000-8000-000000000001",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "130-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "130-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/daily-briefing/00000000-0000-4000-8000-000000000001",
+      "title": "No h1",
+      "feedback": [
+        "We couldn’t load this briefingThe briefing could not be loaded. Please try again. Try again"
+      ]
+    },
+    {
+      "family": "/factbook",
+      "template": "Factbook",
+      "route": "/factbook",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "131-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "131-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/factbook",
+      "title": "My Factbook",
+      "feedback": []
+    },
+    {
+      "family": "/consultation",
+      "template": "Consultation",
+      "route": "/consultation",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "132-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "132-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/consultation",
+      "title": "1-on-1 CSS Consultation",
+      "feedback": []
+    },
+    {
+      "family": "/exam-intelligence",
+      "template": "ExamIntelligence",
+      "route": "/exam-intelligence",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "133-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "133-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/exam-intelligence",
+      "title": "VISTA Exam Intelligence",
+      "feedback": []
+    },
+    {
+      "family": "/css-2026-written-result",
+      "template": "Css",
+      "route": "/css-2026-written-result",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "134-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "134-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/css-2026-written-result",
+      "title": "CSS 2026 Written Result - Qualified Candidates List",
+      "feedback": []
+    },
+    {
+      "family": "/legal",
+      "template": "LegalCentre",
+      "route": "/legal",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "135-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "135-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/legal",
+      "title": "Legal & Trust Centre",
+      "feedback": []
+    },
+    {
+      "family": "/privacy-policy",
+      "template": "PrivacyPolicy",
+      "route": "/privacy-policy",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "136-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "136-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/privacy-policy",
+      "title": "Privacy Policy",
+      "feedback": []
+    },
+    {
+      "family": "/cookie-policy",
+      "template": "CookiePolicy",
+      "route": "/cookie-policy",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "137-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "137-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/cookie-policy",
+      "title": "Cookie Policy",
+      "feedback": []
+    },
+    {
+      "family": "/terms-and-conditions",
+      "template": "TermsConditions",
+      "route": "/terms-and-conditions",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "138-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "138-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/terms-and-conditions",
+      "title": "Terms & Conditions",
+      "feedback": []
+    },
+    {
+      "family": "/disclaimer",
+      "template": "Disclaimer",
+      "route": "/disclaimer",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "139-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "139-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/disclaimer",
+      "title": "Disclaimer",
+      "feedback": []
+    },
+    {
+      "family": "/copyright",
+      "template": "CopyrightPolicy",
+      "route": "/copyright",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "140-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "140-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/copyright",
+      "title": "Copyright & Intellectual Property",
+      "feedback": []
+    },
+    {
+      "family": "/about",
+      "template": "AboutCssVista",
+      "route": "/about",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "141-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "141-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/about",
+      "title": "About CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/contact",
+      "template": "ContactCssVista",
+      "route": "/contact",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "142-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "142-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/contact",
+      "title": "Contact CSS Vista",
+      "feedback": []
+    },
+    {
+      "family": "/editorial-policy",
+      "template": "EditorialPolicy",
+      "route": "/editorial-policy",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "143-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "143-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/editorial-policy",
+      "title": "Editorial & Corrections Policy",
+      "feedback": []
+    },
+    {
+      "family": "/privacy",
+      "template": "Redirect",
+      "route": "/privacy",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "144-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "144-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/privacy-policy",
+      "title": "Privacy Policy",
+      "feedback": []
+    },
+    {
+      "family": "/sadiaali",
+      "template": "Admin",
+      "route": "/sadiaali",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "145-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "145-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/sadiaali/login",
+      "title": "Private admin login",
+      "feedback": []
+    },
+    {
+      "family": "/sadiaali/login",
+      "template": "AdminLogin",
+      "route": "/sadiaali/login",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "146-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "146-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/sadiaali/login",
+      "title": "Private admin login",
+      "feedback": []
+    },
+    {
+      "family": "*",
+      "template": "NotFound",
+      "route": "/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "147-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "147-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 404,
+      "landed": "/unavailable",
+      "title": "Page not found",
+      "feedback": []
+    },
+    {
+      "family": "/account/current-affairs",
+      "template": "Feed",
+      "route": "/account/current-affairs",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "148-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "148-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/current-affairs",
+      "title": "Current Affairs",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/current-affairs/archive",
+      "template": "Archive",
+      "route": "/account/current-affairs/archive",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "149-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "149-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/current-affairs/archive",
+      "title": "Every edition, within reach",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/current-affairs/:storyId",
+      "template": "Reader",
+      "route": "/account/current-affairs/archive",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "150-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "150-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/current-affairs/archive",
+      "title": "Every edition, within reach",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/factbook",
+      "template": "Feed",
+      "route": "/account/factbook",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "151-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "151-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/factbook",
+      "title": "Daily Factbook",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/saved",
+      "template": "Feed",
+      "route": "/account/saved",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "152-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "152-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/saved",
+      "title": "My Saved Items",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/search",
+      "template": "Feed",
+      "route": "/account/search",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "153-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "153-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/search",
+      "title": "Search the Archive",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/settings",
+      "template": "Settings",
+      "route": "/account/settings",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "154-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "154-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 200,
+      "landed": "/account/settings",
+      "title": "Account & sync",
+      "feedback": [
+        "We couldn’t load this briefingThis service is unavailable in the local presentation fixture. Try again"
+      ]
+    },
+    {
+      "family": "/account/*",
+      "template": "Empty / Link",
+      "route": "/account/unavailable",
+      "errors": [],
+      "views": [
+        {
+          "width": 1440,
+          "file": "155-1440.png",
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "file": "155-390.png",
+          "overflow": false
+        }
+      ],
+      "status": 404,
+      "landed": "/account/unavailable",
+      "title": "No h1",
+      "feedback": []
+    }
+  ]
+}

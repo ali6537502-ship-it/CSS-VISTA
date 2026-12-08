@@ -1,3 +1,5 @@
+import { PageHeader } from '@/components/shared'
+import MainContent from '@/components/MainContent'
 import ArticleBody from '@/components/JournalArticleBody'
 import { useEffect, useRef, useState } from 'react'
 import { ArrowRight, ChevronLeft, ChevronRight, FileText, Send, X } from 'lucide-react'
@@ -94,17 +96,8 @@ export default function VistaJournal() {
 
   return (
     <div className="bg-background" data-cssv-ad-state={articlesLoading ? 'loading' : undefined}>
-      <header className="border-b border-pine/10 bg-secondary/30">
-        <div className="mx-auto max-w-7xl px-4 py-11 sm:py-14">
-          <div className="border-l-4 border-emerald-700 pl-5 sm:pl-7">
-            <p className="text-[11px] font-bold uppercase tracking-[0.26em] text-emerald-700">A publication of CSS VISTA</p>
-            <h1 className="mt-3 font-display text-4xl font-bold tracking-tight text-pine sm:text-6xl">VISTA Journal</h1>
-            <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground sm:text-lg">
-              Original writing, informed analysis and serious perspectives on Pakistan and the wider world.
-            </p>
-          </div>
-
-          <nav className="mt-8 flex flex-wrap gap-x-6 gap-y-3 border-t border-pine/10 pt-5 text-sm font-semibold text-pine" aria-label="Journal sections">
+      <PageHeader title="VISTA Journal" description="Original writing and analysis on Pakistan and the wider world. Read the latest edition, explore the opinion archive or submit an article." illustration={opinions[0]?.pages[0]}>
+        <nav className="journal-section-nav" aria-label="Journal sections">
             <a href="#featured" className={`transition-colors hover:text-emerald-700 ${focusRing}`}>Featured</a>
             {remainingArticles.length > 0 && <a href="#publications" className={`transition-colors hover:text-emerald-700 ${focusRing}`}>Latest</a>}
             <a href="#archive" className={`transition-colors hover:text-emerald-700 ${focusRing}`}>Earlier Publications</a>
@@ -112,10 +105,9 @@ export default function VistaJournal() {
             <a href="#areas" className={`transition-colors hover:text-emerald-700 ${focusRing}`}>Editorial Areas</a>
             <a href="#write" className={`transition-colors hover:text-emerald-700 ${focusRing}`}>Write for VISTA Journal</a>
           </nav>
-        </div>
-      </header>
+      </PageHeader>
 
-      <main className="mx-auto max-w-7xl px-4 py-10 sm:py-12">
+      <MainContent className="mx-auto max-w-7xl px-4 py-10 sm:py-12">
         <section id="featured" className="scroll-mt-24" aria-labelledby="featured-heading">
           <div className="mb-5 flex items-end justify-between gap-4 border-b border-pine/10 pb-3">
             <div>
@@ -381,7 +373,7 @@ export default function VistaJournal() {
             Selected submissions may be lightly edited for clarity, language and presentation. Views expressed in published articles remain those of their respective authors.
           </p>
         </section>
-      </main>
+      </MainContent>
 
       {activeArticle && (
         <div

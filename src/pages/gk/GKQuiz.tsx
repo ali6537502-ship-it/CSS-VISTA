@@ -913,7 +913,7 @@ function QuizRun({ accountId, resolved, mode, studentName, sessionDateKey, sched
         </div>
       )}
       {/* Status bar */}
-      <div className="no-print sticky top-16 z-20 rounded-lg border bg-white/95 p-3 shadow-sm backdrop-blur">
+      <div className="quiz-console no-print sticky top-16 z-20 rounded-lg border bg-white/95 p-3 shadow-sm backdrop-blur">
         <div className="flex items-center justify-between gap-2 text-sm">
           <h1 className="font-semibold text-pine">{title}</h1>
           <div className="flex items-center gap-3">
@@ -1041,7 +1041,7 @@ function QuizRun({ accountId, resolved, mode, studentName, sessionDateKey, sched
           {qs.map((question, index) => {
             const number = index + 1
             const currentPage = questionPageForIndex(index) === page
-            return <button key={question.id} onClick={() => { setPage(questionPageForIndex(index)); window.setTimeout(() => document.getElementById(`gk-quiz-question-${number}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 0) }} aria-label={`Go to question ${number}`} className={`grid h-11 min-w-11 place-items-center rounded border px-1 text-[11px] font-bold ${answers[question.id] !== undefined ? 'border-emerald-600 bg-emerald-200 text-emerald-900' : currentPage ? 'border-pine bg-secondary text-pine' : 'bg-white text-muted-foreground'} ${savedMap[question.id] ? 'ring-2 ring-amber-400 ring-offset-1' : ''}`}>{number}</button>
+            return <button key={question.id} onClick={() => { setPage(questionPageForIndex(index)); window.setTimeout(() => document.getElementById(`gk-quiz-question-${number}`)?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'center' }), 0) }} aria-label={`Go to question ${number}`} className={`grid h-11 min-w-11 place-items-center rounded border px-1 text-[11px] font-bold ${answers[question.id] !== undefined ? 'border-emerald-600 bg-emerald-200 text-emerald-900' : currentPage ? 'border-pine bg-secondary text-pine' : 'bg-white text-muted-foreground'} ${savedMap[question.id] ? 'ring-2 ring-amber-400 ring-offset-1' : ''}`}>{number}</button>
           })}
         </div>
       </section>

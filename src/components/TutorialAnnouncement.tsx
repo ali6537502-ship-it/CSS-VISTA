@@ -29,7 +29,7 @@ function writeStorage(storage: Storage, key: string) {
   }
 }
 
-export default function TutorialAnnouncement({ showCard = true }: { showCard?: boolean }) {
+export default function TutorialAnnouncement({ showCard = true, inline = false }: { showCard?: boolean; inline?: boolean }) {
   const [mode, setMode] = useState<TutorialMode>('closed')
   const dialogRef = useRef<HTMLDivElement>(null)
   const closeRef = useRef<HTMLButtonElement>(null)
@@ -54,6 +54,7 @@ export default function TutorialAnnouncement({ showCard = true }: { showCard?: b
   }, [])
 
   useEffect(() => {
+    if (inline) return
     if (isNotesBundleExclusiveWindow()) {
       const wait = Math.max(0, notesBundleOfferEndsAt - Date.now()) + 100
       const timer = window.setTimeout(() => window.dispatchEvent(new Event('cssvista:exclusive-offer-ended')), wait)
@@ -90,7 +91,7 @@ export default function TutorialAnnouncement({ showCard = true }: { showCard?: b
       removeInteractionListeners()
       if (timer) window.clearTimeout(timer)
     }
-  }, [])
+  }, [inline])
 
   useEffect(() => {
     if (mode === 'closed') return
@@ -219,7 +220,8 @@ export default function TutorialAnnouncement({ showCard = true }: { showCard?: b
 
   return (
     <>
-      {showCard && <section className="cssv-glass-panel cssv-tutorial-card cssv-reveal mt-5 flex min-w-0 items-center gap-3 rounded-xl border p-3 sm:p-4" aria-labelledby="cssv-tutorial-card-title">
+      {inline && <button type="button" className="mt-2 w-fit py-2 text-sm font-semibold text-emerald-800 underline" onClick={e => watchTutorial(e.currentTarget)}>Open video player here</button>}
+      {!inline && showCard && <section className="cssv-glass-panel cssv-tutorial-card cssv-reveal mt-5 flex min-w-0 items-center gap-3 rounded-xl border p-3 sm:p-4" aria-labelledby="cssv-tutorial-card-title">
         <span className="cssv-glass-icon grid h-10 w-10 shrink-0 place-items-center rounded-xl text-emerald-800"><PlayCircle className="h-5 w-5" /></span>
         <span className="min-w-0 flex-1">
           <span className="text-[9px] font-extrabold uppercase tracking-[0.15em] text-emerald-700">New to CSS VISTA?</span>

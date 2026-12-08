@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import {
@@ -161,7 +162,7 @@ export default function CssPastPaperAnalysis() {
         title="CSS Past Paper Analysis"
         description="Explore original CSS descriptive questions by official syllabus area, topic and year—then move directly into the connected syllabus tracker and study planner."
       />
-      <main className="mx-auto max-w-7xl px-4 py-8">
+      <MainContent className="mx-auto max-w-7xl px-4 py-8">
         {error && <p className="rounded-xl border border-red-200 bg-red-50 p-5 text-sm text-red-800">{error}</p>}
         {!index && !error && <div className="grid min-h-72 place-items-center rounded-2xl border bg-white"><Loader2 className="h-7 w-7 animate-spin text-pine" /></div>}
 
@@ -245,7 +246,7 @@ export default function CssPastPaperAnalysis() {
             </div>
           </div>
         </>}
-      </main>
+      </MainContent>
     </div>
   )
 }

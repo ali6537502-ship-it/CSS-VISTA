@@ -5,7 +5,7 @@ require_once __DIR__.'/../../public/api/_bootstrap_core.php';require_once __DIR_
 $pdo=cssv_db();cssv_skills_ensure($pdo);$action=$argv[1]??'';
 if($action==='config'){
  $pdo->exec("DELETE FROM login_security_events WHERE event_type='skills_write'");
- $path=getenv('CSSV_CONFIG_FILE');if(!$path||!str_starts_with($path,'/tmp/cssv-pro-private/'))throw new RuntimeException('Disposable private configuration required.');
+ $path=getenv('CSSV_CONFIG_FILE');$testPrefix=PHP_OS_FAMILY==='Windows'?sys_get_temp_dir().'/cssv-redesign-private/':'/tmp/cssv-pro-private/';if(!$path||!str_starts_with($path,$testPrefix))throw new RuntimeException('Disposable private configuration required.');
  $config=is_file($path)?require $path:[];$on=($argv[2]??'off')==='on';
  $config=array_merge($config,[
  'CSSV_AI_MODEL'=>$argv[4]??'TEST-only-model','CSSV_AI_ENABLED'=>$on?'1':'0','CSSV_AI_APPROVED'=>'1','CSSV_AI_MODEL_VERIFIED'=>'1','CSSV_OPENAI_API_KEY'=>'TEST-ONLY-NO-PROVIDER-NETWORK','CSSV_SKILLS_AI_ENABLED'=>$on?'1':'0','CSSV_SKILLS_POLICY_VERSION'=>'TEST-skills-v1','CSSV_SKILLS_PROCESSING_NOTICE'=>'TEST ONLY: synthetic isolated feedback exercises persistence and accounting; no real provider receives this writing.'.($argv[3]??''),'CSSV_AI_LIMIT_ARGUMENTATION'=>'2','CSSV_AI_LIMIT_ANALYSIS'=>'2','CSSV_AI_LIMIT_ESSAY'=>'2','CSSV_AI_LIMIT_SENTENCE'=>'3']);

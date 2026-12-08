@@ -20,13 +20,13 @@ test('each WhatsApp message identifies the selected mentor and requests real boo
   const sadiaMessage = decodeURIComponent(consultationWhatsAppLink('sadia').split('?text=')[1] ?? '')
   assert.match(aliMessage, /Sir Ali Hassan/)
   assert.match(sadiaMessage, /Ms\. Sadia Zahoor/)
-  assert.match(aliMessage, /available schedule, and consultation fee/)
-  assert.match(sadiaMessage, /available schedule, and consultation fee/)
+  assert.match(aliMessage, /free booking procedure and available schedule/)
+  assert.match(sadiaMessage, /free booking procedure and available schedule/)
 })
 
-test('no fee is invented while centralized fee fields are empty', () => {
+test('consultations are free for every learner', () => {
   for (const config of Object.values(mentorConsultations)) {
-    assert.equal(config.fee, '')
-    assert.equal(consultationFeeLabel(config), 'Contact for details')
+    assert.equal(config.fee, 'Free')
+    assert.equal(consultationFeeLabel(config), 'Free')
   }
 })

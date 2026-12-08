@@ -1,22 +1,33 @@
-import type { ReactNode } from 'react'
-import { AlertTriangle, ExternalLink, FileQuestion } from 'lucide-react'
+import { useContext, type ReactNode } from 'react'
+import { AlertTriangle, BookOpenText, Compass, ExternalLink, FileQuestion, LibraryBig, ListChecks, PanelsTopLeft } from 'lucide-react'
 
-export function PageHeader({ title, description, children }: { title: string; description?: string; children?: ReactNode }) {
+import { SectionThemeContext } from '@/features/redesign/sectionTheme'
+
+const sectionMarks = { course: BookOpenText, practice: ListChecks, library: LibraryBig, guidance: Compass, information: PanelsTopLeft }
+
+export function PageHeader({ title, description, children, illustration }: { title: string; description?: string; children?: ReactNode; illustration?: string }) {
+  const theme = useContext(SectionThemeContext)
+  const Mark = sectionMarks[theme]
   return (
-    <div className="pattern-grid border-b bg-white">
-      <div className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
-        <h1 className="font-display text-2xl font-bold tracking-tight text-pine sm:text-3xl">{title}</h1>
-        <span className="mt-3 block h-0.5 w-10 rounded-full bg-amber-500" aria-hidden="true" />
-        {description && <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-[15px]">{description}</p>}
-        {children}
+    <div className="vista-page-header">
+      <div className="vista-title-block">
+        <div className="vista-title-copy">
+          <h1>{title}</h1>
+          {description && <p>{description}</p>}
+        </div>
+        <div className="vista-title-art" aria-hidden="true">
+          {illustration ? <img src={illustration} alt="" className="vista-title-print" /> :
+            <div className="vista-fieldbook"><Mark strokeWidth={1.5}/><span/></div>}
+        </div>
       </div>
+      {children && <div className="vista-title-tools">{children}</div>}
     </div>
   )
 }
 
 export function Section({ title, description, children, id }: { title: string; description?: string; children: ReactNode; id?: string }) {
   return (
-    <section id={id} className="scroll-mt-20">
+    <section id={id} className="vista-section scroll-mt-20">
       <h2 className="text-xl font-bold text-pine sm:text-2xl">{title}</h2>
       <span className="mt-2 block h-0.5 w-8 rounded-full bg-amber-500" aria-hidden="true" />
       {description && <p className="mt-1.5 text-sm text-muted-foreground">{description}</p>}

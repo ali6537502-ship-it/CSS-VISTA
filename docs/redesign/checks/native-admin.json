@@ -1,0 +1,77 @@
+{
+  "checks": [
+    "Native admin session opens and filters the isolated student directory",
+    "Briefing editor validates an invalid local draft; no publication occurs"
+  ],
+  "panels": [
+    {
+      "name": "Website content",
+      "heading": [
+        "CSS Vista Admin",
+        "Complete student directory"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "Daily briefing",
+      "heading": [
+        "Daily briefing publications",
+        "Edition status",
+        "Publication health",
+        "Review or publish an edition",
+        "Publishing tokens"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "Subject learning",
+      "heading": [
+        "Subject Learning",
+        "Import native topic drafts",
+        "Topic publications"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "Account emails",
+      "heading": [
+        "Account email delivery",
+        "Hostinger mailbox",
+        "Delivery queue"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "Lucky draw",
+      "heading": [
+        "Lucky Draw Manager",
+        "No draw yet"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "MPT records",
+      "heading": [
+        "MPT examinations"
+      ],
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "name": "Usage records",
+      "heading": [
+        "AI usage administration",
+        "Feature use",
+        "Accounts with most dispatches"
+      ],
+      "alerts": [],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

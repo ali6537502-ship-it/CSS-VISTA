@@ -110,9 +110,9 @@ export default function AdminLogin() {
           : 'Private admin login'
 
   return (
-    <div className="mx-auto max-w-md px-4 py-14">
+    <div className="owner-access mx-auto max-w-md px-4 py-14">
       <div className="rounded-2xl border bg-white p-6 shadow-sm sm:p-8">
-        <div className="text-center">
+        <div className="owner-access-heading">
           {stage === 'totp' || stage === 'totp-setup' ? <ShieldCheck className="mx-auto h-10 w-10 text-pine" /> : <Lock className="mx-auto h-10 w-10 text-pine" />}
           <p className="mt-3 text-xs font-bold uppercase tracking-[0.18em] text-emerald-800">CSS Vista owner only</p>
           <h1 className="mt-1 font-display text-2xl font-bold text-pine">{stage === 'totp-setup' ? 'Connect Google Authenticator' : title}</h1>

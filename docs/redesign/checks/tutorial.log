@@ -1,0 +1,32 @@
+
+> css-vista@1.0.0 test:tutorial-video
+> node --test tests/tutorialVideo.test.mjs
+
+TAP version 13
+# Subtest: featured tutorial remains available through getting-started help on both homepages
+ok 1 - featured tutorial remains available through getting-started help on both homepages
+  ---
+  duration_ms: 0.8486
+  type: 'test'
+  ...
+# Subtest: featured thumbnail and text link both open the official tutorial
+ok 2 - featured thumbnail and text link both open the official tutorial
+  ---
+  duration_ms: 0.1673
+  type: 'test'
+  ...
+# Subtest: three earlier tutorial links have matching YouTube thumbnails inside a collapsed disclosure
+ok 3 - three earlier tutorial links have matching YouTube thumbnails inside a collapsed disclosure
+  ---
+  duration_ms: 0.2452
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.9259

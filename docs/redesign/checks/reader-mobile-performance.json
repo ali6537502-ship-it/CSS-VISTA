@@ -1,0 +1,57 @@
+{
+  "conditions": "Same loopback fixture and build as visual-after, 390x844, three fresh Chrome contexts, three navigations each. All samples retained; zero LCP means the observer missed a paint.",
+  "path": "/study-material/optional/political-science/paper-i-classical-and-enlightenment-political-thought",
+  "batches": [
+    [
+      {
+        "lcp": 524,
+        "cls": 0,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 420,
+        "cls": 0.009478672985781991,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 396,
+        "cls": 0.009478672985781991,
+        "topicFetches": 1
+      }
+    ],
+    [
+      {
+        "lcp": 572,
+        "cls": 0,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 412,
+        "cls": 0,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 416,
+        "cls": 0.009478672985781991,
+        "topicFetches": 1
+      }
+    ],
+    [
+      {
+        "lcp": 540,
+        "cls": 0,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 424,
+        "cls": 0.009478672985781991,
+        "topicFetches": 1
+      },
+      {
+        "lcp": 400,
+        "cls": 0.009478672985781991,
+        "topicFetches": 1
+      }
+    ]
+  ]
+}

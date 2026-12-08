@@ -43,7 +43,7 @@ export function TimerCompanionPanel({
             <span className="rounded-lg bg-white/15 p-2"><MonitorUp className="h-5 w-5" aria-hidden="true" /></span>
             <div>
               <p className="text-[10px] font-extrabold uppercase tracking-[0.19em] text-emerald-100/80">Focus companion</p>
-              <h2 id="companion-title" className="text-lg font-bold">Make every minute count</h2>
+              <h2 id="companion-title" className="text-lg font-bold">Timer alerts and screen settings</h2>
             </div>
           </div>
           <p className="mt-3 max-w-xl text-xs leading-relaxed text-emerald-100/90">

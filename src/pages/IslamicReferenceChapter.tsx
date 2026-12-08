@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowLeft, ArrowRight, ChevronDown, Info, ShieldCheck } from 'lucide-react'
@@ -54,13 +55,13 @@ export default function IslamicReferenceChapter() {
 
   if (!summary) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-16 text-center">
+      <MainContent className="mx-auto max-w-3xl px-4 py-16 text-center">
         <h1 className="font-display text-2xl font-bold text-pine">Chapter not found</h1>
         <p className="mt-2 text-sm text-muted-foreground">This chapter is not part of the Islamic Studies reference bank.</p>
         <Link to="/study-material/islamic-studies" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
           <ArrowLeft className="h-4 w-4" /> All chapters
         </Link>
-      </main>
+      </MainContent>
     )
   }
 
@@ -75,7 +76,7 @@ export default function IslamicReferenceChapter() {
         <ArrowLeft className="h-3.5 w-3.5" /> Islamic Studies reference bank
       </Link>
 
-      <header className="mt-3 rounded-xl border bg-white p-4">
+      <header className="reading-masthead mt-3 rounded-xl border bg-white p-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0">
             <span className="text-[12px] font-bold text-muted-foreground">Chapter {summary.numeral}</span>

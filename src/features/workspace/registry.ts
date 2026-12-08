@@ -3,12 +3,12 @@ import { defaultHomeCards } from '../../data/homeCards.ts'
 import { MPT_HIBERNATED } from '../../lib/featureHibernation.ts'
 
 export const sections = [
-  { id: 'overview', title: 'Overview', to: '/account/dashboard' },
+  { id: 'overview', title: 'Study home', to: '/account/dashboard' },
   { id: 'plan', title: 'My Study Plan', to: '/account/tasks' },
   { id: 'subjects', title: 'Subjects', to: '/account/subjects' },
-  { id: 'practice', title: 'Practice', to: '/account/practice' },
-  { id: 'performance', title: 'My Performance', to: '/account/progress' },
-  { id: 'library', title: 'My Library', to: '/account/library' },
+  { id: 'practice', title: 'General Science course', to: '/account/practice' },
+  { id: 'performance', title: 'Progress', to: '/account/progress' },
+  { id: 'library', title: 'Saved for revision', to: '/account/revision' },
   { id: 'notes', title: 'My Notes', to: '/account/notes' },
   { id: 'settings', title: 'Account & Settings', to: '/account/settings' },
 ] as const
@@ -17,15 +17,25 @@ export function activeSection(path: string) {
   if (path.startsWith('/account/subjects')) return 'subjects'
   if (path.startsWith('/account/notes')) return 'notes'
   if (/^\/account\/(progress|answer-performance|mpt\/performance|mpt\/history)/.test(path)) return 'performance'
-  if (/^\/account\/(library|directory|resources|saved|factbook|search|vistagram|current-affairs)/.test(path)) return 'library'
+  if (/^\/account\/(revision|library|directory|resources|saved|factbook|search|vistagram|current-affairs)/.test(path)) return 'library'
   if (/^\/account\/(settings|membership|ai-usage|more)/.test(path)) return 'settings'
-  if (path !== '/account/dashboard') return 'practice'
-  return 'overview'
+  if (path === '/account/practice' || path === '/account/gsa-tutor') return 'practice'
+  return path === '/account/dashboard' ? 'overview' : undefined
 }
 export type Feature = { id: string; title: string; description: string; to: string; category: string; keywords: string }
+export const examWorkspaces = [
+  { id: 'css-vista', exam: 'css', title: 'CSS Vista', to: '/account/tasks?exam=css&view=syllabus', description: 'Choose FPSC subjects, build a chapter timetable and track your CSS attempt.', keywords: 'css vista mentor personalized study planner chapters notes' },
+  { id: 'pms-punjab', exam: 'pms-punjab', title: 'PMS Vista', to: '/account/tasks?exam=pms-punjab&view=syllabus', description: 'Plan Punjab PMS papers, prepare essay themes and schedule chapter revision.', keywords: 'pms punjab provincial management services ppsc schedule syllabus' },
+] as const
+
+export function activeExamWorkspace(path: string, search: string) {
+  if (path !== '/account/tasks' && path !== '/account/plan') return
+  const params = new URLSearchParams(search)
+  if (params.get('view') === 'pms') return 'pms-punjab'
+  return examWorkspaces.find(track => track.exam === params.get('exam'))?.exam
+}
 const extra: Feature[] = [
-  { id: 'css-vista', title: 'CSS Vista', description: 'Complete CSS preparation with chapter-level study plans, notes commands and revision.', to: '/account/tasks?exam=css&view=syllabus', category: 'Vista Mentor', keywords: 'css vista mentor personalized study planner chapters notes' },
-  { id: 'pms-punjab', title: 'PMS Vista', description: 'Personalized PMS preparation, full syllabus, daily study schedule and chapter notes commands.', to: '/account/tasks?exam=pms-punjab&view=syllabus', category: 'Vista Mentor', keywords: 'pms punjab provincial management services ppsc schedule syllabus' },
+  ...examWorkspaces.map(track => ({ ...track, category: 'Vista Mentor' })),
   { id: 'current-affairs', title: 'Daily Briefing', description: 'Read published news, explanations and original sources.', to: '/daily-briefing', category: 'Current Affairs', keywords: 'daily briefing news current affairs explanations sources' },
   { id: 'daily-english', title: 'Daily English', description: 'Your daily language activities.', to: '/account/english', category: 'Grammar', keywords: 'vocabulary english' },
   { id: 'fitness-coach', title: 'Personal Fitness Coach', description: 'Plan weight goals, home-food meals and guided equipment-free workouts.', to: '/account/fitness-coach', category: 'Wellbeing', keywords: 'fitness coach health home workouts nutrition diet male female calories weight gain loss muscle exercise target' },

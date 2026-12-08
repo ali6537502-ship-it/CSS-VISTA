@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight, BookOpen, CalendarDays, ClipboardCopy, Search } from 'lucide-react'
@@ -10,17 +11,17 @@ export default function CssVista() {
     (!group || paper.group === group) && cssVistaSearchMatches(paper, search)), [search, group])
   const groups = Array.from(new Set(cssVistaOptionals.map(paper => paper.group))).sort((a,b) => a - b)
 
-  return <main className="mx-auto max-w-7xl px-4 pb-16 pt-6 sm:px-6">
+  return <MainContent className="mx-auto max-w-7xl px-4 pb-16 pt-6 sm:px-6">
     <nav aria-label="Breadcrumb" className="mb-4 text-xs text-slate-600">
       <Link to="/" className="hover:underline">Home</Link><span aria-hidden="true"> / </span> CSS Vista
     </nav>
-    <header className="overflow-hidden rounded-[28px] border border-emerald-900/15 bg-gradient-to-br from-[#113d2e] via-[#215b43] to-[#36775c] px-5 py-8 text-white sm:px-9 sm:py-11">
+    <header className="syllabus-banner overflow-hidden rounded-[28px] border border-emerald-900/15 bg-gradient-to-br from-[#113d2e] via-[#215b43] to-[#36775c] px-5 py-8 text-white sm:px-9 sm:py-11">
       <p className="text-xs font-bold uppercase tracking-[.14em] text-emerald-100">CSS Vista · FPSC optional-paper preparation</p>
       <h1 className="mt-3 max-w-4xl font-[Georgia,serif] text-3xl font-semibold leading-tight sm:text-5xl">CSS optional subjects, organized for daily study</h1>
       <p className="mt-4 max-w-3xl text-[15px] leading-7 text-emerald-50">Browse all 45 optional subjects across seven FPSC groups. Open any paper to explore its source-listed sections, copy detailed notes commands beside individual study units, and connect the paper to your personal daily schedule.</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Link to="/account/tasks?exam=css&view=syllabus" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50">
-          Open CSS Vista Mentor <ArrowRight size={17} aria-hidden="true"/>
+          Open my CSS Vista preparation workspace <ArrowRight size={17} aria-hidden="true"/>
         </Link>
         <a href="#css-optional-syllabus" className="inline-flex min-h-11 items-center rounded-xl border border-white/50 px-5 py-3 text-sm font-bold hover:bg-white/10">Browse optional papers</a>
       </div>
@@ -78,5 +79,5 @@ export default function CssVista() {
       {!displayed.length && <p role="status" className="mt-4 rounded-xl bg-slate-50 p-5 text-sm">No subjects match your search.</p>}
     </section>
     <p className="mt-10 text-xs leading-6 text-slate-600">Source: FPSC Revised Syllabus for CE-2016 and onwards. Always confirm the latest official syllabus and subject grouping rules at <a href="https://www.fpsc.gov.pk/" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline">fpsc.gov.pk</a>.</p>
-  </main>
+  </MainContent>
 }

@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowLeft, ArrowRight, ChevronDown, Info } from 'lucide-react'
@@ -9,6 +10,7 @@ import { pruneStaleTicks } from '@/lib/studyProgress'
 import { THEME_AREA, checkpointKey, completionOf, useTickedIds } from '@/features/essay-themes/progress'
 import { ProgressBar, ProgressRing, TierBadge } from '@/features/essay-themes/ui'
 import { ThemeSectionBlock } from '@/features/essay-themes/ThemeSection'
+import LearningActions from '@/features/learning-journey/LearningActions'
 
 /**
  * The roadmap states its universal rules once and applies them to every theme.
@@ -105,25 +107,25 @@ export default function EssayThemeDetail() {
 
   if (!summary) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-16 text-center">
+      <MainContent className="mx-auto max-w-3xl px-4 py-16 text-center">
         <h1 className="font-display text-2xl font-bold text-pine">Theme not found</h1>
         <p className="mt-2 text-sm text-muted-foreground">This essay theme is not part of the 2027 roadmap.</p>
         <Link to="/study-material/essay-themes" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
           <ArrowLeft className="h-4 w-4" /> All essay themes
         </Link>
-      </main>
+      </MainContent>
     )
   }
 
   return (
-    <div className="mx-auto max-w-4xl px-4 py-5">
+    <div className="vista-reader">
       <Link to="/study-material/essay-themes" className="inline-flex items-center gap-1.5 text-[13px] font-medium text-emerald-800 hover:underline underline-offset-2">
         <ArrowLeft className="h-3.5 w-3.5" /> All essay themes
       </Link>
 
       <Link to="/answer-writing" className="mt-4 inline-flex min-h-11 items-center rounded-lg border border-slate-300 px-4 text-sm font-semibold">Practice analytical answer writing</Link>
 
-      <header className="mt-3 rounded-xl border bg-white p-4">
+      <header className="reading-masthead mt-3 rounded-xl border bg-white p-4">
         <div className="flex items-start gap-3.5">
           <ProgressRing percent={completion.percent} size={52} label={`${completion.percent}% complete`} />
           <div className="min-w-0 flex-1">
@@ -155,6 +157,7 @@ export default function EssayThemeDetail() {
         </nav>
       </header>
 
+      <LearningActions title={summary.name} subject="English Essay" ready={!!roadmap}/>
       {roadmap && <div className="mt-3"><UniversalModules roadmap={roadmap} /></div>}
 
       {failed && (

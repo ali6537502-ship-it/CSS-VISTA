@@ -93,7 +93,7 @@ export const featureAnnouncements: Notification[] = [
   {
     id: 'feature-consultation',
     kind: 'platform',
-    text: 'Book a paid 1-on-1 CSS consultation with Sir Ali Hassan or Ms. Sadia Zahoor through CSS VISTA.',
+    text: 'Request a free 1-on-1 CSS consultation with Sir Ali Hassan or Ms. Sadia Zahoor through CSS VISTA.',
     link: '/consultation',
   },
   {
@@ -135,7 +135,7 @@ export const featureAnnouncements: Notification[] = [
   {
     id: 'feature-custom-test-series',
     kind: 'platform',
-    text: 'Build a customized CSS test series with subjects, dates and fee calculation for Miss Sadia Zahoor, PAS.',
+    text: 'Build a customized CSS test series with subjects, dates and a free study schedule for Miss Sadia Zahoor, PAS.',
     link: '/test-series',
   },
   {

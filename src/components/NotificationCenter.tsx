@@ -143,9 +143,12 @@ export default function NotificationCenter() {
   const bellRef = useRef<HTMLButtonElement>(null)
   const panelRef = useRef<HTMLDivElement>(null)
   const [panelPlacement, setPanelPlacement] = useState<NotificationPanelPlacement | null>(null)
-  const pushedIds = useRef<Set<string>>(
-    new Set(JSON.parse(sessionStorage.getItem('cssvista:notification-pushes') || '[]') as string[]),
-  )
+  const [pushedIds] = useState(() => {
+    try {
+      const stored: unknown = JSON.parse(sessionStorage.getItem('cssvista:notification-pushes') || '[]')
+      return new Set<string>(Array.isArray(stored) ? stored.filter(id => typeof id === 'string') : [])
+    } catch { return new Set<string>() }
+  })
 
   useEffect(() => {
     const onPointerDown = (event: PointerEvent) => {
@@ -153,7 +156,7 @@ export default function NotificationCenter() {
       if (!ref.current?.contains(target) && !panelRef.current?.contains(target)) setOpen(false)
     }
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape') return
+      if (event.key !== 'Escape' || !panelRef.current) return
       setOpen(false)
       bellRef.current?.focus()
     }
@@ -219,7 +222,7 @@ export default function NotificationCenter() {
       unseen.includes(u.id)
       && u.notify
       && (prefs.tags[u.tag] ?? true)
-      && !pushedIds.current.has(u.id),
+      && !pushedIds.has(u.id),
     )
     if (fresh.length > 0) {
       const u = fresh[0]
@@ -230,9 +233,9 @@ export default function NotificationCenter() {
       }
       // Avoid repeated operating-system pop-ups during polling, but leave all
       // notification IDs unread until the student opens the bell panel.
-      fresh.forEach((item) => pushedIds.current.add(item.id))
+      fresh.forEach((item) => pushedIds.add(item.id))
       try {
-        sessionStorage.setItem('cssvista:notification-pushes', JSON.stringify([...pushedIds.current].slice(-200)))
+        sessionStorage.setItem('cssvista:notification-pushes', JSON.stringify([...pushedIds].slice(-200)))
       } catch {
         // Session storage is only a duplicate-push convenience.
       }
@@ -254,10 +257,10 @@ export default function NotificationCenter() {
             setTimeout(() => force((f) => f + 1), 300)
           }
         }}
-        className="relative rounded-md p-2 text-pine hover:bg-secondary"
-        aria-label="Notifications"
+        className="relative inline-flex min-h-11 items-center gap-2 rounded-md text-sm text-pine hover:underline"
+        aria-label="Mentor announcements"
       >
-        <Bell className="h-5 w-5" />
+        <Bell className="h-4 w-4" aria-hidden="true" /><span>Mentor announcements</span>
         {unseen.length > 0 && (
           <span className="absolute -right-0.5 -top-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-red-600 px-1 text-[10px] font-bold text-white">
             {unseen.length}

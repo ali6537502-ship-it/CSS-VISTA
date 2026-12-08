@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect } from 'react'
 import { Link } from 'react-router'
 import {
@@ -128,7 +129,7 @@ export default function Css2026Result() {
   useResultSeo()
 
   return (
-    <main className="min-h-screen bg-[linear-gradient(180deg,#f5faf7_0%,#fffdf8_38%,#ffffff_100%)]">
+    <MainContent className="min-h-screen bg-[linear-gradient(180deg,#f5faf7_0%,#fffdf8_38%,#ffffff_100%)]">
       <article className="mx-auto max-w-6xl px-4 py-8 sm:py-12">
         <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
           <Link to="/" className="font-semibold text-emerald-800 hover:underline">Home</Link>
@@ -138,7 +139,7 @@ export default function Css2026Result() {
           <span aria-current="page">CSS 2026 Written Result</span>
         </nav>
 
-        <header className="overflow-hidden rounded-3xl border border-emerald-900/10 bg-white shadow-[0_22px_70px_rgba(5,72,50,0.10)]">
+        <header className="result-masthead overflow-hidden rounded-3xl border border-emerald-900/10 bg-white shadow-[0_22px_70px_rgba(5,72,50,0.10)]">
           <div className="border-b border-emerald-900/10 bg-emerald-950 px-5 py-3 text-emerald-50 sm:px-8">
             <p className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.15em]">
               <ShieldCheck className="h-4 w-4 text-amber-300" /> FPSC written-result update
@@ -253,6 +254,6 @@ export default function Css2026Result() {
           </div>
         </section>
       </article>
-    </main>
+    </MainContent>
   )
 }

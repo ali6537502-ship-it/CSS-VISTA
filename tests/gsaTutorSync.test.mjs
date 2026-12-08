@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import ts from 'typescript'
+import * as learningJourney from '../src/features/learning-journey/model.ts'
 
 // Exercise the production account snapshot merge without changing the app build.
 const source = readFileSync('src/lib/accountSync.ts', 'utf8')
@@ -12,6 +13,7 @@ const exports = {}
 new Function('exports', 'require', js)(exports, (path) => {
   if (path === './preparationStorage') return {} // Merge selectors do not read or mutate device storage.
   if (path === '@/lib/progressEvents') return { notifyProgressChanged: () => {} }
+  if (path.endsWith('learning-journey/model.ts')) return learningJourney
   throw new Error('Unexpected dependency ' + path)
 })
 const merge = exports.mergeProgressSnapshots

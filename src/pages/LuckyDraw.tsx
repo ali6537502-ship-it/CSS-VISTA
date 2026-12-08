@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { CheckCircle2, Clock3, Gift, LockKeyhole, RefreshCcw, Trophy, Users } from 'lucide-react'
@@ -58,17 +59,17 @@ export default function LuckyDraw() {
   }
 
   if (view && !view.visible) return (
-    <main className="mx-auto max-w-xl px-4 py-20 text-center">
+    <MainContent className="mx-auto max-w-xl px-4 py-20 text-center">
       <LockKeyhole className="mx-auto h-10 w-10 text-slate-400" />
       <h1 className="mt-4 text-2xl font-bold text-pine">Lucky draw is not open</h1>
       <p className="mt-2 text-sm text-muted-foreground">The organiser has not published an active lucky draw.</p>
       <Link to="/" className="mt-5 inline-block rounded-lg bg-pine px-5 py-3 text-sm font-semibold text-white">Return home</Link>
-    </main>
+    </MainContent>
   )
 
   return (
-    <main className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:py-12">
-      <header className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#102f30] via-[#163d39] to-[#204d45] px-6 py-10 text-white shadow-xl sm:px-10">
+    <MainContent className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:py-12">
+      <header className="campaign-masthead relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#102f30] via-[#163d39] to-[#204d45] px-6 py-10 text-white shadow-xl sm:px-10">
         <div className="pointer-events-none absolute -right-16 -top-20 h-72 w-72 rounded-full border-[38px] border-white/5" />
         <div className="relative">
           <span className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider"><Gift className="h-4 w-4" /> CSS VISTA · Lucky Draw</span>
@@ -159,6 +160,6 @@ export default function LuckyDraw() {
           </section>}
         </>
       )}
-    </main>
+    </MainContent>
   )
 }

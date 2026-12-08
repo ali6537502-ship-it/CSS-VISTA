@@ -1,0 +1,1 @@
+PASS: fresh free accounts open learning without a subscription; profile/account isolation retained; historical orders remain owned/read-only; payment/provider flags cannot reopen retired actions; General Ability is retired; no provider usage or historical billing mutation.

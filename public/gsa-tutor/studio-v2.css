@@ -1,5 +1,5 @@
 
-:root{--ink:#153c30;--muted:#61746a;--line:#dfe7df;--green:#194d3d;--light:#f0f5ed;--bg:#f7f8f5;--accent:#dcebc6;--danger:#a43730}
+:root{--ink:#15243b;--muted:#445673;--line:#c5d1e2;--green:#243e89;--light:#e4ebf8;--bg:#edf1f8;--accent:#c9edbb;--danger:#a43730}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.65}
 button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}
 button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #80b793;outline-offset:3px}
@@ -66,3 +66,11 @@ h1,h2,h3{line-height:1.2;letter-spacing:-.025em}h1{font-size:clamp(26px,4.2vw,43
 .recall-checklist{border:1px solid var(--line);background:#f7faf5;padding:14px 17px;border-radius:12px;margin:18px 0}
 .recall-checklist h3{font-size:16px;margin:0 0 9px}
 .recall-checklist ul{padding-left:20px;margin:0 0 8px;display:grid;gap:4px}
+
+.hero { background: #163f52; color: white; border-radius: 14px; padding: clamp(18px, 3vw, 34px); margin: 18px 0; }
+.hero :is(h1,h2,p,small,.eyebrow,.muted) { color: white; }
+.hero .btn { color: #17243f; background: #d0ff74; border-color: #d0ff74; }
+.shell :is(h1,h2,h3), .shell .lesson-card h2 { font-family: Inter, system-ui, sans-serif; font-weight: 730; letter-spacing: -.035em; }
+.lesson-card { border-radius: 12px; border-top: 4px solid #2e4b9f; box-shadow: none; }
+.btn.secondary { background: #e3ebfb; border-color: #bbcae3; }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }

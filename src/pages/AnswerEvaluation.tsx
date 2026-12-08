@@ -125,7 +125,7 @@ export default function AnswerEvaluation() {
       `Subject: ${request.subject}`,
       `Question: ${request.question}`,
       `Word count: ${request.wordCount}`,
-      'My answer draft is saved in CSS Vista. Please share the evaluation procedure, availability and fee.',
+      'My answer draft is saved in CSS Vista. Please share the free evaluation procedure and availability.',
     ].join('\n')
     window.open(waLink(sadia.whatsapp, message), '_blank', 'noopener,noreferrer')
   }
@@ -275,7 +275,7 @@ export default function AnswerEvaluation() {
               )}
               <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                 Clicking “Request evaluation” opens WhatsApp with the subject and question details. Availability,
-                turnaround time and any evaluation fee are confirmed directly by the mentor.
+                and turnaround time are confirmed directly by the mentor. Evaluation is free.
               </p>
             </div>
           </Section>

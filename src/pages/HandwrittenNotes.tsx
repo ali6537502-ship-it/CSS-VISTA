@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useState } from 'react'
 import {
   MessageCircle, NotebookPen, Search, UserRound,
@@ -14,7 +15,7 @@ export default function HandwrittenNotes() {
   const [query, setQuery] = useState('')
   const [kind, setKind] = useState<'All' | 'Compulsory' | 'Optional'>('All')
   const sadia = mentors.find((mentor) => mentor.id === 'sadia')!
-  const inquiry = (title: string) => waLink(sadia.whatsapp, `Assalam-o-Alaikum, I would like to inquire about the ${title} handwritten notes available on CSS VISTA. Please share the price and purchase details.`)
+  const inquiry = (title: string) => waLink(sadia.whatsapp, `Assalam-o-Alaikum, I would like to inquire about the ${title} handwritten notes available on CSS VISTA. Please share which free documents are currently available.`)
 
   const normalizedQuery = query.trim().toLocaleLowerCase()
   const visibleSubjects = handwrittenNoteSubjects.filter((subject) => (
@@ -26,10 +27,10 @@ export default function HandwrittenNotes() {
     <div>
       <PageHeader
         title="Handwritten Notes by Miss Sadia Zahoor, PAS"
-        description="Browse the available subject categories and contact the verified author for current availability and purchase details."
+        description="Browse the available subject categories and contact the verified author for access to available free documents."
       />
 
-      <main className="mx-auto max-w-7xl px-4 py-8">
+      <MainContent className="mx-auto max-w-7xl px-4 py-8">
         <section className="overflow-hidden rounded-2xl bg-pine text-white shadow-lg">
           <div className="grid gap-5 p-5 sm:p-7 md:grid-cols-[auto_1fr] md:items-center">
             <img
@@ -43,7 +44,7 @@ export default function HandwrittenNotes() {
               </p>
               <h2 className="mt-2 font-display text-2xl font-bold">{handwrittenNotesOwner}</h2>
               <p className="mt-2 max-w-3xl text-sm leading-relaxed text-emerald-50/80">
-                Handwritten preparation resources for compulsory and optional CSS subjects. Availability and purchase details are provided on request.
+                Handwritten preparation resources for compulsory and optional CSS subjects. Published resources are free. Ask the author which documents are currently available.
               </p>
             </div>
           </div>
@@ -116,7 +117,7 @@ export default function HandwrittenNotes() {
             </p>
           )}
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

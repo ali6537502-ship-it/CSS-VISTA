@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowLeft, ArrowRight, ChevronDown, FileText } from 'lucide-react'
@@ -21,13 +22,13 @@ export default function OptionalSubjectNotes() {
 
   if (!summary) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-16 text-center" data-cssv-ad-state="error">
+      <MainContent className="mx-auto max-w-3xl px-4 py-16 text-center" data-cssv-ad-state="error">
         <h1 className="font-display text-2xl font-bold text-pine">Subject not found</h1>
         <p className="mt-2 text-sm text-muted-foreground">No notes are published for this optional subject yet.</p>
-        <Link to="/study-material/optional" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
-          <ArrowLeft className="h-4 w-4" /> All optional subjects
+        <Link to="/" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
+          <ArrowLeft className="h-4 w-4" /> Back to CSS Vista
         </Link>
-      </main>
+      </MainContent>
     )
   }
 
@@ -36,12 +37,12 @@ export default function OptionalSubjectNotes() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-5">
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-[12px] text-muted-foreground">
-        <Link to="/study-material/optional" className="font-medium text-emerald-800 hover:underline underline-offset-2">Optional subject notes</Link>
+        <Link to="/" className="font-medium text-emerald-800 hover:underline underline-offset-2">CSS Vista</Link>
         <span aria-hidden="true">/</span>
         <span>Group {summary.group}</span>
       </nav>
 
-      <header className="mt-3 rounded-xl border bg-white p-4">
+      <header className="reading-masthead mt-3 rounded-xl border bg-white p-4">
         <h1 className="font-display text-xl font-bold leading-tight text-pine sm:text-2xl">{summary.subject}</h1>
         <p className="mt-1.5 text-[12px] font-medium tabular-nums text-muted-foreground">
           Group {summary.group} · {summary.marks} marks · {summary.topicCount} topics · {totalWords.toLocaleString()} words

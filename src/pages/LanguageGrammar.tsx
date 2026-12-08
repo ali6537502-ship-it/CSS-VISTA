@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import {
@@ -128,7 +129,7 @@ export default function LanguageGrammar() {
         {back.has('day') && <Link to={`/grammar-course?${back}`} className="mt-4 inline-flex min-h-11 items-center gap-2 rounded-xl border border-indigo-200 bg-white px-4 text-sm font-semibold text-indigo-700"><ChevronLeft className="h-4 w-4" aria-hidden="true" />Return to Day {returnDay} session</Link>}
       </PageHeader>
 
-      <main className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
+      <MainContent className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
         <section className="grid gap-3 sm:grid-cols-2" aria-label="Choose language course">
           {(['urdu', 'english'] as const).map((item) => {
             const summary = index?.languages.find((entry) => entry.slug === item)
@@ -313,7 +314,7 @@ export default function LanguageGrammar() {
             </div>
           </section>
         )}
-      </main>
+      </MainContent>
     </div>
   )
 }

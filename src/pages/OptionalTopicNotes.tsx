@@ -1,11 +1,14 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
+import { preload } from 'react-dom'
 import { ArrowLeft, ArrowRight, List, Maximize2, Minimize2 } from 'lucide-react'
 import {
   findOptionalTopic, loadOptionalTopic, optionalTopicNow, topicOutline, type TopicPayload,
 } from '@/data/optionalNotes'
 import { NoteBlocks } from '@/features/optional-notes/Blocks'
 import LessonNotesCapture from '@/features/notes/LessonNotesCapture'
+import LearningActions from '@/features/learning-journey/LearningActions'
 import '@/features/notes/readerPresentation.css'
 
 export default function OptionalTopicNotes() {
@@ -43,25 +46,26 @@ export default function OptionalTopicNotes() {
 
   if (!found) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-16 text-center" data-cssv-ad-state="error">
+      <MainContent className="mx-auto max-w-3xl px-4 py-16 text-center" data-cssv-ad-state="error">
         <h1 className="font-display text-2xl font-bold text-pine">Topic not found</h1>
         <p className="mt-2 text-sm text-muted-foreground">No notes are published for this topic yet.</p>
-        <Link to="/study-material/optional" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
-          <ArrowLeft className="h-4 w-4" /> All optional subjects
+        <Link to="/" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
+          <ArrowLeft className="h-4 w-4" /> Back to CSS Vista
         </Link>
-      </main>
+      </MainContent>
     )
   }
 
   const { subject, topic } = found
+  preload(`/study-material/optional/${subject.slug}/${topic.slug}.json`, { as: 'fetch', crossOrigin: 'anonymous' })
   const position = subject.topics.findIndex((item) => item.slug === topicSlug)
   const previous = position > 0 ? subject.topics[position - 1] : null
   const next = position >= 0 && position < subject.topics.length - 1 ? subject.topics[position + 1] : null
 
   return (
-    <div className={"mx-auto max-w-4xl px-4 py-5"+(readingMode?" cssv-topic-reading":"")} data-cssv-ad-state={!payload ? (failed ? 'error' : 'loading') : undefined}>
+    <div className={"vista-reader"+(readingMode?" cssv-topic-reading":"")} data-cssv-ad-state={!payload ? (failed ? 'error' : 'loading') : undefined}>
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-[12px] text-muted-foreground">
-        <Link to="/study-material/optional" className="font-medium text-emerald-800 hover:underline underline-offset-2">Optional notes</Link>
+        <Link to="/" className="font-medium text-emerald-800 hover:underline underline-offset-2">CSS Vista</Link>
         <span aria-hidden="true">/</span>
         <Link to={`/study-material/optional/${subject.slug}`} className="font-medium text-emerald-800 hover:underline underline-offset-2">
           {subject.subject}
@@ -69,9 +73,9 @@ export default function OptionalTopicNotes() {
       </nav>
 
       <header className="cssv-topic-heading mt-3 flex items-start justify-between gap-4 rounded-xl border bg-white p-4">
-        <div className="min-w-0"><h1 className="font-display text-xl font-bold leading-tight text-pine sm:text-2xl">{topic.title}</h1>
+        <div className="min-w-0"><p className="atlas-chapter">Topic {position + 1} of {subject.topics.length} · {subject.subject}</p><h1 className="font-display text-xl font-bold leading-tight text-pine sm:text-2xl">{topic.title}</h1>
         <p className="mt-1.5 text-[12px] font-medium tabular-nums text-muted-foreground">
-          {subject.subject} · Group {subject.group} · {topic.words.toLocaleString()} words ·
+          Group {subject.group} · {topic.words.toLocaleString()} words ·
           about {Math.max(1, Math.round(topic.words / 200))} min read
         </p></div>
         <button type="button" aria-pressed={readingMode} aria-label={readingMode ? 'Exit full-screen reading' : 'Read full screen'} onClick={() => setReadingMode(value => !value)} className="cssv-reading-toggle inline-flex shrink-0 items-center gap-2 rounded-lg border px-3 py-2 text-xs font-semibold text-pine hover:bg-emerald-50">
@@ -80,6 +84,8 @@ export default function OptionalTopicNotes() {
         </button>
       </header>
 
+      {payload ? <LearningActions title={topic.title} subject={subject.subject}/> :
+        !failed && <div className="vista-reader-action-placeholder" aria-hidden="true"/>}
       <div className="cssv-topic-capture mt-3"><LessonNotesCapture title={topic.title} /></div>
 
       {/* A long unit needs its own contents; a short one does not. */}
@@ -107,7 +113,7 @@ export default function OptionalTopicNotes() {
       )}
 
       {!payload && !failed && (
-        <div className="mt-4 space-y-2.5" aria-hidden="true">
+        <div className="mt-4 min-h-screen space-y-2.5" aria-hidden="true">
           {Array.from({ length: 6 }, (_, index) => (
             <div key={index} className="h-16 animate-pulse rounded-lg bg-white/70" />
           ))}

@@ -1,0 +1,19 @@
+
+> css-vista@1.0.0 lint
+> eslint .
+
+
+C:\Users\mr x\OneDrive\Documents\ChatGPT\CSS-VISTA\src\features\current-affairs\Introduction.tsx
+  116:9  warning  The 'stories' logical expression could make the dependencies of useMemo Hook (at line 117) change on every render. To fix this, wrap the initialization of 'stories' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\mr x\OneDrive\Documents\ChatGPT\CSS-VISTA\src\features\notes\MyVistaNotes.tsx
+  174:29  warning  The ref value 'loadSequence.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'loadSequence.current' to a variable inside the effect, and use that variable in the cleanup function  react-hooks/exhaustive-deps
+
+C:\Users\mr x\OneDrive\Documents\ChatGPT\CSS-VISTA\src\features\planner\VistaStudyGuide.tsx
+  128:9  warning  The 'subjects' logical expression could make the dependencies of useMemo Hook (at line 129) change on every render. To fix this, wrap the initialization of 'subjects' in its own useMemo() Hook  react-hooks/exhaustive-deps
+
+C:\Users\mr x\OneDrive\Documents\ChatGPT\CSS-VISTA\src\pages\PunjabTrees.tsx
+  327:5  warning  React Hook useEffect has a missing dependency: 'onSigned'. Either include it or remove the dependency array. If 'onSigned' changes too often, find the parent component that defines it and wrap that definition in useCallback  react-hooks/exhaustive-deps
+
+✖ 4 problems (0 errors, 4 warnings)
+

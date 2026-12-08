@@ -5,9 +5,9 @@ import {
   CSS_VISTA_TUTORIAL_THUMBNAIL_URL,
 } from '@/data/tutorialVideo'
 
-type TutorialVideoCardProps = { className?: string }
+type TutorialVideoCardProps = { className?: string; inlinePlayer?: import('react').ReactNode }
 
-export default function TutorialVideoCard({ className = '' }: TutorialVideoCardProps) {
+export default function TutorialVideoCard({ className = '', inlinePlayer }: TutorialVideoCardProps) {
   return (
     <section
       className={`overflow-hidden rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 via-white to-[#f3f8f4] shadow-sm ${className}`}
@@ -23,6 +23,7 @@ export default function TutorialVideoCard({ className = '' }: TutorialVideoCardP
         >
           <img
             src={CSS_VISTA_TUTORIAL_THUMBNAIL_URL}
+            onError={e => { e.currentTarget.style.opacity = "0" }}
             alt="Thumbnail for the CSS Vista website tutorial video"
             width={480}
             height={360}
@@ -53,6 +54,7 @@ export default function TutorialVideoCard({ className = '' }: TutorialVideoCardP
           >
             Watch the tutorial <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
+          {inlinePlayer}
         </div>
       </div>
 

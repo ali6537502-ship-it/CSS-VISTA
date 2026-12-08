@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: all consultation bookings use the official centralized WhatsApp number
+ok 1 - all consultation bookings use the official centralized WhatsApp number
+  ---
+  duration_ms: 1.1651
+  type: 'test'
+  ...
+# Subtest: each WhatsApp message identifies the selected mentor and requests real booking details
+ok 2 - each WhatsApp message identifies the selected mentor and requests real booking details
+  ---
+  duration_ms: 0.2219
+  type: 'test'
+  ...
+# Subtest: consultations are free for every learner
+ok 3 - consultations are free for every learner
+  ---
+  duration_ms: 0.2002
+  type: 'test'
+  ...
+# Subtest: European History notes are hidden only for the requested Pakistan date
+ok 4 - European History notes are hidden only for the requested Pakistan date
+  ---
+  duration_ms: 0.898
+  type: 'test'
+  ...
+# Subtest: genuine complete sources replace the annotated preview entries
+ok 5 - genuine complete sources replace the annotated preview entries
+  ---
+  duration_ms: 1.0994
+  type: 'test'
+  ...
+# Subtest: owner-removed preview cards are absent from the public notes catalogue
+ok 6 - owner-removed preview cards are absent from the public notes catalogue
+  ---
+  duration_ms: 0.3151
+  type: 'test'
+  ...
+# Subtest: owner-supplied topic coverage is retained and every published note is free
+ok 7 - owner-supplied topic coverage is retained and every published note is free
+  ---
+  duration_ms: 0.4518
+  type: 'test'
+  ...
+# Subtest: every supported test count is free with a usable schedule
+ok 8 - every supported test count is free with a usable schedule
+  ---
+  duration_ms: 4.2753
+  type: 'test'
+  ...
+# Subtest: published note access does not depend on an offer date or payment
+ok 9 - published note access does not depend on an offer date or payment
+  ---
+  duration_ms: 0.3662
+  type: 'test'
+  ...
+# Subtest: consultations are free and request scheduling without a payment handoff
+ok 10 - consultations are free and request scheduling without a payment handoff
+  ---
+  duration_ms: 0.2226
+  type: 'test'
+  ...
+# Subtest: new accounts have a real starter and no fabricated progress
+ok 11 - new accounts have a real starter and no fabricated progress
+  ---
+  duration_ms: 1.5656
+  type: 'test'
+  ...
+# Subtest: resume keeps query and fragment and falls back to valid older history
+ok 12 - resume keeps query and fragment and falls back to valid older history
+  ---
+  duration_ms: 0.3363
+  type: 'test'
+  ...
+# Subtest: restored links cannot target scripts, external sites, settings, or admin tools
+ok 13 - restored links cannot target scripts, external sites, settings, or admin tools
+  ---
+  duration_ms: 0.1216
+  type: 'test'
+  ...
+# Subtest: malformed and other-account histories are isolated
+ok 14 - malformed and other-account histories are isolated
+  ---
+  duration_ms: 0.8359
+  type: 'test'
+  ...
+# Subtest: saved items survive synchronization, while removal wins over stale copies
+ok 15 - saved items survive synchronization, while removal wins over stale copies
+  ---
+  duration_ms: 0.3519
+  type: 'test'
+  ...
+# Subtest: equal timestamps prefer removal and last activity is merged by time
+ok 16 - equal timestamps prefer removal and last activity is merged by time
+  ---
+  duration_ms: 0.3149
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5663.4539

@@ -1,8 +1,7 @@
 import { type FormEvent, type ReactNode } from 'react'
 import { Link } from 'react-router'
-import { ArrowRight, BookOpen, Check, LoaderCircle, LockKeyhole, ShieldCheck } from 'lucide-react'
+import { ArrowRight, BookOpen, Check, LoaderCircle, LockKeyhole } from 'lucide-react'
 import AccountPassword from './AccountPassword'
-import StudyArtwork from '@/features/workspace/StudyArtwork'
 import type { AccessValues, AccountMode } from './accessForm'
 import './account.css'
 type Props = { mode: AccountMode; reset: boolean; codeRecovery: boolean; hasToken: boolean; returnTo: string; busy: boolean; values: AccessValues; errors: Partial<Record<keyof AccessValues, string>>; notices: ReactNode; onChange: (key: keyof AccessValues, value: string) => void; onSubmit: (event: FormEvent) => void; onMode: (mode: AccountMode) => void; onReset: () => void; onBack: () => void }
@@ -25,5 +24,5 @@ export default function AccessForm({ mode, reset, codeRecovery, hasToken, return
     {codeRecovery && <button className="ac-text-link" type="button" disabled={busy} onClick={onReset}>Send a new reset code</button>}
     {reset ? <Link className="ac-text-link" to={signInRoute} onClick={onBack}>Back to sign in</Link> : !create && <Link className="ac-text-link" to={recoveryRoute}>Already have a reset code?</Link>}
     <p className="ac-private-note"><LockKeyhole size={14}/>Your profile and saved preparation stay with your account.</p>
-    </section><aside className="ac-access-story"><div className="ac-story-art"><StudyArtwork/></div><p className="ac-eyebrow">A LITTLE STRUCTURE. A CLEARER PATH.</p><h2>Make room<br/>for your ambition.</h2><p>Bring your subjects, daily plans and practice into one thoughtful study space.</p><ul>{['Plan your study days', 'Keep your saved reading together', 'Return to your preparation'].map(item => <li key={item}><Check size={17}/>{item}</li>)}</ul><div className="ac-next-step"><ShieldCheck size={20}/><span>{create ? 'Everything on one page' : 'Your preparation, connected'}<small>{create ? 'One form. One final submit.' : 'Your existing records stay with your account.'}</small></span></div></aside></div></div>
+    </section><aside className="ac-access-story"><img className="ac-landmark" src="/images/study-atlas/islamabad-paper-atlas-560.webp" width="560" height="350" alt=""/><h2>Your study workspace</h2><ul>{['Resume the last topic you opened', 'Keep a revision list and personal notes', 'Plan CSS and PMS syllabus sessions'].map(item => <li key={item}><Check size={17}/>{item}</li>)}</ul></aside></div></div>
 }

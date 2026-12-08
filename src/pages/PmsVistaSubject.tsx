@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { Link, useParams } from 'react-router'
 import { ArrowRight, BookOpen, ChevronRight } from 'lucide-react'
 import { pmsVistaSubjects } from '@/data/pmsVistaPublic.generated.mjs'
@@ -28,23 +29,23 @@ export default function PmsVistaSubject() {
   const { subject: id } = useParams()
   const paper = byId.get(id || '')
   if (!paper) {
-    return <main className="mx-auto max-w-4xl px-4 py-10">
+    return <MainContent className="mx-auto max-w-4xl px-4 py-10">
       <h1 className="text-2xl font-bold">PMS syllabus subject not found</h1>
       <p className="mt-3 text-sm text-slate-700">This subject is not part of the currently published PMS Vista syllabus collection.</p>
       <Link to="/pms-vista" className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-emerald-800 underline">Browse the published PMS subjects</Link>
-    </main>
+    </MainContent>
   }
   const pos = allSubjects.findIndex(s => s.id === paper.id)
   const previous = allSubjects[pos - 1]
   const next = allSubjects[pos + 1]
   const studyUrl = '/account/tasks?exam=pms-punjab&view=syllabus&subject=' + encodeURIComponent(paper.id)
-  return <main className="mx-auto max-w-5xl px-4 pb-14 pt-6 sm:px-6">
+  return <MainContent className="mx-auto max-w-5xl px-4 pb-14 pt-6 sm:px-6">
     <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-[12px] text-slate-600">
       <Link to="/" className="hover:underline">Home</Link><ChevronRight size={12} aria-hidden="true"/>
       <Link to="/pms-vista" className="text-emerald-800 hover:underline">PMS Vista — free preparation</Link><ChevronRight size={12} aria-hidden="true"/>
       <span dir="auto">{paper.title}</span>
     </nav>
-    <header className="rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white px-5 py-7 sm:px-8">
+    <header className="syllabus-detail rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white px-5 py-7 sm:px-8">
       <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-800">Punjab PMS · {paper.designation === 'optional' ? 'Optional subject' : 'Compulsory paper'}</p>
       <h1 dir="auto" className="mt-2 font-[Georgia,serif] text-3xl font-semibold leading-tight text-slate-900 sm:text-4xl">PMS {paper.title} syllabus — free study guide</h1>
       <p className="mt-4 max-w-3xl text-[14px] leading-7 text-slate-700">
@@ -99,5 +100,5 @@ export default function PmsVistaSubject() {
       {next && <Link to={'/pms-vista/syllabus/' + next.id} dir="auto" className="ml-auto underline underline-offset-4">Next: {next.title}</Link>}
     </nav>
     <p className="mt-8 text-[12px] leading-6 text-slate-500">PMS Vista is independent of PPSC. Always confirm examination dates, compulsory/optional rules and the latest syllabus from the <a href="https://www.ppsc.gop.pk/" target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline">Punjab Public Service Commission</a>.</p>
-  </main>
+  </MainContent>
 }

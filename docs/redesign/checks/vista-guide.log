@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-08T07:07:33.055Z",
+  "method": "Isolated build-artifact Chromium: desktop and mobile, no real accounts",
+  "results": [
+    {
+      "exam": "css",
+      "scenario": "45-paper public browser and source copy commands",
+      "sample": "Gender Studies, Punjabi, Political Science",
+      "mobile": true
+    },
+    {
+      "exam": "css",
+      "scenario": "historical syllabus schedule notes",
+      "sourceTopic": "precis-composition:0:0",
+      "commandCopied": true
+    },
+    {
+      "exam": "css",
+      "scenario": "full optional subject plan and source notes commands",
+      "scheduled": 40,
+      "source": "Gender Studies",
+      "mobile": true
+    },
+    {
+      "exam": "pms-punjab",
+      "width": 1440,
+      "height": 900,
+      "initialOverflow": false,
+      "finalOverflow": false,
+      "subjects": 10,
+      "runtimeErrors": []
+    },
+    {
+      "exam": "pms-punjab",
+      "width": 390,
+      "height": 844,
+      "initialOverflow": false,
+      "finalOverflow": false,
+      "subjects": 10,
+      "runtimeErrors": []
+    },
+    {
+      "exam": "css",
+      "width": 1440,
+      "height": 900,
+      "initialOverflow": false,
+      "finalOverflow": false,
+      "subjects": 6,
+      "runtimeErrors": []
+    },
+    {
+      "exam": "css",
+      "width": 375,
+      "height": 812,
+      "initialOverflow": false,
+      "finalOverflow": false,
+      "subjects": 6,
+      "runtimeErrors": []
+    },
+    {
+      "exam": "pms-punjab",
+      "width": 768,
+      "height": 1024,
+      "initialOverflow": false,
+      "finalOverflow": false,
+      "subjects": 10,
+      "runtimeErrors": []
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { discoverFeatures, examWorkspaces } from '../src/features/workspace/registry.ts'
 import {
   buildMissingCssOptionalSourceCommand, buildVistaNotesCommand, cssGuideSubjects, cssOptionalFocusUnits, cssOptionalPaperDivider, cssOptionalStudyBlocks, cssOptionalStudyProgress, pmsGuideSubjects, generateVistaPlan,
   findGuideUnit, guideUnits, plannedVistaUnits, readVistaPreferences, selectedVistaSubjects, serializeVistaPreferences,
@@ -179,16 +180,13 @@ test('Essay Themes 2027 adds exactly 25 clearly labelled preparation units, not 
 })
 
 
-test('Vista Mentor groups both examination guides in desktop and mobile account menus',()=>{
+test('study home and feature directory retain both examination guides',()=>{
   const sidebar=readFileSync('src/features/workspace/StudentWorkspace.tsx','utf8')
-  const mobile=readFileSync('src/features/workspace/WorkspaceMobileDrawer.tsx','utf8')
-  for(const source of [sidebar,mobile]){
-    assert.match(source,/Vista Mentor/)
-    assert.match(source,/CSS Vista/)
-    assert.match(source,/PMS Vista/)
-    assert.match(source,/\/account\/tasks\?exam=css&view=syllabus/)
-    assert.match(source,/\/account\/tasks\?exam=pms-punjab&view=syllabus/)
-  }
+  assert.deepEqual(examWorkspaces.map(track => [track.title, track.to]), [
+    ['CSS Vista', '/account/tasks?exam=css&view=syllabus'],
+    ['PMS Vista', '/account/tasks?exam=pms-punjab&view=syllabus'],
+  ])
+  for (const track of examWorkspaces) assert.ok(discoverFeatures(track.title).some(item => item.to === track.to))
   assert.doesNotMatch(sidebar,/<StudyRail\s*\/>/)
 })
 

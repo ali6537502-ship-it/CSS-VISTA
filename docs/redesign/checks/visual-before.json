@@ -1,0 +1,229 @@
+{
+  "conditions": "Chrome headless; production build local preview; loopback; reduced motion; external requests blocked; API presentation fixtures; 3 same-context navigations; no CPU/network throttle. Not production Web Vitals.",
+  "results": [
+    {
+      "name": "public",
+      "route": "/",
+      "width": 1440,
+      "file": "before-public-desktop.png",
+      "measures": [
+        {
+          "lcp": 0,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1068539
+        },
+        {
+          "lcp": 200,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1068895
+        },
+        {
+          "lcp": 208,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1068895
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "account-classic",
+      "route": "/account/dashboard",
+      "width": 1440,
+      "file": "before-account-classic-desktop.png",
+      "measures": [
+        {
+          "lcp": 792,
+          "cls": 0,
+          "dom": 1724,
+          "bytes": 1341607
+        },
+        {
+          "lcp": 480,
+          "cls": 0.14450169542100694,
+          "dom": 1724,
+          "bytes": 1342599
+        },
+        {
+          "lcp": 480,
+          "cls": 0.14450199833622684,
+          "dom": 1724,
+          "bytes": 1342599
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "account-preview",
+      "route": "/account/dashboard",
+      "width": 1440,
+      "file": "before-account-preview-desktop.png",
+      "measures": [
+        {
+          "lcp": 868,
+          "cls": 0,
+          "dom": 768,
+          "bytes": 1316723
+        },
+        {
+          "lcp": 496,
+          "cls": 0.013888888888888888,
+          "dom": 768,
+          "bytes": 1316191
+        },
+        {
+          "lcp": 464,
+          "cls": 0.013888888888888888,
+          "dom": 768,
+          "bytes": 1316191
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "learning",
+      "route": "/study-material/optional/political-science/paper-i-classical-and-enlightenment-political-thought",
+      "width": 1440,
+      "file": "before-learning-desktop.png",
+      "measures": [
+        {
+          "lcp": 792,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 1000274
+        },
+        {
+          "lcp": 476,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 1000274
+        },
+        {
+          "lcp": 480,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 1000274
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "public",
+      "route": "/",
+      "width": 390,
+      "file": "before-public-mobile.png",
+      "measures": [
+        {
+          "lcp": 1776,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1044208
+        },
+        {
+          "lcp": 180,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1044208
+        },
+        {
+          "lcp": 180,
+          "cls": 0,
+          "dom": 2212,
+          "bytes": 1044208
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "account-classic",
+      "route": "/account/dashboard",
+      "width": 390,
+      "file": "before-account-classic-mobile.png",
+      "measures": [
+        {
+          "lcp": 828,
+          "cls": 0.009478672985781991,
+          "dom": 1724,
+          "bytes": 1331352
+        },
+        {
+          "lcp": 476,
+          "cls": 0.009478672985781991,
+          "dom": 1724,
+          "bytes": 1331938
+        },
+        {
+          "lcp": 480,
+          "cls": 0,
+          "dom": 1724,
+          "bytes": 1331938
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "account-preview",
+      "route": "/account/dashboard",
+      "width": 390,
+      "file": "before-account-preview-mobile.png",
+      "measures": [
+        {
+          "lcp": 848,
+          "cls": 0,
+          "dom": 768,
+          "bytes": 1316723
+        },
+        {
+          "lcp": 440,
+          "cls": 0,
+          "dom": 768,
+          "bytes": 1316191
+        },
+        {
+          "lcp": 456,
+          "cls": 0.009478672985781991,
+          "dom": 768,
+          "bytes": 1316723
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    },
+    {
+      "name": "learning",
+      "route": "/study-material/optional/political-science/paper-i-classical-and-enlightenment-political-thought",
+      "width": 390,
+      "file": "before-learning-mobile.png",
+      "measures": [
+        {
+          "lcp": 784,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 989522
+        },
+        {
+          "lcp": 500,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 1000274
+        },
+        {
+          "lcp": 504,
+          "cls": 0,
+          "dom": 1476,
+          "bytes": 1000274
+        }
+      ],
+      "errors": [],
+      "overflow": false
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
 import { ChevronLeft, ChevronRight, CloudOff, Loader2, Check } from 'lucide-react'
@@ -321,10 +322,10 @@ function ExamLoader({ slug }: { slug: string }) {
 export default function MptExam() {
   const { mock = '' } = useParams()
   return (
-    <main className="min-h-screen bg-slate-50">
+    <MainContent className="min-h-screen bg-slate-50">
       <div className="mx-auto max-w-5xl px-4 py-2">
         <MptGate><ExamLoader slug={mock} /></MptGate>
       </div>
-    </main>
+    </MainContent>
   )
 }

@@ -14,25 +14,25 @@ export const consultationSettings = {
   bookingNumberDisplay: '0316-6050195',
   sessionPlatform: 'Google Meet',
   bookingStatus: 'Prior appointment required',
-  paid: true,
+  paid: false,
 } as const
 
 export const mentorConsultations: Record<ConsultationMentorId, MentorConsultationConfig> = {
   ali: {
     mentorId: 'ali',
     available: true,
-    fee: '',
+    fee: 'Free',
     duration: '',
     summary: 'Discuss how to start CSS, preparation strategy, subject selection, resources, study planning and mistakes to avoid.',
-    whatsappMessage: 'Assalam-o-Alaikum. I would like to book a 1-on-1 CSS consultation session with Sir Ali Hassan through CSS VISTA. Please share the booking procedure, available schedule, and consultation fee.',
+    whatsappMessage: 'Assalam-o-Alaikum. I would like to book a 1-on-1 CSS consultation session with Sir Ali Hassan through CSS VISTA. Please share the free booking procedure and available schedule.',
   },
   sadia: {
     mentorId: 'sadia',
     available: true,
-    fee: '',
+    fee: 'Free',
     duration: '',
     summary: 'Get personalized guidance on preparation strategy, examination approach, answer writing, subject planning and study management.',
-    whatsappMessage: 'Assalam-o-Alaikum. I would like to book a 1-on-1 CSS consultation session with Ms. Sadia Zahoor through CSS VISTA. Please share the booking procedure, available schedule, and consultation fee.',
+    whatsappMessage: 'Assalam-o-Alaikum. I would like to book a 1-on-1 CSS consultation session with Ms. Sadia Zahoor through CSS VISTA. Please share the free booking procedure and available schedule.',
   },
 }
 
@@ -50,7 +50,7 @@ export const consultationTopics = [
 export const consultationDisclaimer = 'Consultation provides personalized preparation guidance based on the aspirant’s circumstances. It does not constitute a guarantee of examination success or allocation.'
 
 export function consultationFeeLabel(config: MentorConsultationConfig) {
-  return config.fee.trim() || 'Contact for details'
+  return config.fee.trim() || 'Free'
 }
 
 export function consultationDurationLabel(config: MentorConsultationConfig) {

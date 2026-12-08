@@ -1,3 +1,4 @@
+import LearningActions from '@/features/learning-journey/LearningActions'
 import { Link, useParams } from 'react-router'
 import ArticleBody from '@/components/JournalArticleBody'
 import journalTranscripts from '@/data/journalTranscripts.generated.json'
@@ -14,12 +15,13 @@ export default function JournalArchiveArticle({ articleSlug }: { articleSlug?: s
   return (
     <div className="mx-auto max-w-4xl px-4 py-10 sm:py-14">
       <nav aria-label="Breadcrumb" className="text-sm text-emerald-800"><Link to="/">Home</Link>{' / '}<Link to="/journal">VISTA Journal</Link></nav>
-      <header className="mt-7 border-b border-pine/10 pb-6">
+      <header className="journal-byline mt-7 border-b border-pine/10 pb-6">
         <p className="text-xs font-semibold uppercase tracking-widest text-emerald-700">Journal archive · Opinion</p>
         <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-pine sm:text-5xl">{transcript.title}</h1>
         <p className="mt-5 text-sm leading-7 text-muted-foreground">By {transcript.author} · <time dateTime={transcript.publishedOn}>{formatJournalDate(transcript.publishedOn)}</time> · {journalReadingMinutes(transcript.body)} min read</p>
         <p className="mt-4 text-sm leading-7 text-muted-foreground">This text edition preserves the archived article and its printed date. Historical claims and forecasts reflect that date; any later clarifications are labelled separately. Original page images are linked at the end.</p>
       </header>
+      <LearningActions title={transcript.title} subject="VISTA Journal"/>
       <article className="journal-archive-copy mx-auto mt-6 max-w-3xl border-t border-pine/10 pt-6" aria-label={`${transcript.title} transcript`}>
         {transcript.editorialNotes.map((note) => (
           <aside key={note.id} className="mb-6 rounded-lg border border-amber-200 bg-amber-50 p-5" aria-labelledby={`${transcript.slug}-${note.id}`}>

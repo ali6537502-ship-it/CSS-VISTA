@@ -1,0 +1,126 @@
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+Console: Failed to load resource: the server responded with a status of 404 (Not Found)
+URL https://127.0.0.1:3445/account/expression?view=studio&workspace=b588579a-1801-4b65-9466-abc6fb59a24e PAGE Skip to preparation
+Menu
+T
+English Expression
+
+Understand sentence structure, practise clear expression and revise with purpose.
+
+English Expression Guide
+Sentence & expression chapters
+My saved writing
+Sentence Structure & Improvement
+Free learning
+
+Learn an idea, attempt one activity, review your own work and save an independent revision.
+
+Sentence Structure & Improvement
+Saved writing & preparation
+All lessons and saved work
+Give a paragraph one controlling idea
+Free learning
+
+INTERMEDIATE · 5 SAVED VERSIONS
+
+A paragraph develops a controlling idea. A useful topic sentence states the particular point the paragraph will explain, rather than announcing a broad subject. Subsequent sentences should develop that point. A related but different point may need its own paragraph.
+
+Worked example of the idea
+
+Write a paragraph of at least 30 words about one practical study habit. Begin with a focused topic sentence, explain how the habit works, and finish without introducing a different habit.
+
+Open this wording in saved writing
+
+Original CSS Vista instructional example; not an authentic past-paper question.
+
+Understanding check saved
+
+It identifies one practice and a particular effect that the paragraph can explain.
+
+Defensible answer: Keeping only the materials for the current task on the desk can reduce interruptions from searching.
+
+Understand the idea · recorded
+Write independently · recorded
+Review the wording · recorded
+Revise independently · recorded
+
+GUIDED ACTIVITY 4 OF 4
+
+Revise independently
+
+Develop one focused paragraph in your own words. Preserve your intended meaning and any conditions. The word minimum records participation, not correctness.
+
+A different worked example
+Write your revised paragraph.
+This stage needs at least 30 words for a recorded practice response. Length does not prove correctness.
+Save independent response
+Save & continue
+
+Draft saved in this browser. Confirmed responses are saved to your account. Reading or opening a lesson creates no understanding credit.
+
+Saved work and earlier versions
+
+Fixed checks use stored answers. Writing stages record participation and sufficient text for practice; they do not certify correctness, mastery or examination readiness.
+
+Every stage has a recorded practice response. Review and revision remain available.
+
+Saved version
+Version 5 · 49 words
+Version 4 · 49 words
+Version 3 · 49 words
+Version 2 · 16 words
+Version 1 · 6 words
+
+A shared reading space can suit learners who need a quiet place to work, provided that its hours fit their schedules. A learner who arrives after it closes would need another arrangement. The recommendation therefore depends on practical access rather than an assumption that the same space suits everyone.
+
+Compare an earlier version
+Choose earlier wording
+Version 4
+Version 3
+Version 2
+Version 1
+Choose the next lesson
+Review your saved writing
+
+Use the lesson’s self-review questions, then save your own revision. New AI evaluation is cancelled. Earlier saved feedback remains available as historical feedback.
+
+Refresh saved status
+Home
+My Plan
+Practice
+Revision
+More
+Privacy
+Terms
+Contact
+Privacy & Cookie Settings
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.goto: net::ERR_ABORTED at https://127.0.0.1:3445/account/expression?view=studio&workspace=b588579a-1801-4b65-9466-abc6fb59a24e
+Call log:
+  - navigating to "https://127.0.0.1:3445/account/expression?view=studio&workspace=b588579a-1801-4b65-9466-abc6fb59a24e", waiting until "load"
+
+    at C:\Users\mr x\OneDrive\Documents\ChatGPT\CSS-VISTA\tests\browser\free-expression.mjs:53:123 {
+  log: [
+    '  - navigating to "https://127.0.0.1:3445/account/expression?view=studio&workspace=b588579a-1801-4b65-9466-abc6fb59a24e", waiting until "load"'
+  ],
+  name: 'Error'
+}
+
+Node.js v22.23.5

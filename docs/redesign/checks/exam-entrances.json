@@ -1,0 +1,9 @@
+{
+  "checks": [
+    "A signed-out PMS syllabus link returns to the same exam and view after native sign-in.",
+    "Both dashboard entrances and both sidebar entries open the correct guide. A changed PMS routine survives reload and leaves the CSS routine intact.",
+    "Both named preparation links open from the mobile drawer, close it, and fit a 390 px screen.",
+    "A Punjabi chapter was completed and scheduled for revision. After native sync and sign-out, a fresh browser restored the chapter completion and PMS routine."
+  ],
+  "errors": []
+}

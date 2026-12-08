@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { ExternalLink, ShieldCheck } from 'lucide-react'
 import { PageHeader } from '@/components/shared'
 
@@ -8,7 +9,7 @@ export default function Privacy() {
         title="Privacy, Cookies & Advertising"
         description="How CSS Vista handles account data, local study preferences, advertising technology and consent."
       />
-      <main className="mx-auto max-w-4xl space-y-6 px-4 py-10 text-sm leading-relaxed text-foreground/85">
+      <MainContent className="mx-auto max-w-4xl space-y-6 px-4 py-10 text-sm leading-relaxed text-foreground/85">
         <section className="rounded-2xl border border-emerald-200 bg-emerald-50/70 p-5 sm:p-6">
           <div className="flex items-start gap-3">
             <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-emerald-800" />
@@ -46,7 +47,7 @@ export default function Privacy() {
         </section>
 
         <p className="text-xs text-muted-foreground">Last updated: 4 September 2026. Material changes to advertising or data handling should be reflected on this page before release.</p>
-      </main>
+      </MainContent>
     </div>
   )
 }

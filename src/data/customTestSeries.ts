@@ -36,34 +36,9 @@ export interface TestSeriesPrice {
   label: string
 }
 
-/** Uses only the fee points confirmed by the owner; uncovered quantities require a direct quote. */
+/** New learning requests are free. Historical request totals remain untouched. */
 export function getTestSeriesPrice(testCount: number): TestSeriesPrice {
-  if (testCount >= 1 && testCount <= 12) {
-    return {
-      unitPrice: 1200,
-      totalFee: testCount * 1200,
-      label: 'Rs. 1,200 per test',
-    }
-  }
-  if (testCount === 24) {
-    return {
-      unitPrice: 1000,
-      totalFee: 24_000,
-      label: 'Rs. 1,000 per test',
-    }
-  }
-  if (testCount > 36) {
-    return {
-      unitPrice: 800,
-      totalFee: testCount * 800,
-      label: 'Rs. 800 per test',
-    }
-  }
-  return {
-    unitPrice: null,
-    totalFee: null,
-    label: 'Fee confirmation required',
-  }
+  return { unitPrice: 0, totalFee: 0, label: Number.isFinite(testCount) && testCount > 0 ? 'Free for every learner' : 'Choose your tests' }
 }
 
 function localDateParts(value: string) {

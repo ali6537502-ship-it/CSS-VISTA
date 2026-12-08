@@ -175,7 +175,7 @@ assert(!indexHtml.includes('data-cssv-home-first-paint'), 'The retired homepage 
 assert(!indexHtml.includes('Preparing your study page'), 'Legacy visible prerender loading message leaked into the homepage')
 assert(!indexHtml.includes('What you can do here'), 'The retired generic SEO landing template is back in the production HTML')
 assert(!/Use .* as the main entry point/.test(indexHtml), 'Generic route-name SEO copy is back in the production HTML')
-assert(indexHtml.includes('Your sincere preparation partner'), 'Homepage initial HTML does not contain the real homepage content')
+assert(indexHtml.includes('All CSS Vista features') && indexHtml.includes('Past paper finder') && indexHtml.includes('Try three exam questions'), 'Homepage initial HTML does not contain the real homepage content')
 assert(indexHtml.includes('href="/legal"'), 'Homepage initial HTML does not expose the Legal & Trust Centre')
 assert(indexHtml.includes('href="/privacy-policy"'), 'Homepage initial HTML does not expose the Privacy Policy')
 

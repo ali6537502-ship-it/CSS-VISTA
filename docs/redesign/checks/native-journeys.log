@@ -1,0 +1,9 @@
+Native sign-in and account hydration
+Account home opens an existing lesson
+Reader saves into the single revision destination
+Saved material and resume survive refresh
+Second native learner cannot see the first learner’s revision
+Native sign-out/sign-in retains the exact resume link
+Mobile account menu closes with Escape
+Removing a saved item remains removed after native reauthentication
+An authored grammar self-check records a response and explains the answer

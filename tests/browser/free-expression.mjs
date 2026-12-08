@@ -9,9 +9,13 @@ const base=process.env.CSSV_TEST_BROWSER_ORIGIN||'https://localhost:3444';if(!['
 const email=`free-expression-browser-${Date.now()}@example.invalid`,user=php('tests/current-affairs/setup.php','user',email)
 const lessons=JSON.parse(readFileSync(new URL('../../public/api/_premium_files/skills-curriculum.json',import.meta.url))).lessons
 php('tests/skills/fixture.php','config','off')
-const browser=await chromium.launch({executablePath:process.env.CSSV_BROWSER_EXECUTABLE||chromium.executablePath(),args:['--no-sandbox']})
+const browser=await chromium.launch({executablePath:process.env.CSSV_BROWSER_EXECUTABLE||chromium.executablePath(),args:['--no-sandbox','--ignore-certificate-errors']})
 const context=await browser.newContext({ignoreHTTPSErrors:true,viewport:{width:390,height:900},reducedMotion:'reduce'}),page=await context.newPage(),errors=[]
 page.on('pageerror',error=>errors.push(error.message));page.setDefaultTimeout(20000)
+page.on('pageerror',error=>console.error('Browser error:',error.message))
+page.on('response',r=>{if(r.status()>=400&&new URL(r.url()).pathname.startsWith('/assets/'))console.error('Asset error:',r.status(),r.url())})
+page.on('console',m=>{if(m.type()==='error')console.error('Console:',m.text())})
+page.on('requestfailed',r=>{if(new URL(r.url()).pathname.startsWith('/assets/'))console.error('Asset failed:',r.url(),r.failure()?.errorText)})
 async function signin(tab){await tab.goto(base+'/account');await tab.getByLabel('Email address',{exact:true}).fill(email);await tab.getByLabel('Password',{exact:true}).fill('TEST ONLY native fixture password');await tab.getByRole('button',{name:'Sign in securely',exact:true}).click();await tab.waitForURL('**/account/dashboard')}
 async function save(name){const response=page.waitForResponse(r=>new URL(r.url()).pathname==='/api/student/skills.php'&&r.request().method()==='POST');await page.getByRole('button',{name,exact:true}).click();const r=await response,data=await r.json();assert.equal(r.status(),200,JSON.stringify(data));await page.getByText(`saved versions`,{exact:false}).first().waitFor();return data}
 async function noOverflow(){assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontal overflow')}
@@ -21,7 +25,7 @@ try{
  await page.goto(base+'/account/expression?view=studio');await page.getByRole('region',{name:'Expression course chapters'}).waitFor();assert.equal(await page.locator('section[aria-label="Expression course chapters"] details').count(),16)
  for(const width of [320,390,768,1024,1440]){await page.setViewportSize({width,height:1000});await noOverflow()}
  await page.setViewportSize({width:390,height:900})
- await page.addScriptTag({path:new URL('./node_modules/axe-core/axe.min.js',import.meta.url).pathname})
+  await page.addScriptTag({content:readFileSync(new URL('./node_modules/axe-core/axe.min.js',import.meta.url),'utf8')})
  mkdirSync('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/free-expression-chapters.png',fullPage:true})
  const axe=await page.evaluate(async()=>await window.axe.run(document.querySelector('main')||document.body,{runOnly:{type:'tag',values:['wcag2a','wcag2aa']}}));assert.deepEqual(axe.violations.map(v=>({id:v.id,nodes:v.nodes.length})),[])
  let last
@@ -59,4 +63,4 @@ try{
  assert.deepEqual(JSON.parse(php('tests/skills/fixture.php','snapshot',user)),[]);assert.deepEqual(errors,[])
  mkdirSync('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/free-expression-mobile.png',fullPage:true})
  console.log('PASS free expression browser: chapter discovery, automatic level selection, three complete writing journeys, wrong-answer explanation, saved revision, refresh/second-device recovery, independent writing/rewrite/version recovery, no AI/scanner links, 320–1440 widths and WCAG A/AA axe checks')
-}catch(error){mkdirSync('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/free-expression-failure.png',fullPage:true});console.error('URL',page.url(),'PAGE',await page.locator('main').innerText());throw error}finally{await browser.close()}
+}catch(error){mkdirSync('test-artifacts',{recursive:true});await page.screenshot({path:'test-artifacts/free-expression-failure.png',fullPage:true});console.error('URL',page.url(),'PAGE',await page.locator('body').innerText());throw error}finally{await browser.close()}

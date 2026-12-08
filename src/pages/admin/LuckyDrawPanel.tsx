@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useCallback, useEffect, useState, type FormEvent } from 'react'
 import { Download, Eye, EyeOff, Gift, PlusCircle, RefreshCcw, Trophy, Users } from 'lucide-react'
 import { ownerRequest } from '@/lib/hostingerApi'
@@ -100,7 +101,7 @@ export default function LuckyDrawPanel() {
 
   const current = data?.campaign && data.campaign.id === data.current_id
   return (
-    <main className="mx-auto max-w-7xl space-y-5 px-4 py-8">
+    <MainContent className="mx-auto max-w-7xl space-y-5 px-4 py-8">
       <header className="rounded-2xl bg-gradient-to-r from-[#113732] to-[#23554a] p-6 text-white sm:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div><p className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white/70"><Gift className="h-4 w-4" /> CSS VISTA · Owner Studio</p><h1 className="mt-2 font-display text-3xl font-bold">Lucky Draw Manager</h1><p className="mt-2 text-sm text-white/80">Publish only when ready, review every account-backed application, and select winners fairly.</p></div>
@@ -179,6 +180,6 @@ export default function LuckyDrawPanel() {
           )}
         </>
       )}
-    </main>
+    </MainContent>
   )
 }

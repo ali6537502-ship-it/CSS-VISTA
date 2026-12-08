@@ -1,0 +1,764 @@
+
+> css-vista@1.0.0 test:workspace
+> node --test tests/cssVistaOptional.test.ts tests/workspace.test.ts tests/plannerWorkspace.test.ts tests/localStudySession.test.ts tests/quizRecovery.test.mjs tests/accountSetup.test.ts tests/pmsPlanner.test.ts tests/vistaGuide.test.ts tests/pmsPublicSeo.test.ts tests/preparationReset.test.ts tests/pmsStore.test.mjs tests/fitnessCoach.test.ts tests/fitnessRecipeStudio.test.ts tests/fitnessWorkoutSession.test.ts tests/fitnessAccountSync.test.ts
+
+TAP version 13
+# Subtest: one-page signup validates all existing profile requirements and photo together
+ok 1 - one-page signup validates all existing profile requirements and photo together
+  ---
+  duration_ms: 4.6752
+  type: 'test'
+  ...
+# Subtest: account creation needs three fields; legacy sign-in does not acquire new password restrictions
+ok 2 - account creation needs three fields; legacy sign-in does not acquire new password restrictions
+  ---
+  duration_ms: 0.4594
+  type: 'test'
+  ...
+# Subtest: new passwords respect the native 72-byte boundary, including Unicode
+ok 3 - new passwords respect the native 72-byte boundary, including Unicode
+  ---
+  duration_ms: 0.2986
+  type: 'test'
+  ...
+# Subtest: password recovery retains confirmation and the existing six-digit code requirement
+ok 4 - password recovery retains confirmation and the existing six-digit code requirement
+  ---
+  duration_ms: 0.2654
+  type: 'test'
+  ...
+# Subtest: return destinations preserve queries and anchors without account redirect loops
+ok 5 - return destinations preserve queries and anchors without account redirect loops
+  ---
+  duration_ms: 0.5246
+  type: 'test'
+  ...
+# Subtest: the native mandatory history answer is present in the first savable profile step
+ok 6 - the native mandatory history answer is present in the first savable profile step
+  ---
+  duration_ms: 0.397
+  type: 'test'
+  ...
+# Subtest: profile step validation is scoped and does not impose a competing optional-subject rule engine
+ok 7 - profile step validation is scoped and does not impose a competing optional-subject rule engine
+  ---
+  duration_ms: 0.4131
+  type: 'test'
+  ...
+# Subtest: profile adapters retain existing arrays, plain imported names and unrecognized selections
+ok 8 - profile adapters retain existing arrays, plain imported names and unrecognized selections
+  ---
+  duration_ms: 1.8217
+  type: 'test'
+  ...
+# Subtest: profile continuation comes from saved server requirements, while completed profiles stay editable
+ok 9 - profile continuation comes from saved server requirements, while completed profiles stay editable
+  ---
+  duration_ms: 0.6008
+  type: 'test'
+  ...
+# Subtest: all student account photo pickers optimize automatically without linking to a separate compressor
+ok 10 - all student account photo pickers optimize automatically without linking to a separate compressor
+  ---
+  duration_ms: 1.5112
+  type: 'test'
+  ...
+# Subtest: all 45 CSS optional papers appear with exactly their source wording and original order
+ok 11 - all 45 CSS optional papers appear with exactly their source wording and original order
+  ---
+  duration_ms: 3.4451
+  type: 'test'
+  ...
+# Subtest: every transcribed CSS optional has a topic command and source-entry copy actions
+ok 12 - every transcribed CSS optional has a topic command and source-entry copy actions
+  ---
+  duration_ms: 59.3612
+  type: 'test'
+  ...
+# Subtest: all 45 public CSS subject URLs are routed and 3 untranscribed scan-only pages avoid indexing
+ok 13 - all 45 public CSS subject URLs are routed and 3 untranscribed scan-only pages avoid indexing
+  ---
+  duration_ms: 19.656
+  type: 'test'
+  ...
+# Subtest: latest plan wins, with both devices retaining distinct weight logs and workout days
+ok 14 - latest plan wins, with both devices retaining distinct weight logs and workout days
+  ---
+  duration_ms: 8.9861
+  type: 'test'
+  ...
+# Subtest: old device does not restore deleted recipes or outdated daily choices
+ok 15 - old device does not restore deleted recipes or outdated daily choices
+  ---
+  duration_ms: 0.1841
+  type: 'test'
+  ...
+# Subtest: cross-account snapshots cannot be copied into the new account
+ok 16 - cross-account snapshots cannot be copied into the new account
+  ---
+  duration_ms: 0.1316
+  type: 'test'
+  ...
+# Subtest: two-month target uses 8 weeks and returns conservative adult energy estimate
+ok 17 - two-month target uses 8 weeks and returns conservative adult energy estimate
+  ---
+  duration_ms: 2.2195
+  type: 'test'
+  ...
+# Subtest: realistic gain pace can receive an illustrative calorie estimate
+ok 18 - realistic gain pace can receive an illustrative calorie estimate
+  ---
+  duration_ms: 0.2549
+  type: 'test'
+  ...
+# Subtest: loss recommendations are withheld for an underweight body or target
+ok 19 - loss recommendations are withheld for an underweight body or target
+  ---
+  duration_ms: 1.4501
+  type: 'test'
+  ...
+# Subtest: medical review withholds personalised calorie target
+ok 20 - medical review withholds personalised calorie target
+  ---
+  duration_ms: 0.1994
+  type: 'test'
+  ...
+# Subtest: male and female reference calculations differ while goals remain unrestricted
+ok 21 - male and female reference calculations differ while goals remain unrestricted
+  ---
+  duration_ms: 0.3464
+  type: 'test'
+  ...
+# Subtest: restricted items are filtered even if ticked available
+ok 22 - restricted items are filtered even if ticked available
+  ---
+  duration_ms: 0.4878
+  type: 'test'
+  ...
+# Subtest: meals contain only available, unrestricted foods and totals sum
+ok 23 - meals contain only available, unrestricted foods and totals sum
+  ---
+  duration_ms: 1.7124
+  type: 'test'
+  ...
+# Subtest: adult inputs and target direction validated
+ok 24 - adult inputs and target direction validated
+  ---
+  duration_ms: 0.3952
+  type: 'test'
+  ...
+# Subtest: the workout provides basic movements and scales volume with time
+ok 25 - the workout provides basic movements and scales volume with time
+  ---
+  duration_ms: 0.8678
+  type: 'test'
+  ...
+# Subtest: Pakistan food composition source contains exactly the 17 historically measured dishes
+ok 26 - Pakistan food composition source contains exactly the 17 historically measured dishes
+  ---
+  duration_ms: 0.6781
+  type: 'test'
+  ...
+# Subtest: daily meal override does not require changing permanent home foods
+ok 27 - daily meal override does not require changing permanent home foods
+  ---
+  duration_ms: 0.6627
+  type: 'test'
+  ...
+# Subtest: traditional one-plate dishes do not double-count added rice or cooking oil
+ok 28 - traditional one-plate dishes do not double-count added rice or cooking oil
+  ---
+  duration_ms: 0.3299
+  type: 'test'
+  ...
+# Subtest: prepared meals are suppressed when ingredient allergens have not been checked
+ok 29 - prepared meals are suppressed when ingredient allergens have not been checked
+  ---
+  duration_ms: 18.5635
+  type: 'test'
+  ...
+# Subtest: weekly review requires enough elapsed time and never guarantees a target date
+ok 30 - weekly review requires enough elapsed time and never guarantees a target date
+  ---
+  duration_ms: 24.1444
+  type: 'test'
+  ...
+# Subtest: very low intake from reference equations is not issued as an unsupervised target
+ok 31 - very low intake from reference equations is not issued as an unsupervised target
+  ---
+  duration_ms: 0.1847
+  type: 'test'
+  ...
+# Subtest: home workout prioritises focus but preserves whole-body sessions
+ok 32 - home workout prioritises focus but preserves whole-body sessions
+  ---
+  duration_ms: 0.2363
+  type: 'test'
+  ...
+# Subtest: three distinct strength days use different movements rather than repeating one loop
+ok 33 - three distinct strength days use different movements rather than repeating one loop
+  ---
+  duration_ms: 0.4409
+  type: 'test'
+  ...
+# Subtest: 10, 20 and 30 minute sessions have truthful durations, with warmup and cooldown
+ok 34 - 10, 20 and 30 minute sessions have truthful durations, with warmup and cooldown
+  ---
+  duration_ms: 0.2405
+  type: 'test'
+  ...
+# Subtest: 126 indexed dish names from eight verified categories, without invented nutrition
+ok 35 - 126 indexed dish names from eight verified categories, without invented nutrition
+  ---
+  duration_ms: 2.3986
+  type: 'test'
+  ...
+# Subtest: reference portion recipe formula respects measured cooked yield
+ok 36 - reference portion recipe formula respects measured cooked yield
+  ---
+  duration_ms: 0.4308
+  type: 'test'
+  ...
+# Subtest: unsafe recipe inputs and unknown food IDs are rejected
+ok 37 - unsafe recipe inputs and unknown food IDs are rejected
+  ---
+  duration_ms: 0.1913
+  type: 'test'
+  ...
+# Subtest: allergen restrictions prevent a flagged recipe from entering meal plans
+ok 38 - allergen restrictions prevent a flagged recipe from entering meal plans
+  ---
+  duration_ms: 1.1918
+  type: 'test'
+  ...
+# Subtest: user recipe joins planning as a single measured serving rather than arbitrary 250g reference dish
+ok 39 - user recipe joins planning as a single measured serving rather than arbitrary 250g reference dish
+  ---
+  duration_ms: 1.3367
+  type: 'test'
+  ...
+# Subtest: daily switches exclude a home recipe without removing it permanently
+ok 40 - daily switches exclude a home recipe without removing it permanently
+  ---
+  duration_ms: 0.6407
+  type: 'test'
+  ...
+# Subtest: local budget never claims a price-complete menu with unknown prices
+ok 41 - local budget never claims a price-complete menu with unknown prices
+  ---
+  duration_ms: 0.5881
+  type: 'test'
+  ...
+# Subtest: 7-day plan rotates available breakfast ingredients, not only meal labels
+ok 42 - 7-day plan rotates available breakfast ingredients, not only meal labels
+  ---
+  duration_ms: 0.3608
+  type: 'test'
+  ...
+# Subtest: empty menus cannot be incorrectly labelled affordable
+ok 43 - empty menus cannot be incorrectly labelled affordable
+  ---
+  duration_ms: 0.3661
+  type: 'test'
+  ...
+# Subtest: switching just lunch does not silently alter breakfast or dinner
+ok 44 - switching just lunch does not silently alter breakfast or dinner
+  ---
+  duration_ms: 0.7664
+  type: 'test'
+  ...
+# Subtest: workout steps match displayed duration including warm-up, rests and cooldown
+ok 45 - workout steps match displayed duration including warm-up, rests and cooldown
+  ---
+  duration_ms: 1.7125
+  type: 'test'
+  ...
+# Subtest: exercise timer moves through actual stages and never immediately finishes
+ok 46 - exercise timer moves through actual stages and never immediately finishes
+  ---
+  duration_ms: 18.1743
+  type: 'test'
+  ...
+# Subtest: background or locked device cannot burn through exercise time
+ok 47 - background or locked device cannot burn through exercise time
+  ---
+  duration_ms: 0.4238
+  type: 'test'
+  ...
+# Subtest: session can be restored as paused only for same owner date and plan
+ok 48 - session can be restored as paused only for same owner date and plan
+  ---
+  duration_ms: 0.5913
+  type: 'test'
+  ...
+# Subtest: skip moves through steps and stops at actual completed stage
+ok 49 - skip moves through steps and stops at actual completed stage
+  ---
+  duration_ms: 0.5106
+  type: 'test'
+  ...
+# Subtest: all focus levels use controlled instructions and honest duration
+ok 50 - all focus levels use controlled instructions and honest duration
+  ---
+  duration_ms: 0.5565
+  type: 'test'
+  ...
+# Subtest: legacy recovery belongs only to the known previous account and remains unchanged
+ok 51 - legacy recovery belongs only to the known previous account and remains unchanged
+  ---
+  duration_ms: 1.3958
+  type: 'test'
+  ...
+# Subtest: late callbacks and discarded sessions cannot leak or resurrect previous records
+ok 52 - late callbacks and discarded sessions cannot leak or resurrect previous records
+  ---
+  duration_ms: 0.2574
+  type: 'test'
+  ...
+# Subtest: unowned legacy sessions remain guest data and guest updates preserve their existing keys
+ok 53 - unowned legacy sessions remain guest data and guest updates preserve their existing keys
+  ---
+  duration_ms: 0.246
+  type: 'test'
+  ...
+# Subtest: blocked writes return failure without replacing saved recovery
+ok 54 - blocked writes return failure without replacing saved recovery
+  ---
+  duration_ms: 0.205
+  type: 'test'
+  ...
+# Subtest: an expired legacy session without a CSRF cookie never becomes guest recovery
+ok 55 - an expired legacy session without a CSRF cookie never becomes guest recovery
+  ---
+  duration_ms: 0.1963
+  type: 'test'
+  ...
+# Subtest: a failed legacy binding does not attribute the old record to the next account
+ok 56 - a failed legacy binding does not attribute the old record to the next account
+  ---
+  duration_ms: 0.207
+  type: 'test'
+  ...
+# Subtest: a literal null string is preserved separately from an intentional discard
+ok 57 - a literal null string is preserved separately from an intentional discard
+  ---
+  duration_ms: 0.1658
+  type: 'test'
+  ...
+# Subtest: a full preparation reset prevents stale callbacks and legacy session recovery
+ok 58 - a full preparation reset prevents stale callbacks and legacy session recovery
+  ---
+  duration_ms: 0.1956
+  type: 'test'
+  ...
+# Subtest: planner routes retain legacy settings anchors, syllabus links and explicit views
+ok 59 - planner routes retain legacy settings anchors, syllabus links and explicit views
+  ---
+  duration_ms: 1.5444
+  type: 'test'
+  ...
+# Subtest: calendar uses valid local date keys and Monday-to-Sunday weeks across year boundaries
+ok 60 - calendar uses valid local date keys and Monday-to-Sunday weeks across year boundaries
+  ---
+  duration_ms: 2.7245
+  type: 'test'
+  ...
+# Subtest: legacy PMS links keep the exam when moving to the daily agenda or another planner view
+ok 61 - legacy PMS links keep the exam when moving to the daily agenda or another planner view
+  ---
+  duration_ms: 0.6196
+  type: 'test'
+  ...
+# Subtest: workload counts estimates without inferring measured time, and detects only genuine overlaps
+ok 62 - workload counts estimates without inferring measured time, and detects only genuine overlaps
+  ---
+  duration_ms: 15.1459
+  type: 'test'
+  ...
+# Subtest: revision groups distinguish upcoming work from genuine previously reviewed records
+ok 63 - revision groups distinguish upcoming work from genuine previously reviewed records
+  ---
+  duration_ms: 0.6139
+  type: 'test'
+  ...
+# Subtest: every published PPSC subject has its unmodified, hashed PDF and source-linked outline
+ok 64 - every published PPSC subject has its unmodified, hashed PDF and source-linked outline
+  ---
+  duration_ms: 28.0808
+  type: 'test'
+  ...
+# Subtest: PMS selections are independent and alternatives occupy one current slot without changing history
+ok 65 - PMS selections are independent and alternatives occupy one current slot without changing history
+  ---
+  duration_ms: 1.4704
+  type: 'test'
+  ...
+# Subtest: distribution rotates genuine topics, skips rest days and respects shared CSS/PMS workload
+ok 66 - distribution rotates genuine topics, skips rest days and respects shared CSS/PMS workload
+  ---
+  duration_ms: 3.593
+  type: 'test'
+  ...
+# Subtest: manual coverage uses only this source outline and never claims assessment performance
+ok 67 - manual coverage uses only this source outline and never claims assessment performance
+  ---
+  duration_ms: 0.5685
+  type: 'test'
+  ...
+# Subtest: native PMS tasks and earlier PMS-labelled schedule tasks stay on PMS Today, not CSS Today
+ok 68 - native PMS tasks and earlier PMS-labelled schedule tasks stay on PMS Today, not CSS Today
+  ---
+  duration_ms: 0.4343
+  type: 'test'
+  ...
+# Subtest: all public PMS syllabi exactly match the uploaded source and do not invent chapters or readings
+ok 69 - all public PMS syllabi exactly match the uploaded source and do not invent chapters or readings
+  ---
+  duration_ms: 6.2828
+  type: 'test'
+  ...
+# Subtest: PMS Vista hub and forty individual subject routes can be indexed; personal records stay noindex
+ok 70 - PMS Vista hub and forty individual subject routes can be indexed; personal records stay noindex
+  ---
+  duration_ms: 3.6891
+  type: 'test'
+  ...
+# Subtest: the checked PPSC sources, supplied PDFs and stable study records agree
+ok 71 - the checked PPSC sources, supplied PDFs and stable study records agree
+  ---
+  duration_ms: 24.7202
+  type: 'test'
+  ...
+# Subtest: homepage, navigation and prerender use the same public PMS Vista destination
+ok 72 - homepage, navigation and prerender use the same public PMS Vista destination
+  ---
+  duration_ms: 2.0961
+  type: 'test'
+  ...
+# Subtest: the source-backed Mental Ability guidebook has a public, crawlable route without modifying the 40 original PDFs
+ok 73 - the source-backed Mental Ability guidebook has a public, crawlable route without modifying the 40 original PDFs
+  ---
+  duration_ms: 1.0184
+  type: 'test'
+  ...
+# Subtest: PMS revision completion stays separate from manually completed topic coverage
+ok 74 - PMS revision completion stays separate from manually completed topic coverage
+  ---
+  duration_ms: 3.1999
+  type: 'test'
+  ...
+# Subtest: adding sessions never trims saved records and repeated topics in a batch are deduplicated
+ok 75 - adding sessions never trims saved records and repeated topics in a batch are deduplicated
+  ---
+  duration_ms: 14.7599
+  type: 'test'
+  ...
+# Subtest: post-reset partitions ignore legacy tab writes and old account stashes
+ok 76 - post-reset partitions ignore legacy tab writes and old account stashes
+  ---
+  duration_ms: 1.6721
+  type: 'test'
+  ...
+# Subtest: new Vista study sessions are not presented as started before a candidate begins studying
+ok 77 - new Vista study sessions are not presented as started before a candidate begins studying
+  ---
+  duration_ms: 0.4083
+  type: 'test'
+  ...
+# Subtest: subject/date reset retains other tasks, coverage, bookmarks and writing
+ok 78 - subject/date reset retains other tasks, coverage, bookmarks and writing
+  ---
+  duration_ms: 2.8004
+  type: 'test'
+  ...
+# Subtest: planner and preparation reset have explicit retention boundaries
+ok 79 - planner and preparation reset have explicit retention boundaries
+  ---
+  duration_ms: 1.0479
+  type: 'test'
+  ...
+# Subtest: reset replay applies only events after a known generation and partitions old tabs
+ok 80 - reset replay applies only events after a known generation and partitions old tabs
+  ---
+  duration_ms: 0.623
+  type: 'test'
+  ...
+# Subtest: unsupported partial records are retained instead of being silently rewritten
+ok 81 - unsupported partial records are retained instead of being silently rewritten
+  ---
+  duration_ms: 0.7399
+  type: 'test'
+  ...
+# Subtest: seeded daily questions are identical under reversed shard response timing
+ok 82 - seeded daily questions are identical under reversed shard response timing
+  ---
+  duration_ms: 130.0334
+  type: 'test'
+  ...
+# Subtest: PMS Vista consolidated dataset has 40 subjects with preserved sections
+ok 83 - PMS Vista consolidated dataset has 40 subjects with preserved sections
+  ---
+  duration_ms: 6.7832
+  type: 'test'
+  ...
+# Subtest: schedules at most two distinct subjects per day and retains every chapter
+ok 84 - schedules at most two distinct subjects per day and retains every chapter
+  ---
+  duration_ms: 1.6494
+  type: 'test'
+  ...
+# Subtest: finished chapters and already-scheduled tasks are not duplicated
+ok 85 - finished chapters and already-scheduled tasks are not duplicated
+  ---
+  duration_ms: 0.3651
+  type: 'test'
+  ...
+# Subtest: one subject per day respects a rest day and impossible deadline rejects
+ok 86 - one subject per day respects a rest day and impossible deadline rejects
+  ---
+  duration_ms: 1.3405
+  type: 'test'
+  ...
+# Subtest: legacy-safe preferences and comprehensive full syllabus command
+ok 87 - legacy-safe preferences and comprehensive full syllabus command
+  ---
+  duration_ms: 0.647
+  type: 'test'
+  ...
+# Subtest: CSS guide includes a clearly labelled essay activity without pretending it was in syllabus JSON
+ok 88 - CSS guide includes a clearly labelled essay activity without pretending it was in syllabus JSON
+  ---
+  duration_ms: 0.5552
+  type: 'test'
+  ...
+# Subtest: 40-subject structure includes all 1,414 leaf topics, 5 Urdu and Punjabi parts and prescribed reading lists
+ok 89 - 40-subject structure includes all 1,414 leaf topics, 5 Urdu and Punjabi parts and prescribed reading lists
+  ---
+  duration_ms: 5.5072
+  type: 'test'
+  ...
+# Subtest: nested official chapters are scheduled individually with parent syllabus context
+ok 90 - nested official chapters are scheduled individually with parent syllabus context
+  ---
+  duration_ms: 0.1518
+  type: 'test'
+  ...
+# Subtest: six-hour single-subject days can contain multiple realistic sessions
+ok 91 - six-hour single-subject days can contain multiple realistic sessions
+  ---
+  duration_ms: 0.4594
+  type: 'test'
+  ...
+# Subtest: three-subject rotation preserves daily time and distinct-subject bounds
+ok 92 - three-subject rotation preserves daily time and distinct-subject bounds
+  ---
+  duration_ms: 1.0356
+  type: 'test'
+  ...
+# Subtest: a selected one-subject day cannot silently add a second already-scheduled subject
+ok 93 - a selected one-subject day cannot silently add a second already-scheduled subject
+  ---
+  duration_ms: 0.7847
+  type: 'test'
+  ...
+# Subtest: PMS English Essay schedules research, outlines, writing and review, never the assessment instructions
+ok 94 - PMS English Essay schedules research, outlines, writing and review, never the assessment instructions
+  ---
+  duration_ms: 4.0643
+  type: 'test'
+  ...
+# Subtest: selected starting subjects and priority order override the original catalogue order
+ok 95 - selected starting subjects and priority order override the original catalogue order
+  ---
+  duration_ms: 0.2552
+  type: 'test'
+  ...
+# Subtest: essay activity cards link to theme preparation instead of a generic copied command
+ok 96 - essay activity cards link to theme preparation instead of a generic copied command
+  ---
+  duration_ms: 0.6064
+  type: 'test'
+  ...
+# Subtest: Essay Themes 2027 adds exactly 25 clearly labelled preparation units, not fictional prescribed sections
+ok 97 - Essay Themes 2027 adds exactly 25 clearly labelled preparation units, not fictional prescribed sections
+  ---
+  duration_ms: 4.3676
+  type: 'test'
+  ...
+# Subtest: study home and feature directory retain both examination guides
+ok 98 - study home and feature directory retain both examination guides
+  ---
+  duration_ms: 0.4488
+  type: 'test'
+  ...
+# Subtest: account dashboard no longer mounts the obsolete four-step daily-study widget
+ok 99 - account dashboard no longer mounts the obsolete four-step daily-study widget
+  ---
+  duration_ms: 0.2617
+  type: 'test'
+  ...
+# Subtest: CSS and PMS share the chapter guide without promoting legacy PDF redirects or the previous PMS planner
+ok 100 - CSS and PMS share the chapter guide without promoting legacy PDF redirects or the previous PMS planner
+  ---
+  duration_ms: 0.3118
+  type: 'test'
+  ...
+# Subtest: Practice replaces obsolete activity widgets with the original General Science Course
+ok 101 - Practice replaces obsolete activity widgets with the original General Science Course
+  ---
+  duration_ms: 0.3423
+  type: 'test'
+  ...
+# Subtest: the November PPSC Mental Ability guidebook is a separate, source-backed compulsory track
+ok 102 - the November PPSC Mental Ability guidebook is a separate, source-backed compulsory track
+  ---
+  duration_ms: 2.5013
+  type: 'test'
+  ...
+# Subtest: the PMS syllabus permits at most one selected optional paper
+ok 103 - the PMS syllabus permits at most one selected optional paper
+  ---
+  duration_ms: 2.3615
+  type: 'test'
+  ...
+# Subtest: preparation choices are persisted atomically so cloud arrays cannot restore deselections
+ok 104 - preparation choices are persisted atomically so cloud arrays cannot restore deselections
+  ---
+  duration_ms: 0.3412
+  type: 'test'
+  ...
+# Subtest: all three source-only General Knowledge sections remain schedulable
+ok 105 - all three source-only General Knowledge sections remain schedulable
+  ---
+  duration_ms: 2.4061
+  type: 'test'
+  ...
+# Subtest: the same notes command resolves actual historical FPSC schedule topic IDs without rewriting saved records
+ok 106 - the same notes command resolves actual historical FPSC schedule topic IDs without rewriting saved records
+  ---
+  duration_ms: 1.9648
+  type: 'test'
+  ...
+# Subtest: CSS section commands preserve each official syllabus line as an individual numbered subtopic
+ok 107 - CSS section commands preserve each official syllabus line as an individual numbered subtopic
+  ---
+  duration_ms: 0.6116
+  type: 'test'
+  ...
+# Subtest: universal notes prompt covers discipline-specific reasoning, visual evidence and uncertainty for both exams
+ok 108 - universal notes prompt covers discipline-specific reasoning, visual evidence and uncertainty for both exams
+  ---
+  duration_ms: 0.1824
+  type: 'test'
+  ...
+# Subtest: every transcribed CSS optional source entry is available in the timetable and notes commands
+ok 109 - every transcribed CSS optional source entry is available in the timetable and notes commands
+  ---
+  duration_ms: 1871.8454
+  type: 'test'
+  ...
+# Subtest: CSS optional study sessions preserve selected paper and daily task behavior
+ok 110 - CSS optional study sessions preserve selected paper and daily task behavior
+  ---
+  duration_ms: 43.7512
+  type: 'test'
+  ...
+# Subtest: previous whole-section optional tasks remain preserved without duplicated source blocks
+ok 111 - previous whole-section optional tasks remain preserved without duplicated source blocks
+  ---
+  duration_ms: 6.2684
+  type: 'test'
+  ...
+# Subtest: missing FPSC optional source sections are reported rather than silently scheduled
+ok 112 - missing FPSC optional source sections are reported rather than silently scheduled
+  ---
+  duration_ms: 3.7827
+  type: 'test'
+  ...
+# Subtest: My Subjects optional-paper progress uses the same blocks and saved completions as the timetable
+ok 113 - My Subjects optional-paper progress uses the same blocks and saved completions as the timetable
+  ---
+  duration_ms: 4.5144
+  type: 'test'
+  ...
+# Subtest: an empty Part I divider is not treated as an official chapter, while substantive heading-only sections remain schedulable
+ok 114 - an empty Part I divider is not treated as an official chapter, while substantive heading-only sections remain schedulable
+  ---
+  duration_ms: 6.8351
+  type: 'test'
+  ...
+# Subtest: legacy per-line CSS optional tasks are credited without rewriting the earlier source schedule
+ok 115 - legacy per-line CSS optional tasks are credited without rewriting the earlier source schedule
+  ---
+  duration_ms: 4.4723
+  type: 'test'
+  ...
+# Subtest: each CSS optional has a real syllabus notes command or a clearly marked official-source lookup command
+ok 116 - each CSS optional has a real syllabus notes command or a clearly marked official-source lookup command
+  ---
+  duration_ms: 15.3832
+  type: 'test'
+  ...
+# Subtest: legacy optional syllabus-line credit also protects a single-block section
+ok 117 - legacy optional syllabus-line credit also protects a single-block section
+  ---
+  duration_ms: 7.0105
+  type: 'test'
+  ...
+# Subtest: completed personal and imported tasks do not masquerade as syllabus source progress
+ok 118 - completed personal and imported tasks do not masquerade as syllabus source progress
+  ---
+  duration_ms: 1.2623
+  type: 'test'
+  ...
+# Subtest: six compulsory slots preserve the alternative without double counting
+ok 119 - six compulsory slots preserve the alternative without double counting
+  ---
+  duration_ms: 0.2266
+  type: 'test'
+  ...
+# Subtest: sample and another valid optional selection use the established group validator
+ok 120 - sample and another valid optional selection use the established group validator
+  ---
+  duration_ms: 0.4192
+  type: 'test'
+  ...
+# Subtest: coverage uses original item identifiers and never invents missing details
+ok 121 - coverage uses original item identifiers and never invents missing details
+  ---
+  duration_ms: 1.6896
+  type: 'test'
+  ...
+# Subtest: date-only targets distinguish invalid, present and past days
+ok 122 - date-only targets distinguish invalid, present and past days
+  ---
+  duration_ms: 1.1657
+  type: 'test'
+  ...
+# Subtest: registry deduplicates routes, searches aliases and preserves pause policy
+ok 123 - registry deduplicates routes, searches aliases and preserves pause policy
+  ---
+  duration_ms: 1.0439
+  type: 'test'
+  ...
+# Subtest: subject search destinations resolve original syllabus identifiers
+ok 124 - subject search destinations resolve original syllabus identifiers
+  ---
+  duration_ms: 4.6362
+  type: 'test'
+  ...
+# Subtest: planner goals and scheduling are discoverable through the canonical workspace registry
+ok 125 - planner goals and scheduling are discoverable through the canonical workspace registry
+  ---
+  duration_ms: 0.5439
+  type: 'test'
+  ...
+1..125
+# tests 125
+# suites 0
+# pass 125
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2347.9627

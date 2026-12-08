@@ -232,12 +232,12 @@ test('the advertising layer never derives eligibility from indexability', async 
   assert.equal(/route\.robots/.test(eligibility), false, 'ad eligibility must not read route.robots')
 })
 
-test('privacy and policy pages are discoverable from the global header navigation', async () => {
-  const source = await import('node:fs/promises').then(({ readFile }) => readFile(new URL('../src/components/Layout.tsx', import.meta.url), 'utf8'))
+test('privacy and policy pages are discoverable from the global footer navigation', async () => {
+  const source = await import('node:fs/promises').then(({ readFile }) => readFile(new URL('../src/components/TrustFooter.tsx', import.meta.url), 'utf8'))
   for (const path of ['/legal', '/privacy-policy', '/cookie-policy', '/terms-and-conditions', '/disclaimer', '/copyright', '/editorial-policy', '/contact']) {
     assert.equal(source.includes(`to: '${path}'`) || source.includes(`to="${path}"`), true, path)
   }
-  assert.equal(source.includes("label: 'Policies'"), true)
+  assert.equal(source.includes('aria-label="CSS Vista footer"'), true)
   assert.equal(source.includes('<ManagedContentAd'), false)
 })
 

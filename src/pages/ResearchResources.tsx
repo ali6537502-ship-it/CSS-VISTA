@@ -1,9 +1,10 @@
+import { PageHeader } from '@/components/shared'
 import { useMemo, useState } from 'react'
 import { useAccount } from '@/lib/accountContext'
 import { readLocalStudySession, writeLocalStudySession } from '@/lib/localStudySession'
 import {
-  ArrowUpRight, BookOpenText, Bookmark, Check, CircleHelp, Database, ExternalLink,
-  Globe2, Landmark, Leaf, Newspaper, Search, ShieldCheck, Scale, X,
+  ArrowUpRight, BookOpenText, Bookmark, Check, CircleHelp, ExternalLink,
+  Globe2, Landmark, Leaf, Newspaper, Search, Scale, X,
 } from 'lucide-react'
 import { researchResources, resourceCategories, type ResourceCategory, type ResearchResource } from '@/data/researchResources'
 
@@ -93,23 +94,8 @@ function AccountResearchResources({ accountId }: { accountId: string | null }) {
   const clearFilters = () => { setQuery(''); setCategory('All sources'); setSavedOnly(false) }
 
   return (
-    <div className="min-h-screen bg-[#faf9f6] text-[#172b38]">
-      <section className="relative overflow-hidden border-b border-[#e9e6dc] bg-[radial-gradient(circle_at_92%_5%,#dfebe6_0%,transparent_40%),linear-gradient(140deg,#f9f7f0_0%,#fffdfa_80%)]">
-        <div className="mx-auto max-w-7xl px-4 pb-10 pt-10 sm:px-6 sm:pb-14 sm:pt-14">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#d9e1da] bg-white/80 px-3 py-1.5 text-[11px] font-bold uppercase tracking-[0.16em] text-[#2c6559]">
-            <Database size={14} aria-hidden="true" /> CSS Vista · Research & Data Library
-          </span>
-          <div className="mt-6 max-w-3xl">
-            <h1 className="font-display text-3xl font-bold tracking-tight text-[#172b38] sm:text-5xl sm:leading-[1.1]">Good answers begin with good sources.</h1>
-            <p className="mt-5 max-w-2xl text-base leading-7 text-[#54626b] sm:text-lg">Your reading desk for newspapers, Pakistan’s official statistics, international data, policy research and academic journals. Find the right source and go straight to it.</p>
-          </div>
-          <div className="mt-7 flex flex-wrap gap-2.5 text-xs font-semibold text-[#435d59]">
-            <span className="rounded-full border border-[#dce5df] bg-white px-3 py-2"><ShieldCheck size={14} className="mr-1.5 inline" aria-hidden="true" />Direct publisher links</span>
-            <span className="rounded-full border border-[#dce5df] bg-white px-3 py-2"><Search size={14} className="mr-1.5 inline" aria-hidden="true" />Search by topic</span>
-            <span className="rounded-full border border-[#dce5df] bg-white px-3 py-2"><Bookmark size={14} className="mr-1.5 inline" aria-hidden="true" />Save favourite sources</span>
-          </div>
-        </div>
-      </section>
+    <div className="research-library min-h-screen">
+      <PageHeader title="Research & Data Library" description="Find newspapers, official statistics, policy research and academic journals for your next CSS answer. Search by topic, open the publisher and save sources for revision." />
 
       <div className="mx-auto max-w-7xl space-y-10 px-4 py-9 sm:px-6 sm:py-12">
         <section aria-labelledby="featured-resources">

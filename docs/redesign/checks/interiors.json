@@ -1,0 +1,199 @@
+{
+  "results": [
+    {
+      "path": "/past-papers",
+      "width": 1440,
+      "file": "interior-papers-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/books",
+      "width": 1440,
+      "file": "interior-books-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/css-mcqs",
+      "width": 1440,
+      "file": "interior-questions-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/grammar-course?day=1",
+      "width": 1440,
+      "file": "interior-grammar-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/css-vista",
+      "width": 1440,
+      "file": "interior-syllabus-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/answer-writing",
+      "width": 1440,
+      "file": "interior-writing-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account",
+      "width": 1440,
+      "file": "interior-signin-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/gsa-tutor",
+      "width": 1440,
+      "file": "interior-science-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account/dashboard",
+      "width": 1440,
+      "file": "interior-workspace-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account/tasks",
+      "width": 1440,
+      "file": "interior-planner-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/100-million-trees",
+      "width": 1440,
+      "file": "interior-partner-desktop.png",
+      "overflowing": false
+    },
+    {
+      "path": "/past-papers",
+      "width": 390,
+      "file": "interior-papers-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/books",
+      "width": 390,
+      "file": "interior-books-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/css-mcqs",
+      "width": 390,
+      "file": "interior-questions-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/grammar-course?day=1",
+      "width": 390,
+      "file": "interior-grammar-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/css-vista",
+      "width": 390,
+      "file": "interior-syllabus-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/answer-writing",
+      "width": 390,
+      "file": "interior-writing-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account",
+      "width": 390,
+      "file": "interior-signin-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/gsa-tutor",
+      "width": 390,
+      "file": "interior-science-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account/dashboard",
+      "width": 390,
+      "file": "interior-workspace-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/account/tasks",
+      "width": 390,
+      "file": "interior-planner-mobile.png",
+      "overflowing": false
+    },
+    {
+      "path": "/100-million-trees",
+      "width": 390,
+      "file": "interior-partner-mobile.png",
+      "overflowing": false
+    }
+  ],
+  "findings": [
+    {
+      "path": "/past-papers",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/books",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/css-mcqs",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/answer-writing",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/account",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/account/dashboard",
+      "width": 1440,
+      "issues": []
+    },
+    {
+      "path": "/past-papers",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "path": "/books",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "path": "/css-mcqs",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "path": "/answer-writing",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "path": "/account",
+      "width": 390,
+      "issues": []
+    },
+    {
+      "path": "/account/dashboard",
+      "width": 390,
+      "issues": []
+    }
+  ],
+  "errors": []
+}

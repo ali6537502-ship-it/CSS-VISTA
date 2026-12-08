@@ -1,9 +1,10 @@
+import MainContent from '@/components/MainContent'
 import { Link } from 'react-router'
 import { ClipboardPaste, LockKeyhole, NotebookPen, ShieldCheck } from 'lucide-react'
 
 /** Visible navigation destination while private cloud backup recovery is being prepared. */
 export default function NotesProtectionPending() {
-  return <main className="mx-auto max-w-3xl px-4 py-10 sm:py-16" aria-label="My Notes security status">
+  return <MainContent className="mx-auto max-w-3xl px-4 py-10 sm:py-16" aria-label="My Notes security status">
     <div className="rounded-2xl border border-emerald-950/10 bg-white p-6 shadow-sm sm:p-9">
       <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-50 text-emerald-800"><NotebookPen size={26}/></div>
       <p className="mt-5 text-xs font-bold uppercase tracking-[.13em] text-emerald-800">My private study notebook</p>
@@ -25,5 +26,5 @@ export default function NotesProtectionPending() {
       </div>
       <Link to="/account/library" className="mt-6 inline-flex min-h-10 items-center justify-center rounded-lg bg-emerald-900 px-5 text-sm font-semibold text-white hover:bg-emerald-800">Return to My Library</Link>
     </div>
-  </main>
+  </MainContent>
 }

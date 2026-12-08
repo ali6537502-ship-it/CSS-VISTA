@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router'
 import { ArrowUpRight, BookOpen, CalendarDays, CalendarRange, Plus, RotateCcw, Settings2, Target, X } from 'lucide-react'
@@ -48,8 +49,14 @@ export default function PlannerWorkspace() {
   function createSession() {
     setParams(plannerViewParams(params, 'syllabus'), { preventScrollReset: true })
   }
-  return <main className="planner-workspace pl-root" data-planner-view={view}>
-    <header className="pl-page-header"><div><p className="pl-kicker">YOUR PREPARATION, PURPOSEFULLY PLANNED</p><h1 ref={heading} tabIndex={-1}>{exam === 'pms-punjab' ? 'PMS Vista' : 'CSS Vista'}</h1><p>{exam === 'pms-punjab' ? 'Your complete PMS syllabus, personalized daily study plan, revision and chapter notes commands.' : 'Your complete CSS preparation space: plan one to three subjects a day, follow your syllabus, create analytical notes with copyable commands and track revision and progress.'}</p></div><button ref={addButton} type="button" className="pl-primary" onClick={createSession}><Plus size={18}/>Plan syllabus chapters</button></header>
+  return <MainContent className="planner-workspace pl-root" data-planner-view={view}>
+    <header className="pl-page-header">
+      <div><p className="pl-kicker">{exam === 'pms-punjab' ? 'Punjab provincial examination' : 'Federal competitive examination'}</p>
+        <h1 ref={heading} tabIndex={-1}>{exam === 'pms-punjab' ? 'PMS Vista' : 'CSS Vista'}</h1>
+        <p>{exam === 'pms-punjab' ? 'Choose your Punjab PMS papers, practise essay themes and plan revision around your study week.' : 'Build your CSS timetable from the FPSC syllabus. Track chapter work, revision and progress toward your attempt.'}</p>
+      </div>
+      {view !== 'syllabus' && view !== 'pms' && <button ref={addButton} type="button" className="pl-primary" onClick={createSession}><Plus size={18}/>Plan syllabus chapters</button>}
+    </header>
     <div className="pl-exam-switch" role="group" aria-label="Preparation examination">{(['css', 'pms-punjab'] as const).map(id => <button key={id} type="button" aria-pressed={exam === id} onClick={() => { const next = new URLSearchParams(params); next.set('exam', id); if (next.get('view') === 'pms') next.set('view', 'syllabus'); setParams(next, { preventScrollReset: true }) }}><BookOpen size={17}/>{id === 'css' ? 'CSS preparation' : 'PMS Punjab'}</button>)}</div>
     <nav className="pl-view-nav" aria-label="Study planner sections">{plannerViews.filter(id => id !== 'pms').map(id => {
       const Icon = icons[id]
@@ -70,5 +77,5 @@ export default function PlannerWorkspace() {
     {user && exam === 'css' && <div className="pl-connected-attempts"><Suspense fallback={<p role="status" className="pl-muted">Loading account-linked attempts…</p>}><Attempts/></Suspense></div>}
     <footer className="pl-footer"><p>Your timetable, optional daily suggestions and preparation attempts track different parts of your work. Completing a personal task is a self-reported check.</p><Link to="/account/dashboard">Back to overview <ArrowUpRight size={14}/></Link></footer>
     {pathname === '/account/tasks' && <div className="mt-12"><AuthenticatedAccountAd/></div>}
-  </main>
+  </MainContent>
 }

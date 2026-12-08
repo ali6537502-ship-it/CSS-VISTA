@@ -1,0 +1,218 @@
+/* The public index, reading desk, learner workspace and owner panels share
+   the homepage's ink, paper and action colours. Theme changes are local. */
+:where(.interior, .student-workspace, .vista-auth-shell, .vista-admin, .vista-search-dialog) {
+  --desk-ink: #111d33;
+  --desk-blue: #293fb5;
+  --desk-lime: #d0ff74;
+  --desk-canvas: #edf1f8;
+  --desk-line: #cad4e4;
+  --desk-muted: #465773;
+  --vista-ink: var(--desk-ink);
+  --vista-pine: #243b9e;
+  --vista-muted: var(--desk-muted);
+  --vista-sage: #e6edf9;
+  --vista-line: var(--desk-line);
+  --vista-paper: var(--desk-canvas);
+}
+.interior {
+  display: grid; grid-template-columns: 210px minmax(0, 1fr);
+  min-height: 78vh; background: var(--desk-canvas); color: var(--desk-ink);
+  --section-base: #173f52; --section-accent: #a9ebde; --section-line: #246650;
+  --border: 218 29% 84%; --muted-foreground: 216 22% 34%; --secondary: 217 44% 95%;
+  --ring: 228 66% 42%;
+}
+.interior[data-theme=library] { --section-base: #203a83; --section-accent: #c4d4ff; --section-line: #314daa; }
+.interior[data-theme=practice] { --section-base: #342f80; --section-accent: #d4d0ff; --section-line: #5146a0; }
+.interior[data-theme=guidance] { --section-base: #553726; --section-accent: #ffdb9f; --section-line: #7b4f2a; }
+.interior[data-theme=information] { --section-base: #27384b; --section-accent: #cce8ee; --section-line: #405975; }
+.interior-body { min-width: 0; }
+.interior-index { background: var(--desk-ink); color: #fff; }
+.interior-sticky { position: sticky; top: 65px; padding: 18px 14px 28px; max-height: calc(100dvh - 65px); overflow-y: auto; }
+.interior-home, .interior-search, .interior-index nav a { display: flex; align-items: center; gap: 9px; min-height: 44px; border-radius: 7px; font-size: 13px; padding: 8px 12px; }
+.interior-home { color: #e8efff; border-bottom: 1px solid #354359; border-radius: 0; }
+.interior-section { display: grid; gap: 12px; padding: 24px 12px 15px; }
+.interior-section svg { color: var(--desk-lime); }
+.interior-section strong { font-size: 19px; letter-spacing: -.04em; }
+.interior-index nav { display: grid; gap: 4px; }
+.interior-index nav a { justify-content: space-between; color: #e4ebfb; line-height: 1.45; }
+.interior-index nav svg { flex: none; opacity: .65; }
+.interior-index nav a:hover, .interior-search:hover { background: #283750; color: white; }
+.interior-index nav a[aria-current] { background: var(--desk-lime); color: var(--desk-ink); font-weight: 750; }
+.interior-search { width: 100%; margin-top: 20px; border: 1px solid #516079; color: #f7f9ff; }
+.interior-bar { display: flex; align-items: center; gap: 16px; min-height: 48px; padding: 0 clamp(16px, 3vw, 48px); background: #fff; border-bottom: 1px solid var(--desk-line); }
+.interior-back, .interior-section-name, .interior-account, .interior-jump summary { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 650; color: var(--desk-muted); }
+.interior-section-name { padding-left: 16px; border-left: 1px solid var(--desk-line); }
+.interior-account { margin-left: auto; }
+.interior-jump { position: relative; display: none; }
+.interior-jump summary { cursor: pointer; min-height: 44px; list-style: none; }
+.interior-jump summary::-webkit-details-marker { display: none; }
+.interior-jump nav { position: absolute; left: 0; z-index: 12; min-width: 220px; background: var(--desk-ink); border-radius: 10px; padding: 7px; box-shadow: 0 12px 40px #15223b35; }
+.interior-jump nav a { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 42px; padding: 8px 12px; font-size: 13px; color: white; }
+.interior-jump nav a[aria-current] { color: var(--desk-lime); }
+.interior :is(h1, h2, h3), .student-workspace .ws-content :is(h1, h2, h3), .vista-admin h1 {
+  font-family: Inter, "Noto Nastaliq Urdu", sans-serif !important; letter-spacing: -.032em;
+}
+.interior h1, .student-workspace .ws-content h1, .vista-admin h1 { font-weight: 780; }
+.interior :is(.bg-pine, .bg-primary) { background-color: var(--desk-ink); }
+.interior .text-pine { color: var(--desk-ink); }
+.interior .cssv-route-stage .vista-page-header, .vista-admin .vista-page-header, .student-workspace .vista-page-header {
+  --title-surface: var(--section-base, #203a83);
+  background: white; border: 0;
+}
+.vista-page-header > .vista-title-block { background: var(--title-surface, #203a83); max-width: none; display: grid; grid-template-columns: minmax(0, 1fr) minmax(120px, 21%); padding: 0; overflow: hidden; }
+.vista-title-copy { min-width: 0; align-self: center; padding: clamp(22px, 3vw, 48px); }
+.vista-page-header .vista-title-copy h1 { font: 780 clamp(30px, 3.5vw, 57px)/1.06 Inter, "Noto Nastaliq Urdu", sans-serif; letter-spacing: -.054em; color: white; overflow-wrap: anywhere; text-wrap: balance; }
+.vista-page-header .vista-title-copy p { color: #e5edfa; font-size: clamp(14px, 1.2vw, 16px); line-height: 1.65; margin-top: 12px; max-width: 66ch; }
+.vista-title-art {
+  position: relative; display: grid; place-items: center; overflow: hidden; isolation: isolate;
+  color: var(--section-base, #203a83); background-color: var(--section-accent, #c4d4ff);
+  background-image: linear-gradient(150deg, transparent 60%, #ffffff45 60%), radial-gradient(#192c4636 1px, transparent 1px);
+  background-size: auto, 10px 10px;
+}
+.vista-fieldbook, .vista-title-print {
+  width: clamp(72px, 8.8vw, 138px); aspect-ratio: 4/5; transform: rotate(8deg);
+  border: 2px solid currentColor; border-radius: 4px 10px 10px 4px;
+  background: #fffcf3; box-shadow: 3px 4px #fffcf3, 5px 6px currentColor, 9px 11px #14254335;
+}
+.vista-fieldbook { position: relative; display: grid; align-content: center; justify-items: start; gap: 13%; padding: 10% 9% 10% 17%; width: 53%; max-width: 140px; border-left: 8px solid currentColor; }
+.vista-fieldbook::before { content: ''; position: absolute; width: 15%; height: 22%; right: 12%; top: -2px; background: currentColor; clip-path: polygon(0 0,100% 0,100% 100%,50% 78%,0 100%); }
+.vista-fieldbook svg { width: clamp(36px,4.2vw,68px); height: auto; }
+.vista-fieldbook span { height: 8px; width: 74%; border-block: 2px solid currentColor; opacity: .55; }
+.vista-title-print { height: clamp(108px, 12vw, 185px); object-fit: cover; object-position: top; width: auto; }
+.vista-page-header > .vista-title-tools { margin: 0; max-width: none; padding: 12px clamp(16px, 3vw, 48px); border-bottom: 1px solid #ccd6e4; background: #fff; }
+.vista-title-tools > :first-child { margin-top: 0; }
+.interior .cssv-route-stage :where(article.bg-white, section.bg-white, .rounded-xl.bg-white, .rounded-2xl.bg-white) { border-color: var(--desk-line); }
+.interior .syllabus-banner { background: var(--section-base); border: 0; border-radius: 14px; border-right: clamp(12px, 3vw, 50px) solid var(--section-accent); }
+.interior .syllabus-banner h1 { font-weight: 780; }
+.interior .syllabus-detail { background: #e0f3ed; border-color: #9ccbbf; border-left: 6px solid #23635d; }
+.interior .syllabus-detail h1 { font-weight: 780; }
+.interior :where(input, select, textarea):focus-visible, :is(.interior, .student-workspace, .vista-admin, .vista-auth-shell) :where(button, a, summary):focus-visible {
+  outline: 3px solid #3663eb; outline-offset: 3px; box-shadow: 0 0 0 3px white;
+}
+.paper-archive .archive-category-icon { width: 42px; height: 42px; display: grid; place-items: center; margin-bottom: 14px; background: #dae7ff; color: #263e8b; border-radius: 9px; }
+.paper-archive [aria-label="Past paper categories"] { grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); }
+.paper-archive [aria-label="Past paper categories"] button { border-radius: 12px; border-top: 4px solid var(--section-line); }
+.paper-archive [aria-label="Past paper categories"] button[aria-pressed=true] { background: var(--section-base); color: white; }
+.archive-filter-heading { margin-bottom: 8px; font-size: 21px; font-weight: 750; }
+.paper-archive .archive-filters { margin-top: 0; border-radius: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); padding: 18px; }
+.archive-filters > :first-child { grid-column: 1 / -1; }
+.archive-filters :is(input, select) { background-color: #f8faff; }
+.book-shelf { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(12px, 1.5vw, 24px); }
+.book-edition { display: flex; flex-direction: column; border: 1px solid var(--desk-line); border-radius: 14px; background: #fff; overflow: hidden; }
+.book-stage { display: grid; place-items: center; min-height: 216px; padding: 26px; background: linear-gradient(146deg, transparent 64%, #0000000c 64%), #bce9d8; }
+.book-edition:nth-child(2) .book-stage { background-color: #ccd8ff; }
+.book-edition:nth-child(3) .book-stage { background-color: #ffdcaf; }
+.book-stage img { width: auto; height: 166px; object-fit: contain; transform: rotate(-5deg); box-shadow: 8px 12px 12px #111d3327; }
+.book-details { display: flex; flex-direction: column; flex: 1; padding: clamp(16px, 1.8vw, 26px); }
+.book-details > div:last-child { margin-top: auto; padding-top: 18px; }
+.book-details > p:first-child { color: #435571; line-height: 1.5; }
+.book-details h2 { font-size: clamp(20px, 2vw, 31px); line-height: 1.13; margin-block: 8px; }
+.book-details :is(button, a) { min-height: 44px; }
+.bank-summary { display: flex; flex-wrap: wrap; gap: 14px 32px; background: #e3e3ff; border-left: 5px solid #5146a0; color: #30295d; border-radius: 6px; padding: 12px 20px; }
+.bank-summary span { display: flex; align-items: baseline; gap: 7px; font-size: 13px; }
+.bank-summary strong { font-size: 23px; color: #25214c; font-variant-numeric: tabular-nums; }
+.interior [aria-labelledby=subject-bank-directory] button:not(:disabled):hover { border-color: #675ac0; }
+.interior [aria-labelledby=subject-bank-directory] button:disabled { background: #f4f5fa; }
+.interior .vista-reader { width: 100%; max-width: 1130px; }
+.interior .vista-reader .cssv-topic-heading { padding: clamp(20px, 2.8vw, 36px); border-radius: 12px; background: var(--section-base); border-left: 7px solid var(--section-accent); color: #fff; }
+.interior .vista-reader .cssv-topic-heading h1 { color: #fff; font-weight: 770; }
+.interior .vista-reader .cssv-topic-heading p { color: #e0edf3; margin: 8px 0; }
+.interior .atlas-chapter::before { background: var(--desk-lime); }
+.interior .cssv-reading-toggle { background: #fff; color: #142c45; }
+.interior .vista-reader nav[aria-label="On this page"] { background: #dfeee9; border: 1px solid #b5cec6; }
+.interior .vista-reader .cssv-topic-article { border: 1px solid #ccd6e2; border-top: 5px solid var(--section-base); border-radius: 10px; background: #fff; color: #1c2b42; }
+.interior .grammar-v5 section[aria-label="Learning workspace tools"] { border-radius: 12px; border-top: 4px solid var(--section-base); }
+.interior .grammar-v5 nav[aria-label="Grammar workspace"] button[aria-current=page] { background: var(--section-base) !important; border-color: var(--section-base) !important; }
+.interior .grammar-reading { background: #fff; border-left: 4px solid #54aa95; }
+@media (max-width: 1240px) {
+  .interior { display: block; }
+  .interior-index, .interior-section-name { display: none; }
+  .interior-jump { display: block; }
+}
+@media (max-width: 760px) {
+  .book-shelf { grid-template-columns: minmax(0, 1fr); }
+  .book-edition { display: grid; grid-template-columns: minmax(85px, 28%) minmax(0, 1fr); }
+  .book-stage { min-height: 0; padding: 14px; }
+  .book-stage img { width: 100%; height: auto; }
+  .vista-page-header > .vista-title-block { grid-template-columns: minmax(0, 1fr) clamp(64px, 19vw, 100px); }
+  .vista-title-copy { padding: 24px 15px 24px 18px; }
+  .vista-fieldbook { min-width: 65px; padding: 14px 6px 12px 9px; border-left-width: 5px; }
+  .vista-title-print { height: 96px; }
+  .interior .vista-reader { padding: 16px 14px 36px; }
+  .interior .vista-reader .cssv-topic-heading { gap: 10px; }
+  .interior-jump nav { left: -38px; }
+}
+@media print {
+  .interior { display: block; background: white; }
+  .interior-index, .interior-bar, .vista-title-art, .vista-title-tools:has(> .no-print:only-child) { display: none; }
+  .vista-page-header > .vista-title-block { display: block; background: white; }
+  .vista-title-copy { padding: 0; }
+  .vista-page-header .vista-title-copy :is(h1,p), .interior .vista-reader .cssv-topic-heading :is(h1,p) { color: black; }
+  .interior .vista-reader .cssv-topic-heading { background: white; }
+}
+
+.vista-shell:has(.interior) .vista-header-inner { max-width: none; padding-inline: clamp(16px, 2vw, 40px); }
+.interior .vista-section { min-width: 0; }
+.interior .vista-section > h2 { font-size: clamp(20px, 2vw, 30px); }
+.interior .vista-section > span[aria-hidden] { width: 34px; height: 4px; background: var(--section-line); }
+.interior .answer-manuscript { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); grid-template-areas: "outline intro" "outline body" "outline conclusion"; gap: 16px 24px; padding: clamp(16px, 2.6vw, 38px); background: #f7f9fd; }
+.answer-manuscript > label:nth-child(1) { grid-area: outline; }
+.answer-manuscript > label:nth-child(2) { grid-area: intro; }
+.answer-manuscript > label:nth-child(3) { grid-area: body; }
+.answer-manuscript > label:nth-child(4) { grid-area: conclusion; }
+.interior .answer-manuscript textarea { padding: 12px 15px; color: #192b40; line-height: 1.75; background: #fff; }
+.interior .answer-manuscript label:first-child textarea { min-height: 240px; background: #f1eeff; border-color: #c8c3e6; }
+.grammar-related { border-top: 1px solid #c3cedf; padding: 6px 0; margin-top: 20px; }
+.grammar-v5 section[aria-label="Account progress scope"] { margin-top: 20px; }
+@media (max-width: 760px) {
+  .interior .answer-manuscript { grid-template-columns: minmax(0, 1fr); grid-template-areas: "outline" "intro" "body" "conclusion"; }
+  .interior .answer-manuscript label:first-child textarea { min-height: 0; }
+}
+
+/* Publication indexes keep actions alongside their masthead. Readers keep a narrower measure. */
+.journal-section-nav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.journal-section-nav a, .vista-title-tools .vista-publication-link {
+  display: inline-flex; align-items: center; min-height: 42px; padding: 8px 14px;
+  border: 1px solid #c5d2e7; border-radius: 8px; color: #203869; font-size: 14px; font-weight: 650;
+}
+.journal-section-nav a:hover, .vista-title-tools .vista-publication-link:hover { background: #e6edff; }
+.research-library { background: #eef2fa; color: #192944; }
+.research-library [aria-labelledby=featured-resources] a { border: 1px solid #c7d2e6; border-top: 3px solid #4262af; }
+.research-library [aria-labelledby=browse-source-heading] > div:first-child { border-color: #b8c7dd; }
+.interior .reading-masthead, .course-workbench {
+  background: #e4f1ee; color: #173a45; border: 1px solid #aacbc6; border-left: 6px solid #216c71;
+  border-radius: 12px; padding: clamp(18px, 2.6vw, 34px);
+}
+.interior .reading-masthead h1, .course-workbench h1 { font-size: clamp(27px, 3vw, 46px); line-height: 1.13; color: #153448; text-wrap: balance; }
+.interior .reading-masthead :is(p, span).text-muted-foreground { color: #3c5560; font-size: 14px; }
+.reading-masthead .urdu-text { line-height: 2.3; margin-block: 7px; font-size: 19px; }
+.reading-masthead [aria-label="Reading language"] button { min-height: 42px; min-width: 48px; }
+.interior .journal-byline, .interior .article-masthead {
+  background: #e3eafa; color: #172a50; border-top: 6px solid #314d93; border-bottom: 1px solid #b4c3e0;
+}
+.interior .article-masthead :is(.text-slate-300, .text-slate-500) { color: #425573; }
+.interior .journal-byline { border-radius: 12px; padding: clamp(20px, 3.5vw, 48px); }
+.interior :is(.journal-byline,.article-masthead) h1 { color: #162744; font-size: clamp(30px, 3.8vw, 55px); line-height: 1.08; text-wrap: balance; }
+.interior :is(.journal-byline,.article-masthead) p { max-width: 68ch; }
+.interior .journal-archive-copy { background: white; border: 1px solid #c5d1e1; border-radius: 12px; padding: clamp(18px, 3vw, 40px); }
+.interior .campaign-masthead, .interior [aria-labelledby=companion-title] > div:first-child, .interior .test-series-hero { background: #263565; }
+.interior .result-masthead { border: 1px solid #c1cde0; box-shadow: 0 10px 30px #172b4a10; }
+.interior .result-masthead > div:first-child { background: #233857; }
+.interior .result-masthead h1 { color: #182b49; }
+.quiz-console { background: #202d58; border: 0; border-radius: 12px; padding: clamp(14px, 2vw, 22px); }
+.quiz-console > div:first-child, .quiz-console > div:first-child > div { flex-wrap: wrap; }
+.interior .quiz-console h1 { color: white; font-size: clamp(21px, 2.2vw, 34px); line-height: 1.16; }
+.quiz-console .text-muted-foreground { color: #e3eafc; }
+.quiz-console > div:last-child { background: #536385; }
+.quiz-console > div:last-child > div { background: #cafd76; }
+@media (max-width: 640px) {
+  .quiz-console { position: static; }
+  .journal-section-nav { gap: 4px; }
+  .journal-section-nav a { min-height: 40px; padding: 6px 9px; font-size: 13px; }
+}
+@media print {
+  .interior :is(.journal-byline,.article-masthead,.reading-masthead,.journal-archive-copy) { background: white; color: black; border: 0; padding-inline: 0; }
+}
+
+.research-library [aria-labelledby=featured-resources] .grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); }
+.research-library [aria-labelledby=browse-source-heading] button[aria-pressed=true] { background: #253e87; color: #fff; }

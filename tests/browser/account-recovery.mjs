@@ -11,7 +11,7 @@ const base = process.env.CSSV_TEST_BROWSER_ORIGIN || 'https://localhost:3444'
 if (!['localhost', '127.0.0.1'].includes(new URL(base).hostname)) throw Error('Loopback only')
 const env = { ...process.env }
 for (const name of ['DOCKER_HOST', 'DOCKER_CONTEXT', 'DOCKER_TLS', 'DOCKER_TLS_VERIFY', 'DOCKER_CERT_PATH']) delete env[name]
-const php = (...args) => execFileSync('docker', ['--host=unix:///var/run/docker.sock', 'exec', process.env.CSSV_TEST_PHP_CONTAINER, 'php', ...args], { env, encoding: 'utf8' }).trim()
+const php = (...args) => (process.env.CSSV_TEST_PHP_CONTAINER ? execFileSync('docker', ['--host=unix:///var/run/docker.sock', 'exec', process.env.CSSV_TEST_PHP_CONTAINER, 'php', ...args], { env, encoding: 'utf8' }) : execFileSync('php',args,{env,encoding:'utf8'})).trim()
 php('tests/account-native/signup-fixture.php', 'recovery')
 const email = `recovery-browser-${randomUUID()}@example.invalid`
 php('tests/current-affairs/setup.php', 'user', email)
@@ -49,8 +49,8 @@ try {
   await page.getByLabel('Email address', { exact: true }).fill(email)
   await page.getByLabel('Password', { exact: true }).fill(next)
   await page.getByRole('button', { name: 'Sign in securely', exact: true }).click()
-  await page.waitForURL(url => url.pathname === '/account/library' && url.searchParams.get('from') === 'recovery' && url.hash === '#saved')
-  await page.getByRole('heading', { name: 'My Library', exact: true }).waitFor()
+  await page.waitForURL(url => url.pathname === '/account/revision' && url.searchParams.get('from') === 'recovery' && url.hash === '#saved')
+  await page.getByRole('heading', { name: 'Revision', exact: true }).waitFor()
   const after = (await (await context.request.get(base + '/api/student/profile.php')).json()).profile
   for (const key of ['user_id', 'display_name', 'phone', 'education', 'optional_subjects', 'profile_photo_bytes']) assert.deepEqual(after[key], before[key])
   const restored = (await (await context.request.get(base + '/api/student/progress.php')).json()).payload
@@ -78,8 +78,8 @@ try {
   await linkPage.getByLabel('Email address', { exact: true }).fill(email)
   await linkPage.getByLabel('Password', { exact: true }).fill(last)
   await linkPage.getByRole('button', { name: 'Sign in securely', exact: true }).click()
-  await linkPage.waitForURL(url => url.pathname === '/account/library' && url.searchParams.get('from') === 'recovery' && url.hash === '#saved')
-  await linkPage.getByRole('heading', { name: 'My Library', exact: true }).waitFor()
+  await linkPage.waitForURL(url => url.pathname === '/account/revision' && url.searchParams.get('from') === 'recovery' && url.hash === '#saved')
+  await linkPage.getByRole('heading', { name: 'Revision', exact: true }).waitFor()
   assert.equal((await linkContext.request.post(base + '/api/auth/reset-password.php', { data: { token: link.token, password: last } })).status(), 400)
   const linkProfile = (await (await linkContext.request.get(base + '/api/student/profile.php')).json()).profile
   assert.equal(linkProfile.user_id, before.user_id)

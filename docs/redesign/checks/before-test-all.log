@@ -1,0 +1,267 @@
+
+> css-vista@1.0.0 test:all
+> npm run test:seo && npm run test:editorial && npm run test:ads && npm run test:factbook && npm run test:pagination && npm run test:navigation && npm run test:intelligence && npm run test:css-2026-result && npm run test:css-eligibility && npm run test:mpt && npm run test:mpt-release && npm run test:routes && npm run test:essay-themes && npm run test:islamic-references && npm run test:optional-notes && npm run test:grammar && npm run test:grammar-v5 && npm run test:precis && npm run test:answer-timer && npm run test:workspace && npm run test:gsa-tutor && npm run test:tutorial-video
+
+
+> css-vista@1.0.0 test:seo
+> node --test tests/searchReadiness.test.mjs tests/studyMaterialSeo.test.mjs tests/subjectSelection.test.ts tests/mcqAudit.test.mjs tests/pastPaperCollectionQuality.test.mjs
+
+✔ generic instruction stems with different choices remain distinct educational questions (0.7037ms)
+✔ duplicates are detected despite whitespace, capitalization and answer-choice reordering (0.7723ms)
+✔ historical Islamiyat quarantine rejects original source rows while preserving reused IDs (13.2429ms)
+✔ cross-ID historical content matches remain explicit editorial review candidates (2.306ms)
+✔ a genuinely short single-paper archive qualifies through its real resources and facts (2.7862ms)
+✔ missing, extra and wrong paper links fail source membership validation (0.5098ms)
+✔ wrong examination/year identity and missing main content fail (0.7283ms)
+✔ blank or explicitly hidden resource links fail (0.2872ms)
+✔ fabricated counts or unsourced archives fail even with working links (0.2678ms)
+✔ other page families never receive this exception (0.0791ms)
+✖ valid artifact with an independently useful short main passes without a word target (198.6211ms)
+✖ 404 noindex page can omit a canonical while indexable pages cannot (116.8668ms)
+✖ duplicate canonicals and conflicting Googlebot directives fail (125.6421ms)
+✖ conflicting Open Graph and route JSON-LD URLs fail (124.2508ms)
+✖ invalid structured data and invalid/future dates fail (119.4101ms)
+✖ indexable missing main and retired collection filler fail (110.2508ms)
+✖ malformed XML, wrong namespace, and missing children fail (109.2013ms)
+✖ duplicate URLs across children and duplicate child references fail (113.0501ms)
+✖ alternate origins, fragments, and misleading lastmod fail (110.8319ms)
+✖ sitemaps exceeding the 50,000-entry limit fail (120.5935ms)
+✖ DTD and entity declarations fail instead of expanding untrusted XML (160.403ms)
+✔ study-material schema describes real pages with canonical, ordered breadcrumbs (15.9732ms)
+✔ RouteSeo retains study-material schema on hydration and replaces it on navigation (141.3322ms)
+✔ non-study routes do not request the study metadata indexes (12.3755ms)
+✔ a delayed study import preserves the prerendered head and cannot replace a later route (11.1139ms)
+✔ a canceled failed metadata import cannot refresh or alter the next route (10.8057ms)
+✔ an active metadata import failure preserves valid static metadata and uses chunk recovery (9.689ms)
+✔ deferred study metadata retains tracking-query and noindex policy (11.292ms)
+✔ full official catalog generates 600 rather than the previous all-groups 900 (1.5125ms)
+✔ a higher-ranked 200-mark Group II subject is retained (0.4654ms)
+✔ two preferred 100-mark Group II subjects outrank an available 200-mark subject (0.3404ms)
+✔ Group II may be omitted when four preferred 100-mark groups follow Group I (0.2773ms)
+✔ Group I may be omitted when Group II and four other groups are preferred (0.4773ms)
+✔ selection backtracks from an incomplete Group II pair to a feasible 600 (0.1642ms)
+✔ a missing 600-mark combination is explicitly invalid (0.189ms)
+✔ validation rejects two distinct subjects from the same single-subject group even at 600 (0.0813ms)
+✔ validation rejects duplicate subjects, and builder deduplicates its ranked input (0.3275ms)
+✔ validation rejects a lone 100-mark Group II subject and a mixed 200+100 choice (0.1894ms)
+✔ validation rejects malformed groups or marks (0.1024ms)
+✔ alternate ranking produces a different legal combination without mutating the catalog (0.4897ms)
+✔ partial optional study selection is allowed without claiming a valid FPSC examination combination (0.5507ms)
+✔ partial study permission never overrides duplicate, group or maximum marks rules (0.1857ms)
+ℹ tests 42
+ℹ suites 0
+ℹ pass 31
+ℹ fail 11
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1470.9311
+
+✖ failing tests:
+
+test at tests\searchReadiness.test.mjs:31:1
+✖ valid artifact with an independently useful short main passes without a word target (198.6211ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 0
+  
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:33:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:36:1
+✖ 404 noindex page can omit a canonical while indexable pages cannot (116.8668ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 0
+  
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:41:10)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 0,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:45:1
+✖ duplicate canonicals and conflicting Googlebot directives fail (125.6421ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:46:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:50:1
+✖ conflicting Open Graph and route JSON-LD URLs fail (124.2508ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:51:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:55:1
+✖ invalid structured data and invalid/future dates fail (119.4101ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:56:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:61:1
+✖ indexable missing main and retired collection filler fail (110.2508ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:62:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:66:1
+✖ malformed XML, wrong namespace, and missing children fail (109.2013ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:67:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:72:1
+✖ duplicate URLs across children and duplicate child references fail (113.0501ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:74:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:78:1
+✖ alternate origins, fragments, and misleading lastmod fail (110.8319ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:79:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:84:1
+✖ sitemaps exceeding the 50,000-entry limit fail (120.5935ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:86:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tests\searchReadiness.test.mjs:89:1
+✖ DTD and entity declarations fail instead of expanding untrusted XML (160.403ms)
+  AssertionError [ERR_ASSERTION]: Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+  
+  
+  9009 !== 1
+  
+      at rejects (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:27:10)
+      at TestContext.<anonymous> (file:///C:/Users/mr%20x/OneDrive/Documents/ChatGPT/CSS-VISTA/tests/searchReadiness.test.mjs:90:3)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 9009,
+    expected: 1,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useState } from 'react'
 import {
   AlertTriangle, CalendarDays, CheckCircle2, ChevronRight, Clock3,
@@ -206,7 +207,7 @@ export default function CssEligibilityCalculator() {
         description="Check your FPSC age window, final age-eligible CSS examination year, written chances remaining, and the maximum attempts you can still realistically use."
       />
 
-      <main className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
+      <MainContent className="mx-auto max-w-5xl px-4 py-8 sm:py-10">
         <section className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_300px]">
           <div className="rounded-2xl border bg-white p-5 shadow-sm sm:p-6">
             <div className="flex items-start gap-3">
@@ -482,7 +483,7 @@ export default function CssEligibilityCalculator() {
             </div>
           </div>
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight, BookOpen, CalendarDays, CheckCircle2, GraduationCap, Search } from 'lucide-react'
@@ -44,9 +45,9 @@ export default function PmsVista() {
     return { compulsory: compulsory.filter(matches), optional: optional.filter(matches) }
   }, [search])
 
-  return <main className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6">
+  return <MainContent className="mx-auto max-w-7xl px-4 pb-14 pt-6 sm:px-6">
     <nav aria-label="Breadcrumb" className="mb-4 text-xs text-slate-500"><Link to="/" className="hover:underline">Home</Link><span aria-hidden="true"> / </span><span>PMS Vista</span></nav>
-    <header className="overflow-hidden rounded-[28px] border border-emerald-900/15 bg-gradient-to-br from-[#113d2e] via-[#215b43] to-[#36775c] px-5 py-8 text-white sm:px-9 sm:py-11">
+    <header className="syllabus-banner overflow-hidden rounded-[28px] border border-emerald-900/15 bg-gradient-to-br from-[#113d2e] via-[#215b43] to-[#36775c] px-5 py-8 text-white sm:px-9 sm:py-11">
       <p className="text-xs font-bold uppercase tracking-[.14em] text-emerald-100">PMS Vista · Punjab competitive examination</p>
       <h1 className="mt-3 max-w-4xl font-[Georgia,serif] text-3xl font-semibold leading-tight tracking-tight sm:text-5xl">Free PMS preparation in Punjab — PMS Vista</h1>
       <p className="mt-4 max-w-3xl text-[15px] leading-7 text-emerald-50">
@@ -54,7 +55,7 @@ export default function PmsVista() {
       </p>
       <div className="mt-6 flex flex-wrap gap-3">
         <Link to="/account/tasks?exam=pms-punjab&view=syllabus" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50">
-          Open free PMS study planner <ArrowRight size={17} aria-hidden="true"/>
+          Open my PMS Vista preparation workspace <ArrowRight size={17} aria-hidden="true"/>
         </Link>
         <a href="#pms-syllabus" className="inline-flex min-h-11 items-center rounded-xl border border-white/50 px-5 py-3 text-sm font-bold text-white hover:bg-white/10">
           Browse the updated PMS syllabus
@@ -144,5 +145,5 @@ export default function PmsVista() {
       <Link to="/account/tasks?exam=pms-punjab&view=syllabus" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-900 px-5 py-3 text-sm font-bold text-white hover:bg-emerald-800"><GraduationCap size={18}/> Open PMS Vista <ArrowRight size={17}/></Link>
     </section>
     <p className="mt-6 text-[12px] leading-6 text-slate-500">Independent educational service. PMS Vista is not affiliated with PPSC. Consult <a href="https://www.ppsc.gop.pk/" rel="noopener noreferrer" target="_blank" className="font-semibold text-emerald-800 underline">the official Punjab Public Service Commission website</a> for authoritative examination notices, syllabus revisions and eligibility.</p>
-  </main>
+  </MainContent>
 }

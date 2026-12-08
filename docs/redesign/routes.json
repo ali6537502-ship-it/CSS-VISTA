@@ -1,0 +1,1029 @@
+[
+  {
+    "route": "/",
+    "component": "Home",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/100-million-trees",
+    "component": "PunjabTrees",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/start-css",
+    "component": "StartCSS",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/pms-vista",
+    "component": "PmsVista",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/pms-vista/syllabus/:subject",
+    "component": "PmsVistaSubject",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-vista",
+    "component": "CssVista",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-vista/syllabus/:subject",
+    "component": "CssVistaSubject",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/gsa-tutor",
+    "component": "GSATutor",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/subjects/compulsory",
+    "component": "CompulsoryList",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/subjects/compulsory/precis-composition",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/account/precis"
+  },
+  {
+    "route": "/subjects/compulsory/:slug",
+    "component": "SubjectDetail",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/subjects/optional",
+    "component": "OptionalSubjects",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/subjects/selector",
+    "component": "SubjectSelector",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/notes",
+    "component": "NotesLibrary",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/notes/view/:productId/:documentId",
+    "component": "NoteViewer",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/past-papers",
+    "component": "PastPapers",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/past-papers/:exam/:year",
+    "component": "PastPapers",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-mcqs",
+    "component": "CssSubjectMcqs",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/essay",
+    "component": "EssayModule",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material",
+    "component": "StudyMaterial",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/resources",
+    "component": "ResearchResources",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/essay-themes",
+    "component": "EssayThemes",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/essay-themes/:slug",
+    "component": "EssayThemeDetail",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/islamic-studies",
+    "component": "IslamicReferences",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/islamic-studies/:chapter",
+    "component": "IslamicReferenceChapter",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/islamic-studies/:chapter/:topic",
+    "component": "IslamicReferenceTopic",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/optional",
+    "component": "OptionalNotes",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/optional/:subject",
+    "component": "OptionalSubjectNotes",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-material/optional/:subject/:topic",
+    "component": "OptionalTopicNotes",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/mpt",
+    "component": "MPTPrep",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": true,
+    "redirect": "/"
+  },
+  {
+    "route": "/mpt/bank/:bankId",
+    "component": "MPTQuestionBank",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": true,
+    "redirect": "/"
+  },
+  {
+    "route": "/current-affairs",
+    "component": "CurrentAffairs",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/vistagram",
+    "component": "Vistagram",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/vistagram/:slug",
+    "component": "VistagramArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/answer-writing",
+    "component": "AnswerWriting",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/test-series",
+    "component": "TestSeries",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-tools",
+    "component": "StudyTools",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/lucky-draw",
+    "component": "LuckyDraw",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-eligibility-calculator",
+    "component": "CssEligibilityCalculator",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/photo-compressor",
+    "component": "PhotoCompressor",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/games",
+    "component": "Games",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/psych-viva",
+    "component": "PsychViva",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/fpsc-updates",
+    "component": "FpscUpdates",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/mentors",
+    "component": "Mentors",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/services",
+    "component": "Services",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/analysis",
+    "component": "Analysis",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/grammar-vocabulary",
+    "component": "GrammarVocab",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/dashboard",
+    "component": "Dashboard",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/daily-challenge",
+    "component": "GrammarVocab",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/gk",
+    "component": "GKWorld",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/one-liner-gk",
+    "component": "OneLinerGK",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/language-grammar",
+    "component": "LanguageGrammar",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/grammar-course",
+    "component": "GrammarCourse",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/lectures",
+    "component": "Lectures",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/handwritten-notes",
+    "component": "HandwrittenNotes",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/study-planner",
+    "component": "StudyPlanner",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/answer-evaluation",
+    "component": "AnswerEvaluation",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/past-papers/view/:id",
+    "component": "PastPaperOpen",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/live-theme-demos",
+    "component": "LiveThemeDemos",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/fpsc-syllabus",
+    "component": "FpscSyllabus",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-past-paper-analysis",
+    "component": "CssPastPaperAnalysis",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/gk/cat/:slug",
+    "component": "GKCategory",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/gk/quiz",
+    "component": "GKQuiz",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/five-minute",
+    "component": "GKQuiz",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/mistakes",
+    "component": "Mistakes",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/answer-timer",
+    "component": "AnswerTimer",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/checklists",
+    "component": "Checklists",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/books",
+    "component": "BooksPage",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal",
+    "component": "VistaJournal",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-ali-hassan",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-eid-eve-chaman-phatak",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-machines-at-war",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-power-without-peace",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-the-next-48-hours",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/journal/opinion-harassers-calculus",
+    "component": "JournalArchiveArticle",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/opinions",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/journal"
+  },
+  {
+    "route": "/account",
+    "component": "Account",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/account/dashboard",
+    "component": "AccountHome",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/subjects",
+    "component": "AccountSubjects",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/practice",
+    "component": "AccountPractice",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/directory",
+    "component": "AccountDirectory",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/more",
+    "component": "AccountMore",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/plan",
+    "component": "StudyPlanner",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/tasks",
+    "component": "AccountTasks",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/progress",
+    "component": "AccountProgress",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/gsa-tutor",
+    "component": "GSATutor",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/fitness-coach",
+    "component": "FitnessCoach",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/english",
+    "component": "AccountEnglish",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/resources",
+    "component": "AccountResources",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/expression",
+    "component": "AccountExpression",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/precis",
+    "component": "AccountPrecis",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/argumentation",
+    "component": "AccountSkills",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/analytical-skills",
+    "component": "AccountSkills",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/essay-builder",
+    "component": "AccountSkills",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/handwriting",
+    "component": "AccountHandwriting",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/ask-vista",
+    "component": "AccountTutor",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/answer-performance",
+    "component": "AccountAnswerPerformance",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/preparation",
+    "component": "AccountLearning",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/general-ability/*",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/account/practice"
+  },
+  {
+    "route": "/account/membership/*",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/account/settings"
+  },
+  {
+    "route": "/account/ai-usage/*",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/account/progress"
+  },
+  {
+    "route": "/account/revision",
+    "component": "AccountRevision",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/library",
+    "component": "RevisionRedirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/account/notes",
+    "component": "MyVistaNotes / NotesProtectionPending",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/vistagram",
+    "component": "AccountVistagram",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/mpt",
+    "component": "MptArea",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/history",
+    "component": "MptHistory",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/performance",
+    "component": "MptPerformance",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/mistakes",
+    "component": "MptMistakes",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/question-bank",
+    "component": "MptQuestionBank",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/question-bank/:mock",
+    "component": "MptQuestionBankPaper",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/apply/:mock",
+    "component": "MptApply",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/applications/:code",
+    "component": "MptApplication",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/entrance/:mock",
+    "component": "MptEntrance",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/exam/:mock",
+    "component": "MptExam",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/mpt/results/:code",
+    "component": "MptResult",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": true,
+    "redirect": "/account/dashboard"
+  },
+  {
+    "route": "/account/*",
+    "component": "AccountWorkspace",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/daily-briefing",
+    "component": "DailyBriefingIntro",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/daily-briefing/:storyId",
+    "component": "DailyBriefingIntro",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/factbook",
+    "component": "Factbook",
+    "file": "src/App.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/consultation",
+    "component": "Consultation",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/exam-intelligence",
+    "component": "ExamIntelligence",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-2026-written-result",
+    "component": "Css",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/legal",
+    "component": "LegalCentre",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/privacy-policy",
+    "component": "PrivacyPolicy",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/cookie-policy",
+    "component": "CookiePolicy",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/terms-and-conditions",
+    "component": "TermsConditions",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/disclaimer",
+    "component": "Disclaimer",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/copyright",
+    "component": "CopyrightPolicy",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/about",
+    "component": "AboutCssVista",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/contact",
+    "component": "ContactCssVista",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/editorial-policy",
+    "component": "EditorialPolicy",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/privacy",
+    "component": "Redirect",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false,
+    "redirect": "/privacy-policy"
+  },
+  {
+    "route": "/sadiaali",
+    "component": "Admin",
+    "file": "src/App.tsx",
+    "access": "Administrator",
+    "restricted": false
+  },
+  {
+    "route": "/sadiaali/login",
+    "component": "AdminLogin",
+    "file": "src/App.tsx",
+    "access": "Administrator",
+    "restricted": false
+  },
+  {
+    "route": "*",
+    "component": "NotFound",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/account/current-affairs",
+    "component": "Feed",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/current-affairs/archive",
+    "component": "Archive",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/current-affairs/:storyId",
+    "component": "Reader",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/factbook",
+    "component": "Feed",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/saved",
+    "component": "Feed",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/search",
+    "component": "Feed",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/settings",
+    "component": "Settings",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  },
+  {
+    "route": "/account/*",
+    "component": "Empty / Link",
+    "file": "src/features/current-affairs/Workspace.tsx",
+    "access": "Learner",
+    "restricted": false
+  }
+]

@@ -1,0 +1,179 @@
+{
+  "checks": [
+    "Published mentor announcements panel opens and closes with Escape",
+    "Four named menus expose the grammar course, subject MCQs, past papers and subject selection",
+    "Wide-screen section index follows scroll, challenge opens its quiz, and book spotlight cycles through public PDFs and free account access",
+    "Feature dropdown mirrors every published card and opens the chosen destination on explicit activation",
+    "45 published feature cards present, with each source destination represented and four linked groups",
+    "Original homepage search, mentor services, three published Vistagram previews and on-demand tutorial player",
+    "Catalogue respects a hidden card and a custom card, and suppresses historical notes shortcuts and obsolete consultation pricing",
+    "Public paper filters, canonical paper reader, three-question sampler, score and retry, grammar, quizzes and briefing links",
+    "Keyboard search finds and opens an indexed resource",
+    "Mobile resource dropdowns switch by touch or keyboard, restore focus on Escape, reopen on the current section and close on desktop resize",
+    "Empty native learner has a clear first action opening an existing grammar lesson",
+    "24 native learner destinations render with their actual API responses",
+    "Pin a writing tool in the feature directory and open it from study home",
+    "Free test-series draft survives refresh and opens print action; no mentor message sent"
+  ],
+  "screens": [
+    {
+      "route": "/account/dashboard",
+      "title": "My CSS Vista",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/subjects",
+      "title": "My Subjects",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/practice",
+      "title": "General Science lessons and quizzes",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/progress",
+      "title": "My Performance",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/revision",
+      "title": "Revision",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/notes",
+      "title": "My Notes",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/tasks",
+      "title": "CSS Vista",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/preparation",
+      "title": "My Preparation",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/gsa-tutor",
+      "title": "GSA Tutor",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/expression",
+      "title": "English Expression",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/precis",
+      "title": "CSS Vista Preci Mentor",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/argumentation",
+      "title": "Argumentation Skills Builder",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/analytical-skills",
+      "title": "Analytical Skills Builder",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/essay-builder",
+      "title": "Essay Themes Builder",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/handwriting",
+      "title": "Earlier handwritten work",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/ask-vista",
+      "title": "Earlier tutoring responses",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/answer-performance",
+      "title": "My Answer Performance",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/resources",
+      "title": "My Vista Resources",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/current-affairs",
+      "title": "Current Affairs",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/current-affairs/archive",
+      "title": "Every edition, within reach",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/factbook",
+      "title": "Daily Factbook",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/saved",
+      "title": "My Saved Items",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/search",
+      "title": "Search the Archive",
+      "alerts": [],
+      "overflow": false
+    },
+    {
+      "route": "/account/settings",
+      "title": "Account & sync",
+      "alerts": [],
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "scans": [
+    {
+      "name": "public home",
+      "violations": []
+    },
+    {
+      "name": "mobile resource dropdown",
+      "violations": []
+    },
+    {
+      "name": "new account mobile",
+      "violations": []
+    }
+  ]
+}

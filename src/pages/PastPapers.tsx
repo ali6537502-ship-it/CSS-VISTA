@@ -258,7 +258,7 @@ function PastPaperArchive() {
   )
 
   return (
-    <div>
+    <div className="paper-archive">
       <PageHeader
         title={pageTitle}
         description={pageDescription}
@@ -292,6 +292,7 @@ function PastPaperArchive() {
                   : 'bg-white text-foreground hover:border-emerald-700/40 hover:bg-emerald-50'
               }`}
             >
+              <span className="archive-category-icon" aria-hidden="true"><FileText size={20}/></span>
               <span className="block font-display text-lg font-bold">{name} Past Papers</span>
               <span className={`mt-1 block text-sm ${exam === name ? 'text-emerald-100' : 'text-muted-foreground'}`}>
                 {count} papers
@@ -301,8 +302,8 @@ function PastPaperArchive() {
           ))}
         </section>
 
-        {/* Filters */}
-        <div className="grid min-w-0 grid-cols-1 gap-2.5 rounded-lg border bg-white p-4 sm:grid-cols-3 lg:grid-cols-7">
+        <h2 className="archive-filter-heading">Find a past paper</h2>
+        <div className="archive-filters grid min-w-0 grid-cols-1 gap-2.5 rounded-lg border bg-white p-4 sm:grid-cols-3 lg:grid-cols-7">
           <div className="relative min-w-0 sm:col-span-3 lg:col-span-2">
             <Search className="absolute left-2.5 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
             <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search papers…" className="h-10 w-full rounded-md border border-input pl-8 pr-3 text-sm outline-none focus:ring-2 focus:ring-ring" aria-label="Search past papers" />

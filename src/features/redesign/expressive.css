@@ -1,0 +1,64 @@
+/* Revised direction after visual review: ink, vivid violet, coral and sky. */
+:root{--vista-ink:#18233d;--vista-pine:#5144d8;--vista-paper:#f6f7fc;--vista-sage:#eeecff;--vista-line:#dfe2ef;--vista-muted:#59637b;--background:230 43% 98%;--foreground:222 44% 17%;--primary:246 66% 56%;--border:230 30% 90%;--muted-foreground:224 16% 41%}
+body{background:var(--vista-paper)}
+:where(a,button,input,select,textarea,summary):focus-visible{outline-color:#c55818}
+.vista-button{border-radius:12px;box-shadow:0 5px 14px #4f46cf1c;transition:background .18s,box-shadow .18s,transform .18s}
+.vista-button:hover{background:#3f31b8;box-shadow:0 7px 22px #4f46cf30;transform:translateY(-1px)}
+.vista-button-light{box-shadow:none}.vista-button-light:hover{background:#eeecff;color:#3f31b8}
+.vista-header{border-bottom-color:#e7e8f3;background:#fff}.vista-header-inner{min-height:88px}
+.vista-nav-group>div{border-color:#e2def7;box-shadow:0 15px 45px #1d204515}
+.vista-home{position:relative}.vista-home-hero{gap:56px;padding-top:58px}
+.vista-home-hero h1{font-family:Inter,Arial,sans-serif;font-weight:720;letter-spacing:-.065em;line-height:1.08;font-size:clamp(42px,4.45vw,65px)}
+.vista-home-hero h1 em{color:#6250d9;font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em}
+.vista-home-hero>.vista-home-copy{position:relative}
+.vista-home-hero .vista-eyebrow{display:inline-block;color:#4e3bb7;background:#ece8ff;border:1px solid #ddd5ff;border-radius:50px;font-size:10px;letter-spacing:.1em;padding:7px 11px}
+.vista-home-desk{min-height:460px;border-radius:28px;padding:258px 30px 26px;background:radial-gradient(ellipse at 66% 0,#6651c9 0,transparent 62%),linear-gradient(135deg,#242047,#172039);color:#fff;box-shadow:0 22px 45px #30296b20;border:1px solid #514983;isolation:isolate}
+.vista-home-desk::after{content:"";position:absolute;inset:14px;border:1px solid #ffffff14;border-radius:18px;pointer-events:none;z-index:-1}
+.vista-home-desk .vista-study-art{width:316px;height:264px;top:-8px;left:calc(50% - 158px)}
+.vista-home-desk .vista-desk-label{color:#d6d0fb;font-size:10px;margin-bottom:8px}
+.vista-home-desk a{color:#fff;border-color:#ffffff21;font-size:13px;gap:12px}
+.vista-home-desk a>svg:first-child{color:#a9e9e6}.vista-home-desk a:nth-of-type(2)>svg:first-child{color:#ffb0ad}.vista-home-desk a:nth-of-type(3)>svg:first-child{color:#ffdf94}
+.vista-home-desk a:hover{color:#ffdd9e}
+.vista-home-paths>a{position:relative;overflow:hidden;border-radius:20px;padding:26px;background:#fff;box-shadow:0 8px 25px #26295706;border-color:#dfe0f0;transition:transform .2s,box-shadow .2s}
+.vista-home-paths>a::before{content:"";position:absolute;width:125px;height:125px;right:-58px;top:-58px;border:20px solid #bfb6fb50;border-radius:50%}
+.vista-home-paths>a:nth-child(2)::before{border-color:#ffb2a347}.vista-home-paths>a:nth-child(3)::before{border-color:#97dfe247}
+.vista-home-paths>a>svg{box-sizing:content-box;padding:12px;border-radius:15px;background:#eee9ff;color:#6550ca}
+.vista-home-paths>a:nth-child(2)>svg{background:#fff0e9;color:#bc503a}.vista-home-paths>a:nth-child(3)>svg{background:#e6f5f6;color:#087277}
+.vista-home-paths>a:hover{background:#fff;transform:translateY(-3px);box-shadow:0 14px 28px #34366312}
+.vista-home-paths h3{font-family:Inter,Arial,sans-serif;font-weight:650;letter-spacing:-.035em;font-size:24px}
+.vista-home-guidance{border-color:#dfe0ed}.vista-home-guidance:last-of-type{border:0;border-radius:24px;background:#eae6fb;padding:30px}
+.vista-section-heading h2{letter-spacing:-.025em}.vista-help>summary{font-weight:600;color:#5144bd}
+.student-workspace{background:var(--vista-paper)}.student-workspace .ws-sidebar{background:#1d2340;border-color:#1d2340}
+.student-workspace .ws-brand{padding:11px;background:white;border-radius:11px}.student-workspace .ws-label{color:#aaaecb}
+.student-workspace .ws-sidebar nav>a,.student-workspace .ws-sidebar-feature a,.student-workspace .ws-sidebar-end a,.student-workspace .ws-sidebar-end button{color:#cbd0e4}
+.student-workspace .ws-sidebar nav>a:hover,.student-workspace .ws-sidebar-feature a:hover{background:#303754;color:white}
+.student-workspace .ws-sidebar nav>a[aria-current=page]{background:#6552db;color:#fff;border-left:3px solid #c6bcff;box-shadow:0 5px 15px #11162d40}
+.student-workspace .ws-sidebar-feature,.student-workspace .ws-sidebar-end{border-color:#3b4059}.student-workspace .ws-sidebar-end a{font-size:11px}
+.student-workspace .ws-header{border-color:#e1e3ee}.student-workspace .ws-top-search{background:#f4f3fa}.student-workspace .ws-page-heading h1{color:#202942}
+.student-workspace .ws-bottom a,.student-workspace .ws-bottom button{color:#505a74}.student-workspace .ws-bottom [aria-current=page]{color:#4d3db8}
+.student-workspace .ws-bottom [aria-current=page] svg{background:#ece6ff}.student-workspace .ws-drawer-panel{background:#f8f8fd}
+.vista-continue{background:radial-gradient(ellipse at 98% 0,#7968ea 0,transparent 62%),linear-gradient(120deg,#302a71,#4c3fa4);border:1px solid #6755be;color:white;border-radius:22px;box-shadow:0 12px 28px #473b9a1b;min-height:324px}
+.vista-continue .vista-eyebrow{color:#ded8ff}.vista-continue h2{color:white;max-width:calc(100% - 76px);font-family:Inter,Arial,sans-serif;font-size:clamp(27px,2.5vw,35px);font-weight:600;line-height:1.22;letter-spacing:-.04em}
+.vista-continue>p{color:#e3ddff}.vista-continue .vista-muted{color:#e3ddff}.vista-continue .vista-button{background:#fff;color:#3e318f;border-color:white;box-shadow:0 4px 14px #18143d20}
+.vista-continue .vista-button:hover{background:#fff1cf;color:#332475}.vista-continue .vista-study-art{width:188px;right:-7px;bottom:-4px;opacity:1;filter:none}
+.vista-plan-panel,.vista-home-revision,.vista-selfcheck{border-radius:20px;box-shadow:0 6px 18px #25295605}
+.vista-plan-panel{border-top:4px solid #ffad7e}.vista-selfcheck{background:#edf7f8;border-color:#cfebed}.vista-home-revision{border-top:4px solid #c7b7f6}
+.vista-progress-strip{background:#fff;border:1px solid var(--vista-line);border-radius:16px;padding:20px 24px;margin-top:25px}.vista-progress-strip strong{color:#4f40c8}
+.vista-notebook-grid>a{border-radius:13px}.vista-notebook-grid>a:hover{background:#efecff;border-color:#c6baf1}
+.vista-reader .cssv-topic-article{border-top:4px solid #b8a6ed;box-shadow:0 12px 40px #30355905}.vista-reader .cssv-topic-heading h1{color:#202944}
+.vista-learning-actions .vista-button{border-radius:12px}.vista-item-symbol{background:#efebff;color:#6450c7}
+.vista-reading-nav a[aria-current=page]{color:#4738b1;background:#eeebff}
+:is(.vista-main-content,.student-workspace,.vista-auth-shell,.vista-admin) :where(.bg-pine){background-color:var(--vista-pine)}
+:is(.vista-main-content,.student-workspace,.vista-auth-shell,.vista-admin) :where(.text-pine){color:var(--vista-ink)}
+.vista-auth-shell .ac-access-art{background:linear-gradient(140deg,#efebff,#e3ebfb)}.vista-auth-shell .ac-access-art h2{color:#342c69}
+.vista-admin-tabs button[aria-current=page]{background:#5646c5}.vista-admin th{background:#efedf9}
+@media(max-width:1100px){.vista-home-hero{gap:30px}.vista-continue h2{max-width:100%}.vista-continue .vista-study-art{width:152px}.vista-continue-copy{padding-right:65px}}
+@media(max-width:850px){.vista-home-hero{padding-top:35px}.vista-home-desk{min-height:330px;padding:60px 30px 32px 46%}.vista-home-desk .vista-study-art{width:45%;height:auto;left:0;top:35px}.vista-continue-copy{padding-right:80px}.vista-continue .vista-study-art{width:180px}}
+@media(max-width:600px){.vista-home-hero h1{font-size:43px;letter-spacing:-.055em}.vista-home-hero .vista-eyebrow{font-size:9px;letter-spacing:.06em}.vista-header-inner{min-height:76px}.vista-home-desk{min-height:420px;padding:224px 24px 24px;border-radius:24px}.vista-home-desk .vista-study-art{width:280px;height:234px;left:calc(50% - 140px);top:-6px}.vista-home-paths>a{padding:24px}.vista-home-guidance:last-of-type{padding:24px}.vista-continue{padding:25px;min-height:345px}.vista-continue h2{font-size:29px;max-width:100%;margin-top:18px}.vista-continue-copy{padding-right:0}.vista-continue .vista-study-art{width:133px;bottom:0;right:-4px}.vista-continue>p{max-width:255px}.vista-continue .vista-button{padding:11px 15px;gap:9px}.vista-progress-strip{padding:20px}.vista-reader .cssv-topic-article{border-top-width:3px}}
+@media(prefers-reduced-motion:reduce){.vista-button,.vista-home-paths>a{transition:none}.vista-button:hover,.vista-home-paths>a:hover{transform:none}}
+
+/* Keep the footer below the first viewport while a route or topic is loading. */
+.vista-shell { min-height: 100svh; }
+.vista-reader-action-placeholder { height: 46px; margin: 12px 0 18px; }
+
+.vista-empty[role="status"] { min-height: 100svh; }

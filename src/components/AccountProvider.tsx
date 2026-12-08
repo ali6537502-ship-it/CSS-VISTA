@@ -74,7 +74,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
   }, [applyUser])
   useEffect(() => {
     const critical = /^\/(?:account|dashboard|factbook|admin|vistagram|gsa-tutor)(?:\/|$)/.test(location.pathname)
-    if (!hydrated.current && (critical || csrfToken())) { hydrated.current = true; void refreshSession() }
+    if ((!hydrated.current || sessionRequest.current?.signal.aborted) && (critical || csrfToken())) { hydrated.current = true; void refreshSession() }
     else if (!hydrated.current) setLoading(false)
   }, [location.pathname, refreshSession])
   useEffect(() => {

@@ -1,3 +1,5 @@
+import MainContent from '@/components/MainContent'
+import LearningActions from '@/features/learning-journey/LearningActions'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import {
@@ -120,16 +122,16 @@ export default function NoteViewer() {
     return (
       <div>
         <PageHeader title="Notes Viewer" description="Open an authorised public sample from the CSS Vista Notes Library." />
-        <main className="mx-auto max-w-4xl px-4 py-12">
+        <MainContent className="mx-auto max-w-4xl px-4 py-12">
           <EmptyState title="This sample is unavailable" hint="Return to the Notes Library and select another authorised sample." />
           <p className="mt-5 text-center"><Link to="/notes" className="font-bold text-emerald-800 underline underline-offset-2">Return to Notes Library</Link></p>
-        </main>
+        </MainContent>
       </div>
     )
   }
 
   const ali = mentors.find((mentor) => mentor.id === 'ali')!
-  const inquiry = waLink(ali.whatsapp, `Assalam-o-Alaikum, I would like to inquire about the ${product.subject} notes available on CSS VISTA. Please share the price and purchase details.`)
+  const inquiry = waLink(ali.whatsapp, `Assalam-o-Alaikum, I would like to inquire about the ${product.subject} notes available on CSS VISTA. Please share which free documents are currently available.`)
   const isCompleteDocument = noteDoc.kind !== 'image-pages'
   const fileTypeLabel = noteDoc.kind === 'pdf' ? 'PDF document' : noteDoc.kind === 'docx' ? 'Word document' : 'Page images'
   const officeEmbedUrl = noteDoc.kind === 'docx' && noteDoc.url
@@ -146,8 +148,9 @@ export default function NoteViewer() {
           <Badge tone="gray">{formatFileSize(noteDoc.sizeBytes)}</Badge>
         </div>
       </PageHeader>
+      <div className="mx-auto max-w-6xl px-4"><LearningActions title={noteDoc.title} subject={product.subject}/></div>
 
-      <main className="mx-auto max-w-7xl space-y-5 px-4 py-7">
+      <MainContent className="mx-auto max-w-7xl space-y-5 px-4 py-7">
         <div className="flex flex-wrap items-center gap-2 rounded-xl border bg-white p-3 shadow-sm">
           <Link to="/notes" className="inline-flex h-10 items-center gap-1.5 rounded-lg border px-3 text-sm font-bold text-pine hover:bg-secondary"><ArrowLeft className="h-4 w-4" /> Notes Library</Link>
           <span className="mr-auto text-sm text-muted-foreground">{isCompleteDocument ? 'Complete supplied document' : 'All supplied public pages'} · {noteDoc.pages} pages</span>
@@ -203,7 +206,7 @@ export default function NoteViewer() {
             </div>
           </section>
         )}
-      </main>
+      </MainContent>
     </div>
   )
 }

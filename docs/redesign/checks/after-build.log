@@ -1,0 +1,436 @@
+
+> css-vista@1.0.0 prebuild
+> npm run audit:mpt-release
+
+
+> css-vista@1.0.0 audit:mpt-release
+> node scripts/mpt/audit-release.mjs
+
+{
+  "gate": "source",
+  "series": "37e077d8e04f860f",
+  "papers": 37,
+  "questions": 7400,
+  "kept": 594,
+  "warnings": [
+    "Mock 11: mpt-ga-d-0478: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":8,\"classes\":[\"uncertain\",\"uncertain\",\"false\",\"uncertain\"]})",
+    "Mock 11: mpt-ga-d-0416: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0351: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0364: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0452: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":8,\"classes\":[\"uncertain\",\"uncertain\"]})",
+    "Mock 12: mpt-ga-d-0475: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 14: mpt-ga-d-0479: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 15: mpt-ga-d-0343: “between” does not explicitly mean immediate neighbours",
+    "Mock 15: mpt-ga-d-0476: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 15: mpt-ga-d-0387: “between” does not explicitly mean immediate neighbours",
+    "Mock 16: mpt-ga-d-0455: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\"]})",
+    "Mock 17: mpt-ga-d-0411: “between” does not explicitly mean immediate neighbours"
+  ]
+}
+MPT release gate PASS
+
+> css-vista@1.0.0 build
+> node scripts/build-target.mjs hostinger
+
+Hostinger preflight passed: Node runtime, canonical origin, and public build-time environment are safe for deployment.
+PASS: 30/30 days, 120 substantive entries, 1429 distinct tasks. 0 review warnings. 30405b4c3981b96e17d6455966255af79fbb0569594727a6e01b0162e34625b0
+MCQ editorial review passed: 56 individually reviewed questions; 1 documented answer-key correction(s).
+Optional subject notes up to date: 34 subjects, 339 topics.
+Generated source and quotation notes for 100 existing books.
+Bundled 6 Journal transcripts from 11 unchanged original images.
+Split past-paper analysis: 52 subjects, 1790.5 KB source -> 1767.4 KB across per-subject files. Largest: accounting-auditing at 117.1 KB. A visitor now loads the index plus one subject instead of 1790.5 KB.
+Generated the bundled book-summary catalogue: 100 books, 74% smaller than the full library.
+Vistagram: 28 validated batches; 172 unique posts; public feed packaged.
+vite v7.3.7 building client environment for production...
+transforming...
+Module "src/data/studyMaterialMeta.mjs" tried to import "src/data/bundled/optional-notes-index.json" with "type": "json" attributes, but it was already imported elsewhere with no attributes. Please ensure that import attributes for the same module are always consistent.
+Module "src/data/studyMaterialMeta.mjs" tried to import "src/data/bundled/islamic-references-index.json" with "type": "json" attributes, but it was already imported elsewhere with no attributes. Please ensure that import attributes for the same module are always consistent.
+node_modules/zod/v4/core/regexes.js (74:0): A comment
+
+"/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+ * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+ * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+
+in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+node_modules/zod/v4/core/util.js (400:0): A comment
+
+"// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member access on `Number`, so the bare object literal survived into every bundle."
+
+in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the position of the comment. The comment will be removed to avoid issues.
+✓ 2370 modules transformed.
+rendering chunks...
+[plugin vite:reporter] 
+(!) C:/Users/mr x/OneDrive/Documents/ChatGPT/CSS-VISTA/src/features/factbook/media.ts is dynamically imported by C:/Users/mr x/OneDrive/Documents/ChatGPT/CSS-VISTA/src/features/factbook/service.ts but also statically imported by C:/Users/mr x/OneDrive/Documents/ChatGPT/CSS-VISTA/src/pages/Factbook.tsx, dynamic import will not move module into another chunk.
+
+computing gzip size...
+dist/index.html                                             4.02 kB │ gzip:   1.24 kB
+dist/assets/Course-_hVuQxJ0.css                             0.74 kB │ gzip:   0.37 kB
+dist/assets/ResetPreparationPanel-DFW2jemW.css              2.19 kB │ gzip:   0.80 kB
+dist/assets/Precis-D2PNgShm.css                             3.29 kB │ gzip:   1.07 kB
+dist/assets/readerPresentation-83_arr5w.css                 4.61 kB │ gzip:   1.18 kB
+dist/assets/Guide-DReLOJuO.css                              5.61 kB │ gzip:   1.69 kB
+dist/assets/VistaStudyGuide-BU0sWbdF.css                    7.75 kB │ gzip:   2.09 kB
+dist/assets/MyVistaNotes-ClOGoSQp.css                      13.12 kB │ gzip:   3.20 kB
+dist/assets/account-HaQVZ__J.css                           16.31 kB │ gzip:   4.00 kB
+dist/assets/current-affairs-Dr1T4ghV.css                   30.97 kB │ gzip:   6.25 kB
+dist/assets/StudentWorkspace-D-vm2NWJ.css                  34.45 kB │ gzip:   7.83 kB
+dist/assets/PunjabTrees-wh-m2yoZ.css                       38.45 kB │ gzip:   8.77 kB
+dist/assets/planner-yI5cHAR6.css                           40.59 kB │ gzip:   8.77 kB
+dist/assets/index-7ktXaBO9.css                            317.44 kB │ gzip:  58.97 kB
+dist/assets/styles-CiQFODjF.js                              0.08 kB │ gzip:   0.10 kB
+dist/assets/circle-CpNFV8zg.js                              0.13 kB │ gzip:   0.13 kB
+dist/assets/chevron-left-DZkxdJ5c.js                        0.13 kB │ gzip:   0.14 kB
+dist/assets/Dashboard-CtM4mfEg.js                           0.14 kB │ gzip:   0.14 kB
+dist/assets/loader-circle-BzOcKGRv.js                       0.14 kB │ gzip:   0.15 kB
+dist/assets/square-BUxuae9I.js                              0.15 kB │ gzip:   0.15 kB
+dist/assets/runtimeCache-XenIxp1t.js                        0.15 kB │ gzip:   0.13 kB
+dist/assets/plus-CRNQAcyV.js                                0.15 kB │ gzip:   0.15 kB
+dist/assets/cloud-Be2nODa_.js                               0.16 kB │ gzip:   0.17 kB
+dist/assets/arrow-up-3n-BgGHz.js                            0.16 kB │ gzip:   0.16 kB
+dist/assets/bookmark-BjcAF1t7.js                            0.16 kB │ gzip:   0.16 kB
+dist/assets/clock-3-BMu56gP4.js                             0.17 kB │ gzip:   0.17 kB
+dist/assets/clock-h8A0zlmY.js                               0.17 kB │ gzip:   0.16 kB
+dist/assets/pakistanTime-BjXBLa8J.js                        0.17 kB │ gzip:   0.16 kB
+dist/assets/trending-up-BF5ILChN.js                         0.18 kB │ gzip:   0.17 kB
+dist/assets/user-round-mG7Zx-0B.js                          0.18 kB │ gzip:   0.17 kB
+dist/assets/flame-Bf_G5GYF.js                               0.20 kB │ gzip:   0.18 kB
+dist/assets/info-C1nbj5d1.js                                0.20 kB │ gzip:   0.18 kB
+dist/assets/lock-CDfVhmPP.js                                0.20 kB │ gzip:   0.19 kB
+dist/assets/circle-x-Cm_bFe4x.js                            0.20 kB │ gzip:   0.18 kB
+dist/assets/bookmark-check-CXrg_Vbx.js                      0.21 kB │ gzip:   0.19 kB
+dist/assets/pause-J84T7Jui.js                               0.21 kB │ gzip:   0.17 kB
+dist/assets/currentAffairs-Dh7hoFfq.js                      0.22 kB │ gzip:   0.19 kB
+dist/assets/api-CVGld0IL.js                                 0.22 kB │ gzip:   0.19 kB
+dist/assets/log-out-BtIqsz0r.js                             0.23 kB │ gzip:   0.19 kB
+dist/assets/upload-BhmMzng9.js                              0.23 kB │ gzip:   0.19 kB
+dist/assets/copy-DOuOgyKJ.js                                0.23 kB │ gzip:   0.21 kB
+dist/assets/download-ClCI7536.js                            0.23 kB │ gzip:   0.19 kB
+dist/assets/activity-CsO_sKeE.js                            0.24 kB │ gzip:   0.20 kB
+dist/assets/message-circle-3tSc3pdF.js                      0.24 kB │ gzip:   0.21 kB
+dist/assets/circle-question-mark-YKYzUJzq.js                0.24 kB │ gzip:   0.21 kB
+dist/assets/settings-2-DIUerIlO.js                          0.25 kB │ gzip:   0.19 kB
+dist/assets/circle-alert-BcT8t2Mu.js                        0.25 kB │ gzip:   0.19 kB
+dist/assets/useUnsavedWorkGuard-DFIQM6pm.js                 0.25 kB │ gzip:   0.20 kB
+dist/assets/funnel-Ba2Mnouj.js                              0.25 kB │ gzip:   0.21 kB
+dist/assets/archive-Cz4sMQmz.js                             0.25 kB │ gzip:   0.21 kB
+dist/assets/map-pin-Bp_B3Yzr.js                             0.26 kB │ gzip:   0.22 kB
+dist/assets/lock-keyhole-DZDG98PF.js                        0.26 kB │ gzip:   0.22 kB
+dist/assets/leaf-CLI36YXY.js                                0.27 kB │ gzip:   0.23 kB
+dist/assets/award-Cj_rkXSE.js                               0.27 kB │ gzip:   0.22 kB
+dist/assets/pencil-nWNDBrcL.js                              0.28 kB │ gzip:   0.23 kB
+dist/assets/lightbulb-BYDapKI8.js                           0.28 kB │ gzip:   0.22 kB
+dist/assets/folder-open-Bc1YGklL.js                         0.29 kB │ gzip:   0.22 kB
+dist/assets/instagram-BrHrtn9R.js                           0.30 kB │ gzip:   0.24 kB
+dist/assets/handwrittenNotes-B5X7J1aJ.js                    0.30 kB │ gzip:   0.23 kB
+dist/assets/list-tx0DDEg5.js                                0.30 kB │ gzip:   0.19 kB
+dist/assets/cloud-off-B77ECBmm.js                           0.30 kB │ gzip:   0.23 kB
+dist/assets/folder-plus-D19ZD1uB.js                         0.31 kB │ gzip:   0.23 kB
+dist/assets/badge-check-ztmgauPI.js                         0.31 kB │ gzip:   0.21 kB
+dist/assets/shield-check-CnhIjUfG.js                        0.32 kB │ gzip:   0.25 kB
+dist/assets/printer-CZaVweat.js                             0.32 kB │ gzip:   0.24 kB
+dist/assets/resourceFiles-B3HIhBtw.js                       0.32 kB │ gzip:   0.26 kB
+dist/assets/refresh-cw-B4hc-7Ui.js                          0.32 kB │ gzip:   0.23 kB
+dist/assets/refresh-ccw-4Zr7_jVb.js                         0.32 kB │ gzip:   0.23 kB
+dist/assets/save-5XwnJ8LE.js                                0.33 kB │ gzip:   0.23 kB
+dist/assets/trash-2-ChelscUp.js                             0.33 kB │ gzip:   0.21 kB
+dist/assets/scale-SRlv5lXD.js                               0.33 kB │ gzip:   0.22 kB
+dist/assets/heart-pulse-PO3vzB5x.js                         0.33 kB │ gzip:   0.26 kB
+dist/assets/book-open-check-DZ0VsHT2.js                     0.34 kB │ gzip:   0.23 kB
+dist/assets/camera-BFDOtit9.js                              0.34 kB │ gzip:   0.25 kB
+dist/assets/WorkspaceVariant-D8S4dTAd.js                    0.35 kB │ gzip:   0.27 kB
+dist/assets/share-2-mLFUsjxb.js                             0.35 kB │ gzip:   0.23 kB
+dist/assets/shield-alert-Bp0QyuMy.js                        0.35 kB │ gzip:   0.26 kB
+dist/assets/calendar-plus-Dbq5UD8j.js                       0.36 kB │ gzip:   0.24 kB
+dist/assets/file-search-25hQFkW1.js                         0.38 kB │ gzip:   0.27 kB
+dist/assets/clipboard-copy-DxtPKD-t.js                      0.38 kB │ gzip:   0.26 kB
+dist/assets/clipboard-paste-B-Vgl2X-.js                     0.38 kB │ gzip:   0.27 kB
+dist/assets/shuffle-DyjYrVYC.js                             0.38 kB │ gzip:   0.24 kB
+dist/assets/quote-DBM3nB2V.js                               0.39 kB │ gzip:   0.20 kB
+dist/assets/bell-ring-Cw4WZEps.js                           0.40 kB │ gzip:   0.28 kB
+dist/assets/landmark-ZNbAZ3cZ.js                            0.40 kB │ gzip:   0.26 kB
+dist/assets/tags-DfEKLxnC.js                                0.42 kB │ gzip:   0.29 kB
+dist/assets/layers-D9PIpCcp.js                              0.42 kB │ gzip:   0.24 kB
+dist/assets/waves-DctwhDSQ.js                               0.42 kB │ gzip:   0.21 kB
+dist/assets/book-open-text-ccB5W3u6.js                      0.43 kB │ gzip:   0.25 kB
+dist/assets/minimize-2-DhdUrBz8.js                          0.43 kB │ gzip:   0.25 kB
+dist/assets/hostingerSync-3R0IqS-u.js                       0.46 kB │ gzip:   0.31 kB
+dist/assets/cssVistaPublic-BvACLjXA.js                      0.47 kB │ gzip:   0.28 kB
+dist/assets/sun-BqnbwcfS.js                                 0.47 kB │ gzip:   0.26 kB
+dist/assets/star-CVt0OkXG.js                                0.47 kB │ gzip:   0.29 kB
+dist/assets/api-BrERFejC.js                                 0.47 kB │ gzip:   0.30 kB
+dist/assets/trophy-COJvSmeU.js                              0.48 kB │ gzip:   0.28 kB
+dist/assets/rollNumber-DPgT-Mgd.js                          0.48 kB │ gzip:   0.31 kB
+dist/assets/image-plus-BSwxO447.js                          0.48 kB │ gzip:   0.31 kB
+dist/assets/calendar-days-DswuCF6H.js                       0.50 kB │ gzip:   0.26 kB
+dist/assets/sparkles-D7pRyXog.js                            0.50 kB │ gzip:   0.28 kB
+dist/assets/mail-CzyXB8FI.js                                0.52 kB │ gzip:   0.35 kB
+dist/assets/pastPaperAnalysis-B9U_tMki.js                   0.54 kB │ gzip:   0.31 kB
+dist/assets/dumbbell-C9JC5llP.js                            0.56 kB │ gzip:   0.29 kB
+dist/assets/api-Cw3-NB1O.js                                 0.58 kB │ gzip:   0.39 kB
+dist/assets/pin-Y6MWLiQR.js                                 0.63 kB │ gzip:   0.31 kB
+dist/assets/essayThemes-C9f9_r_k.js                         0.65 kB │ gzip:   0.42 kB
+dist/assets/Skills-BAsKGzGi.js                              0.66 kB │ gzip:   0.43 kB
+dist/assets/settings-DqBYfqra.js                            0.66 kB │ gzip:   0.31 kB
+dist/assets/useServerClock-BQpVzp-m.js                      0.69 kB │ gzip:   0.37 kB
+dist/assets/useAutosavedDraft-Db7hxf69.js                   0.73 kB │ gzip:   0.44 kB
+dist/assets/current-affairs-issues-index-7HhEnd5G.js        0.77 kB │ gzip:   0.34 kB
+dist/assets/useBriefing-F_x4WDo8.js                         0.82 kB │ gzip:   0.51 kB
+dist/assets/journal-xaRv4d-C.js                             0.82 kB │ gzip:   0.56 kB
+dist/assets/preferences-BUBn01WT.js                         0.82 kB │ gzip:   0.52 kB
+dist/assets/NotFound-DHzLy_pe.js                            0.84 kB │ gzip:   0.43 kB
+dist/assets/questionPagination-B_FxlGuj.js                  0.92 kB │ gzip:   0.50 kB
+dist/assets/styles-B0lYHFg7.js                              1.12 kB │ gzip:   0.40 kB
+dist/assets/StudyPlanner-DxlNqGAj.js                        1.12 kB │ gzip:   0.58 kB
+dist/assets/Tasks-C7yDcSXE.js                               1.12 kB │ gzip:   0.58 kB
+dist/assets/cssSubjectMcqs-CPkG23-X.js                      1.13 kB │ gzip:   0.61 kB
+dist/assets/WorkspaceAvatar-CMe874xX.js                     1.14 kB │ gzip:   0.65 kB
+dist/assets/StudentProfilePanel-rM_DdPTi.js                 1.17 kB │ gzip:   0.61 kB
+dist/assets/MissingOptionalSyllabusCommand-ByIERe9l.js      1.18 kB │ gzip:   0.66 kB
+dist/assets/islamicReferences-D6tpIfXg.js                   1.20 kB │ gzip:   0.60 kB
+dist/assets/Continuation-BXfRdug7.js                        1.22 kB │ gzip:   0.65 kB
+dist/assets/underline-CTS9TbJq.js                           1.36 kB │ gzip:   0.64 kB
+dist/assets/LearningActions-DoW5jY_S.js                     1.36 kB │ gzip:   0.71 kB
+dist/assets/testSeriesRequests-D9sRfdeM.js                  1.44 kB │ gzip:   0.80 kB
+dist/assets/optionalNotes-DEWSKSww.js                       1.46 kB │ gzip:   0.71 kB
+dist/assets/MptMenu-HzPG3MBN.js                             1.46 kB │ gzip:   0.74 kB
+dist/assets/pmsModel-G9dJOuyY.js                            1.47 kB │ gzip:   0.72 kB
+dist/assets/updates-Zux2kchj.js                             1.47 kB │ gzip:   0.72 kB
+dist/assets/RollNumber-XQNFd0wg.js                          1.53 kB │ gzip:   0.82 kB
+dist/assets/StatusBadge-DDpQdGRG.js                         1.54 kB │ gzip:   0.74 kB
+dist/assets/MockSlot-Be6Sx4lt.js                            1.58 kB │ gzip:   0.79 kB
+dist/assets/useAccurateCountdown-C7KhNV4x.js                1.60 kB │ gzip:   0.69 kB
+dist/assets/PlannerSuggestions-C1kjYff9.js                  1.74 kB │ gzip:   0.89 kB
+dist/assets/MilestoneCelebration-COmFAtGk.js                1.83 kB │ gzip:   0.83 kB
+dist/assets/HomePreview-DP6WNFvo.js                         1.87 kB │ gzip:   0.86 kB
+dist/assets/subjectSelection-CyTqBv_w.js                    2.05 kB │ gzip:   1.03 kB
+dist/assets/Bilingual-L8OQ0Y5u.js                           2.11 kB │ gzip:   0.96 kB
+dist/assets/QuestionPagination-4lR1hTuu.js                  2.12 kB │ gzip:   0.94 kB
+dist/assets/challenges-BFvh7p5-.js                          2.13 kB │ gzip:   0.95 kB
+dist/assets/model-B0sEOsdA.js                               2.26 kB │ gzip:   1.09 kB
+dist/assets/api-CbXzut9i.js                                 2.32 kB │ gzip:   1.14 kB
+dist/assets/StudyActivityTracker-D2JtbTjz.js                2.33 kB │ gzip:   1.07 kB
+dist/assets/MptQuestionBank-DweBHYHp.js                     2.51 kB │ gzip:   1.11 kB
+dist/assets/ExamIntelligenceHomeCard-KE29KqxM.js            2.51 kB │ gzip:   0.94 kB
+dist/assets/content-BXj_Hce0.js                             2.54 kB │ gzip:   1.33 kB
+dist/assets/WorkspaceSections-lnj61Dh3.js                   2.62 kB │ gzip:   1.06 kB
+dist/assets/mptQuestionBanks-B8repa2O.js                    2.65 kB │ gzip:   1.02 kB
+dist/assets/NotesProtectionPending-BH84LdId.js              2.68 kB │ gzip:   1.08 kB
+dist/assets/Services-CmQd9wZO.js                            2.68 kB │ gzip:   1.31 kB
+dist/assets/IslamicReferences-oWTDGhb5.js                   2.69 kB │ gzip:   1.19 kB
+dist/assets/PrintMenu-XKyEPk1x.js                           2.71 kB │ gzip:   1.07 kB
+dist/assets/member-Be8dfjyR.js                              2.73 kB │ gzip:   1.08 kB
+dist/assets/Blocks-CjBISd9t.js                              2.74 kB │ gzip:   1.19 kB
+dist/assets/SiteSearch-BB10jdUa.js                          2.82 kB │ gzip:   1.38 kB
+dist/assets/photoCompression-DrSz2vuH.js                    2.94 kB │ gzip:   1.46 kB
+dist/assets/pmsMentalAbility-B0-E60Qg.js                    3.10 kB │ gzip:   1.51 kB
+dist/assets/api-C_byrN0_.js                                 3.11 kB │ gzip:   1.45 kB
+dist/assets/CompulsoryList-CAGgRrxG.js                      3.13 kB │ gzip:   1.22 kB
+dist/assets/StudyMaterial-Dlh9AxU2.js                       3.24 kB │ gzip:   1.46 kB
+dist/assets/Tutor-D69Tk4ar.js                               3.29 kB │ gzip:   1.34 kB
+dist/assets/shared-DQ7MzWsV.js                              3.33 kB │ gzip:   1.35 kB
+dist/assets/studyMaterialMeta-BoIIBLp8.js                   3.33 kB │ gzip:   1.45 kB
+dist/assets/model-BLmvSe-S.js                               3.35 kB │ gzip:   1.58 kB
+dist/assets/checklists-C3U0mPKh.js                          3.36 kB │ gzip:   1.27 kB
+dist/assets/MptMistakes-Bl4fcSgG.js                         3.37 kB │ gzip:   1.49 kB
+dist/assets/OptionalNotes-DP8IB9DY.js                       3.52 kB │ gzip:   1.53 kB
+dist/assets/css2027-B2cQA225.js                             3.55 kB │ gzip:   1.09 kB
+dist/assets/AccountGSATutorCard-BBGk-aqC.js                 3.59 kB │ gzip:   1.31 kB
+dist/assets/FeatureFinder-CmTGtFOu.js                       3.60 kB │ gzip:   1.60 kB
+dist/assets/MptHistory-B6hpchXb.js                          3.68 kB │ gzip:   1.66 kB
+dist/assets/ScoreChart-CuDIqifQ.js                          3.71 kB │ gzip:   1.47 kB
+dist/assets/Books-O-xZQnCT.js                               3.76 kB │ gzip:   1.44 kB
+dist/assets/OptionalSubjectNotes-dSwXwisn.js                3.80 kB │ gzip:   1.49 kB
+dist/assets/Resources-BP3vNZ81.js                           3.80 kB │ gzip:   1.76 kB
+dist/assets/Handwriting-Cli-YeYN.js                         3.82 kB │ gzip:   1.57 kB
+dist/assets/JournalArchiveArticle-Bm_Ismtb.js               3.95 kB │ gzip:   1.51 kB
+dist/assets/MptPerformance-DQXAuH9u.js                      3.98 kB │ gzip:   1.64 kB
+dist/assets/PostCard-Bq4a0Er5.js                            4.01 kB │ gzip:   1.42 kB
+dist/assets/common-D05aptih.js                              4.10 kB │ gzip:   1.89 kB
+dist/assets/reconcile-B3RodtUi.js                           4.25 kB │ gzip:   1.67 kB
+dist/assets/ui-7nTxLyJf.js                                  4.32 kB │ gzip:   1.80 kB
+dist/assets/Consultation-CQP6jcJL.js                        4.36 kB │ gzip:   1.38 kB
+dist/assets/account-BOASxRSh.js                             4.43 kB │ gzip:   1.62 kB
+dist/assets/Checklists-Be8XgDHz.js                          4.61 kB │ gzip:   1.71 kB
+dist/assets/Vistagram-DkKAwpYH.js                           4.70 kB │ gzip:   1.95 kB
+dist/assets/MptApply-nGXxX8Le.js                            4.73 kB │ gzip:   2.09 kB
+dist/assets/PlannerGoals-D0D2FQbR.js                        4.74 kB │ gzip:   1.97 kB
+dist/assets/HandwrittenNotes-Djy4aGDY.js                    4.76 kB │ gzip:   1.93 kB
+dist/assets/TaskReminderOverlay-gnvWLJBv.js                 5.07 kB │ gzip:   2.25 kB
+dist/assets/PlannerRevision-CbYMRk0m.js                     5.11 kB │ gzip:   1.94 kB
+dist/assets/SubjectDetail-Dg3F0o8U.js                       5.13 kB │ gzip:   1.82 kB
+dist/assets/registry-B0WyuHWM.js                            5.21 kB │ gzip:   2.12 kB
+dist/assets/Lectures-BMRagpnk.js                            5.46 kB │ gzip:   2.25 kB
+dist/assets/IslamicReferenceChapter-BvRwOZWR.js             5.52 kB │ gzip:   1.81 kB
+dist/assets/PsychViva-CRvtRw-Q.js                           5.76 kB │ gzip:   2.63 kB
+dist/assets/OptionalSubjects-B20aJs8y.js                    5.77 kB │ gzip:   1.98 kB
+dist/assets/AccountHome-BP1vtBkt.js                         5.81 kB │ gzip:   2.22 kB
+dist/assets/EssayThemes-D5uqviyQ.js                         5.96 kB │ gzip:   2.39 kB
+dist/assets/myTasks-CGdzIWPF.js                             6.20 kB │ gzip:   2.79 kB
+dist/assets/GSATutor-ArKv-LwL.js                            6.27 kB │ gzip:   2.49 kB
+dist/assets/GKCategory-BsTIJOqq.js                          6.34 kB │ gzip:   2.84 kB
+dist/assets/OptionalTopicNotes-1fr0BZ_X.js                  6.37 kB │ gzip:   2.34 kB
+dist/assets/EssayModule-CvXMM9SW.js                         6.37 kB │ gzip:   2.21 kB
+dist/assets/Analysis-M2fMWfM0.js                            6.43 kB │ gzip:   2.66 kB
+dist/assets/Mentors-Bp5AjiUt.js                             6.43 kB │ gzip:   2.10 kB
+dist/assets/ConsultationCard-B0dDlmqz.js                    6.75 kB │ gzip:   2.80 kB
+dist/assets/NotesLibrary-CWOOBwtq.js                        6.80 kB │ gzip:   2.47 kB
+dist/assets/Revision-dSWDJXmu.js                            6.85 kB │ gzip:   2.59 kB
+dist/assets/profilePersistence-_M7D_OKz.js                  6.96 kB │ gzip:   2.81 kB
+dist/assets/MptQuestionBankPaper-zUGGK5Tw.js                7.14 kB │ gzip:   2.46 kB
+dist/assets/IslamicReferenceTopic-5UGAKqXK.js               7.14 kB │ gzip:   2.52 kB
+dist/assets/PlannerTask-CpSmzVeF.js                         7.16 kB │ gzip:   2.87 kB
+dist/assets/CssVista-DZXsL4td.js                            7.17 kB │ gzip:   2.68 kB
+dist/assets/FpscUpdates-BaINSfSP.js                         7.23 kB │ gzip:   2.60 kB
+dist/assets/copy-BvfnxM72.js                                7.24 kB │ gzip:   3.05 kB
+dist/assets/essay-Dsk-pgQR.js                               7.27 kB │ gzip:   3.14 kB
+dist/assets/LiveMockBanner-Dg7o67Gh.js                      7.40 kB │ gzip:   2.81 kB
+dist/assets/LessonNotesCapture-DMcN-wIs.js                  7.50 kB │ gzip:   2.91 kB
+dist/assets/PhotoCompressor-Dn4KVyuS.js                     7.88 kB │ gzip:   2.92 kB
+dist/assets/services-CbqaZ87w.js                            7.90 kB │ gzip:   2.76 kB
+dist/assets/shared-iYgRSsXz.js                              7.93 kB │ gzip:   3.37 kB
+dist/assets/McqCard-CQcH5Ucv.js                             7.95 kB │ gzip:   2.88 kB
+dist/assets/PlannerWorkspace-DDT-DmCC.js                    7.99 kB │ gzip:   3.11 kB
+dist/assets/mcq-C_z7QW2i.js                                 8.00 kB │ gzip:   3.14 kB
+dist/assets/notes-DXRKuQ68.js                               8.26 kB │ gzip:   3.23 kB
+dist/assets/Mistakes-CSfxlix0.js                            8.29 kB │ gzip:   2.99 kB
+dist/assets/PmsVistaSubject-B71BLhuY.js                     8.48 kB │ gzip:   2.77 kB
+dist/assets/lectures-yusLJM6-.js                            8.49 kB │ gzip:   3.14 kB
+dist/assets/Vistagram-BcMZ5M7S.js                           8.52 kB │ gzip:   2.89 kB
+dist/assets/MPTQuestionBank-Cdgq26gB.js                     8.90 kB │ gzip:   3.77 kB
+dist/assets/MptEntrance-F6v4SZvt.js                         9.08 kB │ gzip:   3.59 kB
+dist/assets/AdminLogin-BIJQp6pD.js                          9.15 kB │ gzip:   2.90 kB
+dist/assets/ResetPreparationPanel-BgpJBYS4.js               9.28 kB │ gzip:   3.56 kB
+dist/assets/MptApplication-DTifrMFJ.js                      9.30 kB │ gzip:   3.46 kB
+dist/assets/Progress-CzTqOGQE.js                            9.34 kB │ gzip:   3.07 kB
+dist/assets/StudentProfileForm-B4BDZBzH.js                  9.39 kB │ gzip:   3.68 kB
+dist/assets/PastPaperOpen-n6Zp0YdA.js                       9.61 kB │ gzip:   3.24 kB
+dist/assets/vocab-ItuiHghg.js                               9.61 kB │ gzip:   3.64 kB
+dist/assets/Introduction-ClKWkQsd.js                        9.72 kB │ gzip:   3.27 kB
+dist/assets/TutorialAnnouncement-BQsXQpYd.js                9.73 kB │ gzip:   3.20 kB
+dist/assets/AnswerWriting-CqwgGncO.js                       9.84 kB │ gzip:   3.43 kB
+dist/assets/LiveThemeDemos-CMUHMAdM.js                      9.86 kB │ gzip:   3.29 kB
+dist/assets/Reading-Bl0EHEGt.js                             9.91 kB │ gzip:   3.18 kB
+dist/assets/MptArea-BrOLaX9v.js                             9.98 kB │ gzip:   3.18 kB
+dist/assets/admin-BkCXRKp7.js                              10.11 kB │ gzip:   3.45 kB
+dist/assets/MptExam-Bn2tISz7.js                            10.18 kB │ gzip:   3.84 kB
+dist/assets/StudentWorkspace-DNcgfDCB.js                   10.35 kB │ gzip:   3.73 kB
+dist/assets/CssVistaSubject-D1w8xMOM.js                    10.39 kB │ gzip:   3.59 kB
+dist/assets/Subjects-C-pb5gMB.js                           10.39 kB │ gzip:   4.07 kB
+dist/assets/RegistrationForm-2K3fUW8B.js                   10.58 kB │ gzip:   4.01 kB
+dist/assets/LuckyDraw-SLFLfeGM.js                          10.66 kB │ gzip:   3.47 kB
+dist/assets/MptResult-DVquXgsB.js                          10.72 kB │ gzip:   3.36 kB
+dist/assets/SubjectSelector-BfsK5B1Q.js                    10.94 kB │ gzip:   3.69 kB
+dist/assets/English-BlR6vvna.js                            11.00 kB │ gzip:   3.72 kB
+dist/assets/QuizEngine-DuBib9PP.js                         11.27 kB │ gzip:   3.90 kB
+dist/assets/Css2026Result-DsWljtVK.js                      11.29 kB │ gzip:   3.46 kB
+dist/assets/EssayThemeDetail-Bm41bqN_.js                   11.52 kB │ gzip:   3.66 kB
+dist/assets/Account-w4hIVEvl.js                            11.62 kB │ gzip:   4.38 kB
+dist/assets/NoteViewer-B1pUc7tT.js                         11.68 kB │ gzip:   3.98 kB
+dist/assets/AnswerEvaluation-CtOGster.js                   11.87 kB │ gzip:   3.99 kB
+dist/assets/GKWorld-BZ8uqOI5.js                            12.12 kB │ gzip:   4.64 kB
+dist/assets/PmsVista-CDpYgIuY.js                           12.53 kB │ gzip:   3.99 kB
+dist/assets/CssSubjectMcqs-RCKbyxRq.js                     12.56 kB │ gzip:   4.29 kB
+dist/assets/CssPastPaperAnalysis-DkO3Dl0R.js               12.57 kB │ gzip:   4.26 kB
+dist/assets/PastPapers-dx6pgTh3.js                         13.46 kB │ gzip:   4.65 kB
+dist/assets/VistagramArticle-CIiVi5Mz.js                   14.04 kB │ gzip:   4.29 kB
+dist/assets/StudentProfilePanel-Ca0ouvdT.js                14.53 kB │ gzip:   5.29 kB
+dist/assets/ScheduledSyllabusBoard-BkWVBKwT.js             14.87 kB │ gzip:   4.52 kB
+dist/assets/GrammarVocab-Bw4JDUUb.js                       15.40 kB │ gzip:   4.67 kB
+dist/assets/search-Cct63Qpg.js                             15.41 kB │ gzip:   5.19 kB
+dist/assets/Workspace-CuNLdBqQ.js                          16.55 kB │ gzip:   5.12 kB
+dist/assets/useExamIntelligence-NN7KosWd.js                16.79 kB │ gzip:   6.59 kB
+dist/assets/islamic-references-index-DEIE6FHH.js           17.40 kB │ gzip:   5.79 kB
+dist/assets/astronomy-DmApbhEb.js                          17.44 kB │ gzip:   3.40 kB
+dist/assets/ScheduledSyllabusBoard-w2qDmOuA.js             17.65 kB │ gzip:   6.16 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+dist/assets/CurrentAffairs-UI9LBsEt.js                     18.56 kB │ gzip:   5.76 kB
+dist/assets/Expression-GuFp7U0Z.js                         19.99 kB │ gzip:   6.17 kB
+dist/assets/VistaJournal-BwDNV0XT.js                       21.84 kB │ gzip:   5.55 kB
+dist/assets/ResearchResources-pt5bRioq.js                  22.05 kB │ gzip:   6.89 kB
+dist/assets/CssEligibilityCalculator-Bwgne2ax.js           22.16 kB │ gzip:   6.61 kB
+dist/assets/vistaGuideModel-hKz4UfnG.js                    23.28 kB │ gzip:   9.20 kB
+dist/assets/StartCSS-CpRdjarT.js                           23.42 kB │ gzip:   8.39 kB
+dist/assets/AnswerPerformance-D88u0XGu.js                  23.83 kB │ gzip:   6.77 kB
+dist/assets/StudyTools-aDumzzb9.js                         24.26 kB │ gzip:   7.13 kB
+dist/assets/Games-BHLAop7O.js                              25.17 kB │ gzip:   8.48 kB
+dist/assets/utils-r1caayW5.js                              25.56 kB │ gzip:   8.21 kB
+dist/assets/syllabus-BCbOif_B.js                           26.57 kB │ gzip:   7.66 kB
+dist/assets/Workspace-ChVbFUfT.js                          26.73 kB │ gzip:   8.24 kB
+dist/assets/OneLinerGK-DNAMcioF.js                         27.55 kB │ gzip:   7.87 kB
+dist/assets/Guide-CnyL6l7r.js                              29.88 kB │ gzip:  10.61 kB
+dist/assets/MyVistaNotes-wo6DICbJ.js                       30.38 kB │ gzip:   9.65 kB
+dist/assets/MPTPrep-DEiRtZq2.js                            30.64 kB │ gzip:   9.39 kB
+dist/assets/TestSeries-Chs-Icif.js                         31.62 kB │ gzip:   9.40 kB
+dist/assets/purify.es-C0BT2abt.js                          31.67 kB │ gzip:  12.21 kB
+dist/assets/LegalTrust-C4nRS1lc.js                         33.66 kB │ gzip:  10.28 kB
+dist/assets/Studio-DUPlaYQO.js                             34.82 kB │ gzip:   9.43 kB
+dist/assets/VistaStudyGuide-u2AK7ywT.js                    35.21 kB │ gzip:  10.77 kB
+dist/assets/dialog-6F1TCHCW.js                             35.40 kB │ gzip:  11.84 kB
+dist/assets/essay-themes-index-XxmGnCys.js                 36.69 kB │ gzip:   4.54 kB
+dist/assets/ExamIntelligence-DT-YgpR1.js                   37.09 kB │ gzip:   9.14 kB
+dist/assets/optional-notes-index-Dx-wKDw7.js               38.07 kB │ gzip:  10.77 kB
+dist/assets/AnswerTimer-DcHxka9l.js                        40.29 kB │ gzip:  12.10 kB
+dist/assets/FpscSyllabus-xK8MI9vY.js                       44.95 kB │ gzip:  10.57 kB
+dist/assets/PunjabTrees-7jvXmsH3.js                        61.61 kB │ gzip:  19.10 kB
+dist/assets/journalTranscripts.generated-CNLaV4av.js       65.75 kB │ gzip:  25.46 kB
+dist/assets/Precis-CzOQenm9.js                             68.91 kB │ gzip:  20.80 kB
+dist/assets/FitnessCoach-TR9nm9Vv.js                       76.72 kB │ gzip:  23.78 kB
+dist/assets/Course-I2TWaqLd.js                             77.50 kB │ gzip:  22.43 kB
+dist/assets/Learning-B85iADfU.js                           84.67 kB │ gzip:  21.59 kB
+dist/assets/installIdioms-CdMX9PIP.js                      89.49 kB │ gzip:  26.45 kB
+dist/assets/ui-DLGpehwi.js                                 97.00 kB │ gzip:  28.48 kB
+dist/assets/GKQuiz-BMWyj7Hm.js                            120.32 kB │ gzip:  41.62 kB
+dist/assets/islamic-history-qP-0NfgW.js                   121.18 kB │ gzip:  25.69 kB
+dist/assets/Factbook-B8caf9s0.js                          163.34 kB │ gzip:  40.62 kB
+dist/assets/css-vista-syllabus-WwFf9n_g.js                168.29 kB │ gzip:  57.76 kB
+dist/assets/Admin-Cv8uchGc.js                             172.89 kB │ gzip:  42.59 kB
+dist/assets/pastPapers-xQkEqyaf.js                        231.82 kB │ gzip:  19.29 kB
+dist/assets/islamiat-D9E9KefI.js                          279.19 kB │ gzip:  51.61 kB
+dist/assets/pmsVistaPublic.generated-C3KxdWgt.js          338.42 kB │ gzip: 106.16 kB
+dist/assets/LanguageGrammar-DpWmy-uN.js                   347.10 kB │ gzip:  88.03 kB
+dist/assets/geography-CwkdBwwG.js                         364.42 kB │ gzip:  62.19 kB
+dist/assets/english-language-BVkpvBtj.js                  366.58 kB │ gzip:  65.91 kB
+dist/assets/computer-CDDmGoUa.js                          432.64 kB │ gzip:  80.64 kB
+dist/assets/xlsx-YQ4lDkt_.js                              499.54 kB │ gzip: 162.96 kB
+dist/assets/index-Dnt8Gqgf.js                             532.29 kB │ gzip: 168.27 kB
+dist/assets/pakistan-affairs-BNCWjYfN.js                  552.86 kB │ gzip:  97.92 kB
+dist/assets/LegacyWork-HhAr4bMj.js                        584.37 kB │ gzip: 170.73 kB
+dist/assets/mock-bank-Cx7f_K4h.js                         613.24 kB │ gzip: 122.75 kB
+dist/assets/science-health-BV9p8cJ2.js                    696.97 kB │ gzip: 133.02 kB
+dist/assets/vocabulary_1500-DLDrp8S3.js                 1,180.41 kB │ gzip: 173.16 kB
+dist/assets/general-knowledge-Byg9V581.js               2,643.06 kB │ gzip: 501.51 kB
+✓ built in 17.17s
+MPT official series 37e077d8e04f860f (editorial release 8): exported 37 audited paper(s).
+{
+  "gate": "exported",
+  "dir": "dist/api/_mpt_papers",
+  "series": "37e077d8e04f860f",
+  "papers": 37,
+  "identicalToAudited": true
+}
+MPT release gate PASS
+Prepared static Hostinger assets for https://www.css-vista.com.
+Prerendered real page content for 141 exact routes from the application components: 126 indexable (median 1236 words of primary content), 15 deliberately noindex but fully served.
+CONTENT NOTICE: /contact renders 144 words of unique primary content. Verify it still answers its own title.
+Strengthened 782 individual past-paper pages and 24 collection pages; 373 CSS paper pages received source-backed question samples.
+Generated 79 crawlable Islamic Studies reference pages from the real components (7 chapters, 72 topics, 1382 references, median 3961 words each); 79 indexable.
+CONTENT NOTICE: /study-material/optional/pure-mathematics (53 words) is served but left out of search - too little page-specific content.
+Generated 373 crawlable optional-subject note pages from the real components (34 subjects, 339 topics, median 1114 words each); 372 indexable.
+Restored direct public readers for 172 existing Vistagram posts; noindex, ad-disabled, no sitemap additions.
+Added first-paint styling to 917 prerendered HTML pages while keeping crawler-visible content available.
+Reinforced CSS Vista brand homepage and added a visible home-brand link to 1007 indexable SEO pages.
+AdSense HTML policy applied: 496 eligible documents retain the loader; 1186 protected documents do not.
+Split 1008 indexable URLs into sitemap index: core=577, gk=42, collections=24, papers=365.
+Current affairs: 64 validated editions; protected PHP release packaged.
+Deployment fingerprint written for a205f45e640ae20e3f92d54349a62eb7089d27a8.
+Book Summaries retired: public catalogue/covers/readers removed; old URLs return 410; source and personal records retained.
+PASS Book Summaries removal: Gone routes, noindex/ad-free notice, no public data/covers/readers/client chunk, no sitemap or home links.
+Hostinger SEO artifact audit passed: core=577 (Book Summaries retired; 79 Islamic reference pages, 372 of 373 optional-notes pages), gk=42, collections=24, papers=365; reinforced CSS Vista homepage signals and canonical routing verified.
+Search-readiness audit passed: 1682 application pages; unique metadata, valid JSON-LD dates, 5 parsed sitemap files and 1008 unique sitemap URLs. Editorial quality and Google indexing require separate review.
+Route integrity verified: 208 registry routes, 4 redirect(s), 5 nonexistent URLs return a genuine 404, and all 1008 sitemap URLs resolve, are indexable and are self-canonical.
+Internal link audit passed: 67941 first-party links across 1685 generated pages all resolve.
+Duplicate/thin content audit passed: 1008 indexable pages, median 559 words of primary content, no pair above 90% similarity.

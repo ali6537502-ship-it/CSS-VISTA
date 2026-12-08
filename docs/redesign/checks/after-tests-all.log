@@ -1,0 +1,3125 @@
+
+> css-vista@1.0.0 test:all
+> npm run test:seo && npm run test:editorial && npm run test:ads && npm run test:factbook && npm run test:pagination && npm run test:navigation && npm run test:intelligence && npm run test:css-2026-result && npm run test:css-eligibility && npm run test:mpt && npm run test:mpt-release && npm run test:routes && npm run test:essay-themes && npm run test:islamic-references && npm run test:optional-notes && npm run test:grammar && npm run test:grammar-v5 && npm run test:precis && npm run test:answer-timer && npm run test:workspace && npm run test:gsa-tutor && npm run test:tutorial-video
+
+
+> css-vista@1.0.0 test:seo
+> node --test tests/searchReadiness.test.mjs tests/studyMaterialSeo.test.mjs tests/subjectSelection.test.ts tests/mcqAudit.test.mjs tests/pastPaperCollectionQuality.test.mjs
+
+TAP version 13
+# Subtest: generic instruction stems with different choices remain distinct educational questions
+ok 1 - generic instruction stems with different choices remain distinct educational questions
+  ---
+  duration_ms: 1.2564
+  type: 'test'
+  ...
+# Subtest: duplicates are detected despite whitespace, capitalization and answer-choice reordering
+ok 2 - duplicates are detected despite whitespace, capitalization and answer-choice reordering
+  ---
+  duration_ms: 0.2799
+  type: 'test'
+  ...
+# Subtest: historical Islamiyat quarantine rejects original source rows while preserving reused IDs
+ok 3 - historical Islamiyat quarantine rejects original source rows while preserving reused IDs
+  ---
+  duration_ms: 14.7295
+  type: 'test'
+  ...
+# Subtest: cross-ID historical content matches remain explicit editorial review candidates
+ok 4 - cross-ID historical content matches remain explicit editorial review candidates
+  ---
+  duration_ms: 2.5541
+  type: 'test'
+  ...
+# Subtest: a genuinely short single-paper archive qualifies through its real resources and facts
+ok 5 - a genuinely short single-paper archive qualifies through its real resources and facts
+  ---
+  duration_ms: 5.8823
+  type: 'test'
+  ...
+# Subtest: missing, extra and wrong paper links fail source membership validation
+ok 6 - missing, extra and wrong paper links fail source membership validation
+  ---
+  duration_ms: 1.4074
+  type: 'test'
+  ...
+# Subtest: wrong examination/year identity and missing main content fail
+ok 7 - wrong examination/year identity and missing main content fail
+  ---
+  duration_ms: 1.3541
+  type: 'test'
+  ...
+# Subtest: blank or explicitly hidden resource links fail
+ok 8 - blank or explicitly hidden resource links fail
+  ---
+  duration_ms: 0.6309
+  type: 'test'
+  ...
+# Subtest: fabricated counts or unsourced archives fail even with working links
+ok 9 - fabricated counts or unsourced archives fail even with working links
+  ---
+  duration_ms: 0.5261
+  type: 'test'
+  ...
+# Subtest: other page families never receive this exception
+ok 10 - other page families never receive this exception
+  ---
+  duration_ms: 0.1751
+  type: 'test'
+  ...
+# Subtest: valid artifact with an independently useful short main passes without a word target
+ok 11 - valid artifact with an independently useful short main passes without a word target
+  ---
+  duration_ms: 161.3693
+  type: 'test'
+  ...
+# Subtest: 404 noindex page can omit a canonical while indexable pages cannot
+ok 12 - 404 noindex page can omit a canonical while indexable pages cannot
+  ---
+  duration_ms: 260.6204
+  type: 'test'
+  ...
+# Subtest: duplicate canonicals and conflicting Googlebot directives fail
+ok 13 - duplicate canonicals and conflicting Googlebot directives fail
+  ---
+  duration_ms: 204.5425
+  type: 'test'
+  ...
+# Subtest: conflicting Open Graph and route JSON-LD URLs fail
+ok 14 - conflicting Open Graph and route JSON-LD URLs fail
+  ---
+  duration_ms: 230.5795
+  type: 'test'
+  ...
+# Subtest: invalid structured data and invalid/future dates fail
+ok 15 - invalid structured data and invalid/future dates fail
+  ---
+  duration_ms: 421.9749
+  type: 'test'
+  ...
+# Subtest: indexable missing main and retired collection filler fail
+ok 16 - indexable missing main and retired collection filler fail
+  ---
+  duration_ms: 252.015
+  type: 'test'
+  ...
+# Subtest: malformed XML, wrong namespace, and missing children fail
+ok 17 - malformed XML, wrong namespace, and missing children fail
+  ---
+  duration_ms: 345.6415
+  type: 'test'
+  ...
+# Subtest: duplicate URLs across children and duplicate child references fail
+ok 18 - duplicate URLs across children and duplicate child references fail
+  ---
+  duration_ms: 233.2493
+  type: 'test'
+  ...
+# Subtest: alternate origins, fragments, and misleading lastmod fail
+ok 19 - alternate origins, fragments, and misleading lastmod fail
+  ---
+  duration_ms: 424.2935
+  type: 'test'
+  ...
+# Subtest: sitemaps exceeding the 50,000-entry limit fail
+ok 20 - sitemaps exceeding the 50,000-entry limit fail
+  ---
+  duration_ms: 190.423
+  type: 'test'
+  ...
+# Subtest: DTD and entity declarations fail instead of expanding untrusted XML
+ok 21 - DTD and entity declarations fail instead of expanding untrusted XML
+  ---
+  duration_ms: 127.3715
+  type: 'test'
+  ...
+# Subtest: study-material schema describes real pages with canonical, ordered breadcrumbs
+ok 22 - study-material schema describes real pages with canonical, ordered breadcrumbs
+  ---
+  duration_ms: 20.4671
+  type: 'test'
+  ...
+# Subtest: RouteSeo retains study-material schema on hydration and replaces it on navigation
+ok 23 - RouteSeo retains study-material schema on hydration and replaces it on navigation
+  ---
+  duration_ms: 47.8196
+  type: 'test'
+  ...
+# Subtest: non-study routes do not request the study metadata indexes
+ok 24 - non-study routes do not request the study metadata indexes
+  ---
+  duration_ms: 18.044
+  type: 'test'
+  ...
+# Subtest: a delayed study import preserves the prerendered head and cannot replace a later route
+ok 25 - a delayed study import preserves the prerendered head and cannot replace a later route
+  ---
+  duration_ms: 19.3125
+  type: 'test'
+  ...
+# Subtest: a canceled failed metadata import cannot refresh or alter the next route
+ok 26 - a canceled failed metadata import cannot refresh or alter the next route
+  ---
+  duration_ms: 19.2503
+  type: 'test'
+  ...
+# Subtest: an active metadata import failure preserves valid static metadata and uses chunk recovery
+ok 27 - an active metadata import failure preserves valid static metadata and uses chunk recovery
+  ---
+  duration_ms: 18.7932
+  type: 'test'
+  ...
+# Subtest: deferred study metadata retains tracking-query and noindex policy
+ok 28 - deferred study metadata retains tracking-query and noindex policy
+  ---
+  duration_ms: 15.1622
+  type: 'test'
+  ...
+# Subtest: full official catalog generates 600 rather than the previous all-groups 900
+ok 29 - full official catalog generates 600 rather than the previous all-groups 900
+  ---
+  duration_ms: 4.121
+  type: 'test'
+  ...
+# Subtest: a higher-ranked 200-mark Group II subject is retained
+ok 30 - a higher-ranked 200-mark Group II subject is retained
+  ---
+  duration_ms: 0.9461
+  type: 'test'
+  ...
+# Subtest: two preferred 100-mark Group II subjects outrank an available 200-mark subject
+ok 31 - two preferred 100-mark Group II subjects outrank an available 200-mark subject
+  ---
+  duration_ms: 1.2996
+  type: 'test'
+  ...
+# Subtest: Group II may be omitted when four preferred 100-mark groups follow Group I
+ok 32 - Group II may be omitted when four preferred 100-mark groups follow Group I
+  ---
+  duration_ms: 0.55
+  type: 'test'
+  ...
+# Subtest: Group I may be omitted when Group II and four other groups are preferred
+ok 33 - Group I may be omitted when Group II and four other groups are preferred
+  ---
+  duration_ms: 0.6554
+  type: 'test'
+  ...
+# Subtest: selection backtracks from an incomplete Group II pair to a feasible 600
+ok 34 - selection backtracks from an incomplete Group II pair to a feasible 600
+  ---
+  duration_ms: 0.2598
+  type: 'test'
+  ...
+# Subtest: a missing 600-mark combination is explicitly invalid
+ok 35 - a missing 600-mark combination is explicitly invalid
+  ---
+  duration_ms: 0.3906
+  type: 'test'
+  ...
+# Subtest: validation rejects two distinct subjects from the same single-subject group even at 600
+ok 36 - validation rejects two distinct subjects from the same single-subject group even at 600
+  ---
+  duration_ms: 0.1261
+  type: 'test'
+  ...
+# Subtest: validation rejects duplicate subjects, and builder deduplicates its ranked input
+ok 37 - validation rejects duplicate subjects, and builder deduplicates its ranked input
+  ---
+  duration_ms: 0.8862
+  type: 'test'
+  ...
+# Subtest: validation rejects a lone 100-mark Group II subject and a mixed 200+100 choice
+ok 38 - validation rejects a lone 100-mark Group II subject and a mixed 200+100 choice
+  ---
+  duration_ms: 0.4669
+  type: 'test'
+  ...
+# Subtest: validation rejects malformed groups or marks
+ok 39 - validation rejects malformed groups or marks
+  ---
+  duration_ms: 0.2005
+  type: 'test'
+  ...
+# Subtest: alternate ranking produces a different legal combination without mutating the catalog
+ok 40 - alternate ranking produces a different legal combination without mutating the catalog
+  ---
+  duration_ms: 1.1787
+  type: 'test'
+  ...
+# Subtest: partial optional study selection is allowed without claiming a valid FPSC examination combination
+ok 41 - partial optional study selection is allowed without claiming a valid FPSC examination combination
+  ---
+  duration_ms: 0.667
+  type: 'test'
+  ...
+# Subtest: partial study permission never overrides duplicate, group or maximum marks rules
+ok 42 - partial study permission never overrides duplicate, group or maximum marks rules
+  ---
+  duration_ms: 0.3547
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2959.7494
+
+> css-vista@1.0.0 test:editorial
+> node --test tests/bookEditorial.test.mjs tests/mcqEditorial.test.mjs tests/journalTranscripts.test.ts && python3 tests/editorial/test_optional_note_reviews.py
+
+TAP version 13
+# Subtest: all existing book identities and source bodies remain usable with reviewed wording
+ok 1 - all existing book identities and source bodies remain usable with reviewed wording
+  ---
+  duration_ms: 2.1236
+  type: 'test'
+  ...
+# Subtest: unverified wording is qualified in the reader and in copied quotations
+ok 2 - unverified wording is qualified in the reader and in copied quotations
+  ---
+  duration_ms: 0.411
+  type: 'test'
+  ...
+# Subtest: an exact ebook sentence retains a file locator without inventing print pagination
+ok 3 - an exact ebook sentence retains a file locator without inventing print pagination
+  ---
+  duration_ms: 0.2639
+  type: 'test'
+  ...
+# Subtest: related primary pages do not certify quotations from a named book
+ok 4 - related primary pages do not certify quotations from a named book
+  ---
+  duration_ms: 0.178
+  type: 'test'
+  ...
+# Subtest: a changed source quotation requires renewed review instead of stale substitution
+ok 5 - a changed source quotation requires renewed review instead of stale substitution
+  ---
+  duration_ms: 0.57
+  type: 'test'
+  ...
+# Subtest: verified original text has its actual translation and chapter citation
+ok 6 - verified original text has its actual translation and chapter citation
+  ---
+  duration_ms: 0.2244
+  type: 'test'
+  ...
+# Subtest: On War uses the explicitly identified Graham version without rewriting commentary
+ok 7 - On War uses the explicitly identified Graham version without rewriting commentary
+  ---
+  duration_ms: 0.1953
+  type: 'test'
+  ...
+# Subtest: book source metadata is deterministic and agrees with the editorial ledger
+ok 8 - book source metadata is deterministic and agrees with the editorial ledger
+  ---
+  duration_ms: 72.7824
+  type: 'test'
+  ...
+# Subtest: a verified university identity is visible without certifying the book quotation
+ok 9 - a verified university identity is visible without certifying the book quotation
+  ---
+  duration_ms: 0.602
+  type: 'test'
+  ...
+# Subtest: newly traced clauses remain excerpts when displayed and copied with study commentary
+ok 10 - newly traced clauses remain excerpts when displayed and copied with study commentary
+  ---
+  duration_ms: 0.8666
+  type: 'test'
+  ...
+# Subtest: books without a quotation can have a real bibliography without inventing a quote
+ok 11 - books without a quotation can have a real bibliography without inventing a quote
+  ---
+  duration_ms: 0.2414
+  type: 'test'
+  ...
+# Subtest: newly located passages keep their omissions and edition visible
+ok 12 - newly located passages keep their omissions and edition visible
+  ---
+  duration_ms: 0.1921
+  type: 'test'
+  ...
+# Subtest: the summary cannot claim more book verification than the individual evidence supports
+ok 13 - the summary cannot claim more book verification than the individual evidence supports
+  ---
+  duration_ms: 8.9978
+  type: 'test'
+  ...
+# Subtest: a missing or unsuccessful source cannot support a verified identity
+ok 14 - a missing or unsuccessful source cannot support a verified identity
+  ---
+  duration_ms: 5.4962
+  type: 'test'
+  ...
+# Subtest: every preserved Journal article has matching text, byline, image order and original archive date
+ok 15 - every preserved Journal article has matching text, byline, image order and original archive date
+  ---
+  duration_ms: 22.1854
+  type: 'test'
+  ...
+# Subtest: multi-column transcripts reunite source sentences in reading order
+ok 16 - multi-column transcripts reunite source sentences in reading order
+  ---
+  duration_ms: 0.4248
+  type: 'test'
+  ...
+# Subtest: external publication is not asserted without a verified original publication URL
+ok 17 - external publication is not asserted without a verified original publication URL
+  ---
+  duration_ms: 0.2217
+  type: 'test'
+  ...
+# Subtest: dated clarifications preserve the original Pacific and Eid text and remain separate from historical publication dates
+ok 18 - dated clarifications preserve the original Pacific and Eid text and remain separate from historical publication dates
+  ---
+  duration_ms: 0.886
+  type: 'test'
+  ...
+# Subtest: Eid calendar clarification records Sunday without inventing a replacement event date
+ok 19 - Eid calendar clarification records Sunday without inventing a replacement event date
+  ---
+  duration_ms: 0.2764
+  type: 'test'
+  ...
+# Subtest: historical climate figures retain the observed study period and regional case-study scope
+ok 20 - historical climate figures retain the observed study period and regional case-study scope
+  ---
+  duration_ms: 0.2677
+  type: 'test'
+  ...
+# Subtest: workforce and violence statistics cannot silently become a current population-wide prevalence estimate
+ok 21 - workforce and violence statistics cannot silently become a current population-wide prevalence estimate
+  ---
+  duration_ms: 0.3727
+  type: 'test'
+  ...
+# Subtest: procurement and a Senate request are distinguished from findings about a specific strike
+ok 22 - procurement and a Senate request are distinguished from findings about a specific strike
+  ---
+  duration_ms: 0.242
+  type: 'test'
+  ...
+# Subtest: the real generator refuses unsafe or unexplained verification endpoints
+ok 23 - the real generator refuses unsafe or unexplained verification endpoints
+  ---
+  duration_ms: 129.0955
+  type: 'test'
+  ...
+# Subtest: each real archive article has exact metadata and unknown slugs fail closed
+ok 24 - each real archive article has exact metadata and unknown slugs fail closed
+  ---
+  duration_ms: 1.0949
+  type: 'test'
+  ...
+# Subtest: the bounded editorial ledger matches both copies and preserves question identity
+ok 25 - the bounded editorial ledger matches both copies and preserves question identity
+  ---
+  duration_ms: 48.1694
+  type: 'test'
+  ...
+# Subtest: number-series explanations fit every given term, the missing position and the keyed option
+ok 26 - number-series explanations fit every given term, the missing position and the keyed option
+  ---
+  duration_ms: 1.0745
+  type: 'test'
+  ...
+# Subtest: the confirmed analogy correction has evidence and does not rewrite stored attempts
+ok 27 - the confirmed analogy correction has evidence and does not rewrite stored attempts
+  ---
+  duration_ms: 0.4988
+  type: 'test'
+  ...
+# Subtest: ambiguous source questions stay intact and are not counted as completed repairs
+ok 28 - ambiguous source questions stay intact and are not counted as completed repairs
+  ---
+  duration_ms: 8.3487
+  type: 'test'
+  ...
+# Subtest: review application refuses source drift and differing public/bundled copies before writing
+ok 29 - review application refuses source drift and differing public/bundled copies before writing
+  ---
+  duration_ms: 20.2014
+  type: 'test'
+  ...
+# Subtest: the review tool cannot silently change options, wording or an undocumented answer
+ok 30 - the review tool cannot silently change options, wording or an undocumented answer
+  ---
+  duration_ms: 0.2818
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 311.1845
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.022s
+
+OK
+
+> css-vista@1.0.0 test:ads
+> node --test tests/adPolicy.test.ts tests/privacyChoices.test.ts
+
+TAP version 13
+# Subtest: publisher ID is the verified CSS Vista publisher
+ok 1 - publisher ID is the verified CSS Vista publisher
+  ---
+  duration_ms: 1.5816
+  type: 'test'
+  ...
+# Subtest: the official AdSense loader is present once in the initial document head
+ok 2 - the official AdSense loader is present once in the initial document head
+  ---
+  duration_ms: 6.8624
+  type: 'test'
+  ...
+# Subtest: homepage allows Auto Ads below its protected top while manual units stay disabled
+ok 3 - homepage allows Auto Ads below its protected top while manual units stay disabled
+  ---
+  duration_ms: 0.523
+  type: 'test'
+  ...
+# Subtest: homepage exposes a stable Auto Ads excluded-area boundary around search and hero
+ok 4 - homepage exposes a stable Auto Ads excluded-area boundary around search and hero
+  ---
+  duration_ms: 1.2247
+  type: 'test'
+  ...
+# Subtest: advertising is independent of indexability while thin surfaces fail closed
+ok 5 - advertising is independent of indexability while thin surfaces fail closed
+  ---
+  duration_ms: 1.0195
+  type: 'test'
+  ...
+# Subtest: account management, personal navigation and practice stay ad-free with their existing noindex policy
+ok 6 - account management, personal navigation and practice stay ad-free with their existing noindex policy
+  ---
+  duration_ms: 1.5375
+  type: 'test'
+  ...
+# Subtest: hibernated MPT overview and all assessment routes remain ad-free
+ok 7 - hibernated MPT overview and all assessment routes remain ad-free
+  ---
+  duration_ms: 0.6023
+  type: 'test'
+  ...
+# Subtest: only substantial publisher content can opt into advertising
+ok 8 - only substantial publisher content can opt into advertising
+  ---
+  duration_ms: 0.3397
+  type: 'test'
+  ...
+# Subtest: authentication transactions, admin, assessments and viewers stay ad-free
+ok 9 - authentication transactions, admin, assessments and viewers stay ad-free
+  ---
+  duration_ms: 2.8083
+  type: 'test'
+  ...
+# Subtest: transaction, error and loading states suppress ads on an otherwise eligible route
+ok 10 - transaction, error and loading states suppress ads on an otherwise eligible route
+  ---
+  duration_ms: 0.9709
+  type: 'test'
+  ...
+# Subtest: substantial public content is Auto Ads eligible and manual units stay off until audited
+ok 11 - substantial public content is Auto Ads eligible and manual units stay off until audited
+  ---
+  duration_ms: 0.4149
+  type: 'test'
+  ...
+# Subtest: the unfinished lecture route is noindex and out of the sitemap but remains usable
+ok 12 - the unfinished lecture route is noindex and out of the sitemap but remains usable
+  ---
+  duration_ms: 0.1466
+  type: 'test'
+  ...
+# Subtest: the mixed current-affairs page stays ad-free because it contains an active MCQ state
+ok 13 - the mixed current-affairs page stays ad-free because it contains an active MCQ state
+  ---
+  duration_ms: 0.3173
+  type: 'test'
+  ...
+# Subtest: vignettes are blocked for protected destinations and sensitive controls
+ok 14 - vignettes are blocked for protected destinations and sensitive controls
+  ---
+  duration_ms: 0.3364
+  type: 'test'
+  ...
+# Subtest: signing in never makes account management or personal records into advertising inventory
+ok 15 - signing in never makes account management or personal records into advertising inventory
+  ---
+  duration_ms: 0.5241
+  type: 'test'
+  ...
+# Subtest: legacy artificial timing and page-count state is absent
+ok 16 - legacy artificial timing and page-count state is absent
+  ---
+  duration_ms: 4.7432
+  type: 'test'
+  ...
+# Subtest: the advertising layer never derives eligibility from indexability
+ok 17 - the advertising layer never derives eligibility from indexability
+  ---
+  duration_ms: 0.9848
+  type: 'test'
+  ...
+# Subtest: privacy and policy pages are discoverable from the global footer navigation
+ok 18 - privacy and policy pages are discoverable from the global footer navigation
+  ---
+  duration_ms: 0.9811
+  type: 'test'
+  ...
+# Subtest: indexable routes have unique crawlable metadata and unknown paths fail closed
+ok 19 - indexable routes have unique crawlable metadata and unknown paths fail closed
+  ---
+  duration_ms: 0.6017
+  type: 'test'
+  ...
+# Subtest: unreviewed utility and interactive routes fail closed while the public grammar course stays ad-free
+ok 20 - unreviewed utility and interactive routes fail closed while the public grammar course stays ad-free
+  ---
+  duration_ms: 1.1416
+  type: 'test'
+  ...
+# Subtest: Auto Ads never load over a sign-in, registration or password form
+ok 21 - Auto Ads never load over a sign-in, registration or password form
+  ---
+  duration_ms: 1.1097
+  type: 'test'
+  ...
+# Subtest: the provider supplies the page state, so suppression is not inert
+ok 22 - the provider supplies the page state, so suppression is not inert
+  ---
+  duration_ms: 3.0866
+  type: 'test'
+  ...
+# Subtest: rendered loading and failures suppress public ads while account utilities remain excluded
+ok 23 - rendered loading and failures suppress public ads while account utilities remain excluded
+  ---
+  duration_ms: 0.8895
+  type: 'test'
+  ...
+# Subtest: actual loading, fatal-error and unavailable-topic views publish runtime advertising state
+ok 24 - actual loading, fatal-error and unavailable-topic views publish runtime advertising state
+  ---
+  duration_ms: 3.4011
+  type: 'test'
+  ...
+# Subtest: an executed ad library leaves the document before entering an ad-free screen
+ok 25 - an executed ad library leaves the document before entering an ad-free screen
+  ---
+  duration_ms: 0.3176
+  type: 'test'
+  ...
+# Subtest: initial, loading and same-route views cannot create an advertising refresh loop
+ok 26 - initial, loading and same-route views cannot create an advertising refresh loop
+  ---
+  duration_ms: 0.136
+  type: 'test'
+  ...
+# (node:30672) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: waits for documented readiness and uses the current API object only once
+ok 27 - waits for documented readiness and uses the current API object only once
+  ---
+  duration_ms: 1.6581
+  type: 'test'
+  ...
+# Subtest: already-ready Google queue executes synchronously
+ok 28 - already-ready Google queue executes synchronously
+  ---
+  duration_ms: 0.2473
+  type: 'test'
+  ...
+# Subtest: unavailable service times out and cannot revoke consent later
+ok 29 - unavailable service times out and cannot revoke consent later
+  ---
+  duration_ms: 0.9743
+  type: 'test'
+  ...
+# Subtest: unmounted control cancels a queued user request
+ok 30 - unmounted control cancels a queued user request
+  ---
+  duration_ms: 0.3168
+  type: 'test'
+  ...
+# Subtest: API errors produce an unavailable result without pretending consent changed
+ok 31 - API errors produce an unavailable result without pretending consent changed
+  ---
+  duration_ms: 0.3828
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 166.4785
+
+> css-vista@1.0.0 test:factbook
+> node --test tests/factbook.test.ts tests/factbookSanitizer.test.mjs
+
+TAP version 13
+# Subtest: every supported Factbook entry type has a functional definition
+ok 1 - every supported Factbook entry type has a functional definition
+  ---
+  duration_ms: 1.3545
+  type: 'test'
+  ...
+# Subtest: structured entry types start with editable rows
+ok 2 - structured entry types start with editable rows
+  ---
+  duration_ms: 0.1256
+  type: 'test'
+  ...
+# Subtest: unsafe source protocols are rejected
+ok 3 - unsafe source protocols are rejected
+  ---
+  duration_ms: 0.3686
+  type: 'test'
+  ...
+# Subtest: plain text sanitization removes nulls and enforces limits
+ok 4 - plain text sanitization removes nulls and enforces limits
+  ---
+  duration_ms: 0.1764
+  type: 'test'
+  ...
+# Subtest: searchable text covers nested fields and years
+ok 5 - searchable text covers nested fields and years
+  ---
+  duration_ms: 0.3296
+  type: 'test'
+  ...
+# Subtest: database migration enforces private ownership on every Factbook entity
+ok 6 - database migration enforces private ownership on every Factbook entity
+  ---
+  duration_ms: 1.1811
+  type: 'test'
+  ...
+# Subtest: Factbook remains a private, noindex and ad-free study tool
+ok 7 - Factbook remains a private, noindex and ad-free study tool
+  ---
+  duration_ms: 0.6232
+  type: 'test'
+  ...
+# Subtest: rich text stays inert without a browser DOM
+ok 8 - rich text stays inert without a browser DOM
+  ---
+  duration_ms: 0.7262
+  type: 'test'
+  ...
+# Subtest: unsupported DOM environments fail closed
+ok 9 - unsupported DOM environments fail closed
+  ---
+  duration_ms: 0.1495
+  type: 'test'
+  ...
+# Subtest: rich notes reject active content at every nesting depth
+ok 10 - rich notes reject active content at every nesting depth
+  ---
+  duration_ms: 64.7966
+  type: 'test'
+  ...
+# Subtest: rich notes retain useful formatting and safe external links
+ok 11 - rich notes retain useful formatting and safe external links
+  ---
+  duration_ms: 7.4863
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 764.3504
+
+> css-vista@1.0.0 test:pagination
+> node --test tests/questionPagination.test.ts
+
+TAP version 13
+# Subtest: the global question page size remains ten
+ok 1 - the global question page size remains ten
+  ---
+  duration_ms: 0.8339
+  type: 'test'
+  ...
+# Subtest: 5 questions use 1 page(s) with continuous ranges
+ok 2 - 5 questions use 1 page(s) with continuous ranges
+  ---
+  duration_ms: 0.7902
+  type: 'test'
+  ...
+# Subtest: 10 questions use 1 page(s) with continuous ranges
+ok 3 - 10 questions use 1 page(s) with continuous ranges
+  ---
+  duration_ms: 0.092
+  type: 'test'
+  ...
+# Subtest: 11 questions use 2 page(s) with continuous ranges
+ok 4 - 11 questions use 2 page(s) with continuous ranges
+  ---
+  duration_ms: 0.1475
+  type: 'test'
+  ...
+# Subtest: 20 questions use 2 page(s) with continuous ranges
+ok 5 - 20 questions use 2 page(s) with continuous ranges
+  ---
+  duration_ms: 0.1662
+  type: 'test'
+  ...
+# Subtest: 25 questions use 3 page(s) with continuous ranges
+ok 6 - 25 questions use 3 page(s) with continuous ranges
+  ---
+  duration_ms: 0.0783
+  type: 'test'
+  ...
+# Subtest: 50 questions use 5 page(s) with continuous ranges
+ok 7 - 50 questions use 5 page(s) with continuous ranges
+  ---
+  duration_ms: 0.129
+  type: 'test'
+  ...
+# Subtest: 100 questions use 10 page(s) with continuous ranges
+ok 8 - 100 questions use 10 page(s) with continuous ranges
+  ---
+  duration_ms: 0.0754
+  type: 'test'
+  ...
+# Subtest: 200 questions use 20 page(s) with continuous ranges
+ok 9 - 200 questions use 20 page(s) with continuous ranges
+  ---
+  duration_ms: 0.2386
+  type: 'test'
+  ...
+# Subtest: question navigator indices resolve to the containing page
+ok 10 - question navigator indices resolve to the containing page
+  ---
+  duration_ms: 0.3255
+  type: 'test'
+  ...
+# Subtest: pages clamp safely and smart pagination retains first, last and nearby pages
+ok 11 - pages clamp safely and smart pagination retains first, last and nearby pages
+  ---
+  duration_ms: 0.3485
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 110.2261
+
+> css-vista@1.0.0 test:navigation
+> node --test tests/navigationState.test.ts
+
+TAP version 13
+# Subtest: stored scroll positions tolerate corrupted and invalid session data
+ok 1 - stored scroll positions tolerate corrupted and invalid session data
+  ---
+  duration_ms: 1.2244
+  type: 'test'
+  ...
+# Subtest: stored scroll positions are deduplicated and bounded
+ok 2 - stored scroll positions are deduplicated and bounded
+  ---
+  duration_ms: 0.53
+  type: 'test'
+  ...
+# Subtest: navigation decisions restore only known history entries
+ok 3 - navigation decisions restore only known history entries
+  ---
+  duration_ms: 0.1257
+  type: 'test'
+  ...
+# Subtest: query-only updates preserve position while hashes and new pages receive explicit targets
+ok 4 - query-only updates preserve position while hashes and new pages receive explicit targets
+  ---
+  duration_ms: 0.1022
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96.2949
+
+> css-vista@1.0.0 test:intelligence
+> node --test tests/examIntelligence.test.ts
+
+TAP version 13
+# Subtest: empty activity never fabricates accuracy, mastery, or readiness
+ok 1 - empty activity never fabricates accuracy, mastery, or readiness
+  ---
+  duration_ms: 21.3196
+  type: 'test'
+  ...
+# Subtest: one ordinary quiz is activity but not a reliable readiness baseline
+ok 2 - one ordinary quiz is activity but not a reliable readiness baseline
+  ---
+  duration_ms: 5.6747
+  type: 'test'
+  ...
+# Subtest: weakness is shown only after the five-attempt reliability threshold
+ok 3 - weakness is shown only after the five-attempt reliability threshold
+  ---
+  duration_ms: 14.2256
+  type: 'test'
+  ...
+# Subtest: mastery requires sustained, distinct and accurate real attempts
+ok 4 - mastery requires sustained, distinct and accurate real attempts
+  ---
+  duration_ms: 6.7468
+  type: 'test'
+  ...
+# Subtest: legacy timing beside its canonical event is not double counted
+ok 5 - legacy timing beside its canonical event is not double counted
+  ---
+  duration_ms: 7.5503
+  type: 'test'
+  ...
+# Subtest: personal study plans use the requested duration without inventing tasks
+ok 6 - personal study plans use the requested duration without inventing tasks
+  ---
+  duration_ms: 6.2758
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 178.8534
+
+> css-vista@1.0.0 test:css-2026-result
+> node --test tests/css2026Result.test.ts
+
+TAP version 13
+# Subtest: CSS 2026 result metadata matches the supplied FPSC document
+ok 1 - CSS 2026 result metadata matches the supplied FPSC document
+  ---
+  duration_ms: 1.3719
+  type: 'test'
+  ...
+# Subtest: CSS 2026 result PDF is present, complete and publicly addressable
+ok 2 - CSS 2026 result PDF is present, complete and publicly addressable
+  ---
+  duration_ms: 4.0566
+  type: 'test'
+  ...
+# Subtest: CSS 2026 result page is ad-free under the central route policy
+ok 3 - CSS 2026 result page is ad-free under the central route policy
+  ---
+  duration_ms: 0.639
+  type: 'test'
+  ...
+# Subtest: the retired CSS 2026 announcement does not reappear on any route
+ok 4 - the retired CSS 2026 announcement does not reappear on any route
+  ---
+  duration_ms: 0.1659
+  type: 'test'
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 4
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 115.9246
+
+> css-vista@1.0.0 test:css-eligibility
+> node --test tests/cssEligibility.test.ts
+
+TAP version 13
+# Subtest: CE-2019 FPSC official DOB boundaries are exact and inclusive
+ok 1 - CE-2019 FPSC official DOB boundaries are exact and inclusive
+  ---
+  duration_ms: 1.6684
+  type: 'test'
+  ...
+# Subtest: CE-2027 normal age boundaries are exact
+ok 2 - CE-2027 normal age boundaries are exact
+  ---
+  duration_ms: 0.1935
+  type: 'test'
+  ...
+# Subtest: CE-2027 Rule 6 two-year upper-age relaxation boundaries are exact
+ok 3 - CE-2027 Rule 6 two-year upper-age relaxation boundaries are exact
+  ---
+  duration_ms: 0.2368
+  type: 'test'
+  ...
+# Subtest: written attempts are capped at three and MPT never consumes a written chance
+ok 4 - written attempts are capped at three and MPT never consumes a written chance
+  ---
+  duration_ms: 0.9094
+  type: 'test'
+  ...
+# Subtest: maximum usable attempts respects both statutory chances and remaining age cycles
+ok 5 - maximum usable attempts respects both statutory chances and remaining age cycles
+  ---
+  duration_ms: 0.1823
+  type: 'test'
+  ...
+# Subtest: a candidate born anywhere in 1998 has final ordinary age-eligible exam CE-2028
+ok 6 - a candidate born anywhere in 1998 has final ordinary age-eligible exam CE-2028
+  ---
+  duration_ms: 0.1601
+  type: 'test'
+  ...
+# Subtest: 2026 conceptual example distinguishes written chances from age-eligible cycles
+ok 7 - 2026 conceptual example distinguishes written chances from age-eligible cycles
+  ---
+  duration_ms: 0.3739
+  type: 'test'
+  ...
+# Subtest: two previous written attempts leave only one practically usable attempt
+ok 8 - two previous written attempts leave only one practically usable attempt
+  ---
+  duration_ms: 0.172
+  type: 'test'
+  ...
+# Subtest: leap-day, 1 January and 31 December DOBs remain calendar-safe
+ok 9 - leap-day, 1 January and 31 December DOBs remain calendar-safe
+  ---
+  duration_ms: 0.4977
+  type: 'test'
+  ...
+# Subtest: normal-to-relaxation transition changes only the age window
+ok 10 - normal-to-relaxation transition changes only the age window
+  ---
+  duration_ms: 0.4386
+  type: 'test'
+  ...
+# Subtest: underage and overage statuses are explicit
+ok 11 - underage and overage statuses are explicit
+  ---
+  duration_ms: 0.1921
+  type: 'test'
+  ...
+# Subtest: summary output is timezone-independent when the reference year is fixed
+ok 12 - summary output is timezone-independent when the reference year is fixed
+  ---
+  duration_ms: 1.4093
+  type: 'test'
+  ...
+# Subtest: invalid written-attempt counts and impossible dates are rejected
+ok 13 - invalid written-attempt counts and impossible dates are rejected
+  ---
+  duration_ms: 0.4068
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.0196
+
+> css-vista@1.0.0 test:mpt
+> node --test tests/mptState.test.ts
+
+TAP version 13
+# Subtest: state engine mirror: logged out before applications open
+ok 1 - state engine mirror: logged out before applications open
+  ---
+  duration_ms: 3.0328
+  type: 'test'
+  ...
+# Subtest: state engine mirror: logged out while applications open
+ok 2 - state engine mirror: logged out while applications open
+  ---
+  duration_ms: 0.2544
+  type: 'test'
+  ...
+# Subtest: state engine mirror: logged out once the exam has started
+ok 3 - state engine mirror: logged out once the exam has started
+  ---
+  duration_ms: 0.1038
+  type: 'test'
+  ...
+# Subtest: state engine mirror: one millisecond before applications open
+ok 4 - state engine mirror: one millisecond before applications open
+  ---
+  duration_ms: 0.1502
+  type: 'test'
+  ...
+# Subtest: state engine mirror: exactly when applications open
+ok 5 - state engine mirror: exactly when applications open
+  ---
+  duration_ms: 0.1817
+  type: 'test'
+  ...
+# Subtest: state engine mirror: one millisecond before the exam starts: still open
+ok 6 - state engine mirror: one millisecond before the exam starts: still open
+  ---
+  duration_ms: 0.0827
+  type: 'test'
+  ...
+# Subtest: state engine mirror: no applications for an ongoing mock
+ok 7 - state engine mirror: no applications for an ongoing mock
+  ---
+  duration_ms: 0.1251
+  type: 'test'
+  ...
+# Subtest: state engine mirror: no applications mid-exam
+ok 8 - state engine mirror: no applications mid-exam
+  ---
+  duration_ms: 0.0656
+  type: 'test'
+  ...
+# Subtest: state engine mirror: capacity reached
+ok 9 - state engine mirror: capacity reached
+  ---
+  duration_ms: 0.2497
+  type: 'test'
+  ...
+# Subtest: state engine mirror: capacity with one slot left
+ok 10 - state engine mirror: capacity with one slot left
+  ---
+  duration_ms: 0.3776
+  type: 'test'
+  ...
+# Subtest: state engine mirror: draft mock
+ok 11 - state engine mirror: draft mock
+  ---
+  duration_ms: 0.1692
+  type: 'test'
+  ...
+# Subtest: state engine mirror: archived mock
+ok 12 - state engine mirror: archived mock
+  ---
+  duration_ms: 0.0784
+  type: 'test'
+  ...
+# Subtest: state engine mirror: cancelled mock with application
+ok 13 - state engine mirror: cancelled mock with application
+  ---
+  duration_ms: 0.1808
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reveal case A: applied 2h before, just before reveal
+ok 14 - state engine mirror: reveal case A: applied 2h before, just before reveal
+  ---
+  duration_ms: 0.1633
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reveal case A: applied 2h before, at reveal
+ok 15 - state engine mirror: reveal case A: applied 2h before, at reveal
+  ---
+  duration_ms: 0.1246
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reveal case B: applied 5 min before, before exam open
+ok 16 - state engine mirror: reveal case B: applied 5 min before, before exam open
+  ---
+  duration_ms: 0.1706
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reveal case B: applied 5 min before, at exam open
+ok 17 - state engine mirror: reveal case B: applied 5 min before, at exam open
+  ---
+  duration_ms: 0.0978
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reveal case C: admin-extended window, applied after start, instant
+ok 18 - state engine mirror: reveal case C: admin-extended window, applied after start, instant
+  ---
+  duration_ms: 0.0697
+  type: 'test'
+  ...
+# Subtest: state engine mirror: reschedule moves the reveal
+ok 19 - state engine mirror: reschedule moves the reveal
+  ---
+  duration_ms: 0.0921
+  type: 'test'
+  ...
+# Subtest: state engine mirror: late entry one millisecond before it ends
+ok 20 - state engine mirror: late entry one millisecond before it ends
+  ---
+  duration_ms: 0.0884
+  type: 'test'
+  ...
+# Subtest: state engine mirror: absent exactly when late entry ends
+ok 21 - state engine mirror: absent exactly when late entry ends
+  ---
+  duration_ms: 0.0949
+  type: 'test'
+  ...
+# Subtest: state engine mirror: cancelled application
+ok 22 - state engine mirror: cancelled application
+  ---
+  duration_ms: 0.0898
+  type: 'test'
+  ...
+# Subtest: state engine mirror: withdrawn application while open
+ok 23 - state engine mirror: withdrawn application while open
+  ---
+  duration_ms: 0.0845
+  type: 'test'
+  ...
+# Subtest: state engine mirror: attempt in progress
+ok 24 - state engine mirror: attempt in progress
+  ---
+  duration_ms: 0.1025
+  type: 'test'
+  ...
+# Subtest: state engine mirror: attempt in progress one millisecond before expiry
+ok 25 - state engine mirror: attempt in progress one millisecond before expiry
+  ---
+  duration_ms: 0.1252
+  type: 'test'
+  ...
+# Subtest: state engine mirror: attempt expired awaiting sweeper (immediate policy)
+ok 26 - state engine mirror: attempt expired awaiting sweeper (immediate policy)
+  ---
+  duration_ms: 0.2186
+  type: 'test'
+  ...
+# Subtest: state engine mirror: submitted, immediate score
+ok 27 - state engine mirror: submitted, immediate score
+  ---
+  duration_ms: 0.0906
+  type: 'test'
+  ...
+# Subtest: state engine mirror: submitted, result card 30 min after the mock: at exam end
+ok 28 - state engine mirror: submitted, result card 30 min after the mock: at exam end
+  ---
+  duration_ms: 0.7545
+  type: 'test'
+  ...
+# Subtest: state engine mirror: submitted, result card: one millisecond before release
+ok 29 - state engine mirror: submitted, result card: one millisecond before release
+  ---
+  duration_ms: 0.1179
+  type: 'test'
+  ...
+# Subtest: state engine mirror: submitted, result card: released 30 minutes after the mock
+ok 30 - state engine mirror: submitted, result card: released 30 minutes after the mock
+  ---
+  duration_ms: 0.0885
+  type: 'test'
+  ...
+# Subtest: state engine mirror: auto-submitted, result card after release
+ok 31 - state engine mirror: auto-submitted, result card after release
+  ---
+  duration_ms: 0.0848
+  type: 'test'
+  ...
+# Subtest: state engine mirror: voided attempt without re-sit
+ok 32 - state engine mirror: voided attempt without re-sit
+  ---
+  duration_ms: 0.0769
+  type: 'test'
+  ...
+# Subtest: state engine mirror: voided attempt with re-sit granted
+ok 33 - state engine mirror: voided attempt with re-sit granted
+  ---
+  duration_ms: 0.0668
+  type: 'test'
+  ...
+# Subtest: three reveal cases from Section 1A
+ok 34 - three reveal cases from Section 1A
+  ---
+  duration_ms: 0.1875
+  type: 'test'
+  ...
+# Subtest: late entrants get only the remaining time
+ok 35 - late entrants get only the remaining time
+  ---
+  duration_ms: 0.2221
+  type: 'test'
+  ...
+# Subtest: roll number typo check matches the server Damm digit
+ok 36 - roll number typo check matches the server Damm digit
+  ---
+  duration_ms: 0.372
+  type: 'test'
+  ...
+# Subtest: every daily sitting has a distinct name and Pakistan time
+ok 37 - every daily sitting has a distinct name and Pakistan time
+  ---
+  duration_ms: 20.2845
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 152.8908
+
+> css-vista@1.0.0 test:mpt-release
+> node --test tests/mptRelease.test.mjs
+
+TAP version 13
+# Subtest: the reviewed bank has no editorial or structural problems
+ok 1 - the reviewed bank has no editorial or structural problems
+  ---
+  duration_ms: 1.164
+  type: 'test'
+  ...
+# Subtest: the checked-in series is exactly what repairing the live series rebuilds
+ok 2 - the checked-in series is exactly what repairing the live series rebuilds
+  ---
+  duration_ms: 52456.0596
+  type: 'test'
+  ...
+# Subtest: the repaired series gains exactly seven reserve papers
+ok 3 - the repaired series gains exactly seven reserve papers
+  ---
+  duration_ms: 0.439
+  type: 'test'
+  ...
+# Subtest: allocation remains unchanged and the seven additions use existing bank items
+ok 4 - allocation remains unchanged and the seven additions use existing bank items
+  ---
+  duration_ms: 44.7763
+  type: 'test'
+  ...
+# Subtest: every repaired paper passes every paper-level and series-level gate
+ok 5 - every repaired paper passes every paper-level and series-level gate
+  ---
+  duration_ms: 1263.2159
+  type: 'test'
+  ...
+# Subtest: legacy questions retain their source, with only explicit reviewed edits to upcoming papers
+ok 6 - legacy questions retain their source, with only explicit reviewed edits to upcoming papers
+  ---
+  duration_ms: 317.3224
+  type: 'test'
+  ...
+# Subtest: nothing from a held mock and no earlier-served bank question is reused
+ok 7 - nothing from a held mock and no earlier-served bank question is reused
+  ---
+  duration_ms: 82.2452
+  type: 'test'
+  ...
+# Subtest: every kept live question was read and passed by the editor review and is explained
+ok 8 - every kept live question was read and passed by the editor review and is explained
+  ---
+  duration_ms: 1.7587
+  type: 'test'
+  ...
+# Subtest: the content review preserves all papers through running Mock 17 and never invents replacements
+ok 9 - the content review preserves all papers through running Mock 17 and never invents replacements
+  ---
+  duration_ms: 8.4792
+  type: 'test'
+  ...
+# Subtest: upcoming categorical and seating answers are independently entailed by their displayed text
+ok 10 - upcoming categorical and seating answers are independently entailed by their displayed text
+  ---
+  duration_ms: 24.2908
+  type: 'test'
+  ...
+# Subtest: release identity changes if wording or explanation changes without a new answer key
+ok 11 - release identity changes if wording or explanation changes without a new answer key
+  ---
+  duration_ms: 0.2463
+  type: 'test'
+  ...
+# Subtest: every bank answer matches the verified bank and every bank item is explained
+ok 12 - every bank answer matches the verified bank and every bank item is explained
+  ---
+  duration_ms: 5.43
+  type: 'test'
+  ...
+# Subtest: papers mix accessible, moderate and challenging items like the real MPT
+ok 13 - papers mix accessible, moderate and challenging items like the real MPT
+  ---
+  duration_ms: 1.4568
+  type: 'test'
+  ...
+# Subtest: time-sensitive items carry a source, an event date inside the window and a verification date
+ok 14 - time-sensitive items carry a source, an event date inside the window and a verification date
+  ---
+  duration_ms: 0.6079
+  type: 'test'
+  ...
+# Subtest: the paper structure is the official FPSC one only
+ok 15 - the paper structure is the official FPSC one only
+  ---
+  duration_ms: 0.8198
+  type: 'test'
+  ...
+# Subtest: pattern profile covers the four recorded papers question by question
+ok 16 - pattern profile covers the four recorded papers question by question
+  ---
+  duration_ms: 0.1296
+  type: 'test'
+  ...
+# Subtest: reserve selector is deterministic and fills the official sections
+ok 17 - reserve selector is deterministic and fills the official sections
+  ---
+  duration_ms: 153.6046
+  type: 'test'
+  ...
+# Subtest: reserve selector fails rather than drop an official heading
+ok 18 - reserve selector fails rather than drop an official heading
+  ---
+  duration_ms: 49.51
+  type: 'test'
+  ...
+# Subtest: stale Current Affairs is never eligible
+ok 19 - stale Current Affairs is never eligible
+  ---
+  duration_ms: 75.334
+  type: 'test'
+  ...
+# Subtest: numeric templates are masked and numeric options are ordered naturally
+ok 20 - numeric templates are masked and numeric options are ordered naturally
+  ---
+  duration_ms: 0.1965
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 55050.7766
+
+> css-vista@1.0.0 test:routes
+> node --test tests/productionRoutes.test.ts tests/vistagramRoutes.test.mjs tests/freeLearning.test.ts tests/bookRemoval.test.mjs
+
+TAP version 13
+# PASS Book Summaries removal: Gone routes, noindex/ad-free notice, no public data/covers/readers/client chunk, no sitemap or home links.
+# Subtest: retired summary routes cannot advertise
+ok 1 - retired summary routes cannot advertise
+  ---
+  duration_ms: 2.4129
+  type: 'test'
+  ...
+# Subtest: source and saved-record implementation retained while publication is retired
+ok 2 - source and saved-record implementation retained while publication is retired
+  ---
+  duration_ms: 0.8124
+  type: 'test'
+  ...
+# Subtest: production retirement artifact blocks all old entry points
+ok 3 - production retirement artifact blocks all old entry points
+  ---
+  duration_ms: 7.2084
+  type: 'test'
+  ...
+# Subtest: every discoverable learning feature is free apart from the independent MPT hibernation
+ok 4 - every discoverable learning feature is free apart from the independent MPT hibernation
+  ---
+  duration_ms: 0.8768
+  type: 'test'
+  ...
+# Subtest: retired General Ability, payment and usage pages are absent from feature discovery
+ok 5 - retired General Ability, payment and usage pages are absent from feature discovery
+  ---
+  duration_ms: 0.7217
+  type: 'test'
+  ...
+# Subtest: the production build exists
+ok 6 - the production build exists
+  ---
+  duration_ms: 0.7917
+  type: 'test'
+  ...
+# Subtest: indexable routes are served with real content, self-canonical and indexable robots
+ok 7 - indexable routes are served with real content, self-canonical and indexable robots
+  ---
+  duration_ms: 32.6027
+  type: 'test'
+  ...
+# Subtest: PMS Vista subject pages are crawlable, self-canonical, rendered from real syllabus and included in the sitemap
+ok 8 - PMS Vista subject pages are crawlable, self-canonical, rendered from real syllabus and included in the sitemap
+  ---
+  duration_ms: 24.3329
+  type: 'test'
+  ...
+# Subtest: noindex routes remain fully served and stay out of the sitemap
+ok 9 - noindex routes remain fully served and stay out of the sitemap
+  ---
+  duration_ms: 10.6036
+  type: 'test'
+  ...
+# Subtest: past-paper pages are served, and indexed only when real questions exist
+ok 10 - past-paper pages are served, and indexed only when real questions exist
+  ---
+  duration_ms: 53.469
+  type: 'test'
+  ...
+# Subtest: year archives and GK categories resolve on direct navigation
+ok 11 - year archives and GK categories resolve on direct navigation
+  ---
+  duration_ms: 23.0407
+  type: 'test'
+  ...
+# Subtest: legacy paths redirect once, to a real destination, without looping
+ok 12 - legacy paths redirect once, to a real destination, without looping
+  ---
+  duration_ms: 1.333
+  type: 'test'
+  ...
+# Subtest: a nonexistent URL returns a genuine 404 and never a homepage soft 404
+ok 13 - a nonexistent URL returns a genuine 404 and never a homepage soft 404
+  ---
+  duration_ms: 4.153
+  type: 'test'
+  ...
+# Subtest: advertising state matches route policy across all nine page categories
+ok 14 - advertising state matches route policy across all nine page categories
+  ---
+  duration_ms: 0.751
+  type: 'test'
+  ...
+# Subtest: generated HTML keeps the loader only on substantial ad-eligible pages
+ok 15 - generated HTML keeps the loader only on substantial ad-eligible pages
+  ---
+  duration_ms: 3.3336
+  type: 'test'
+  ...
+# Subtest: AdSense ownership, ads.txt and the publisher ID are intact in the build
+ok 16 - AdSense ownership, ads.txt and the publisher ID are intact in the build
+  ---
+  duration_ms: 0.751
+  type: 'test'
+  ...
+# Subtest: every sitemap URL resolves, is indexable and is self-canonical
+ok 17 - every sitemap URL resolves, is indexable and is self-canonical
+  ---
+  duration_ms: 328.442
+  type: 'test'
+  ...
+# Subtest: MPT portal routes resolve on direct navigation, stay private and follow their ad policy
+ok 18 - MPT portal routes resolve on direct navigation, stay private and follow their ad policy
+  ---
+  duration_ms: 3.4075
+  type: 'test'
+  ...
+# Subtest: no public API endpoint is caught by an .htaccess <Files>/<FilesMatch> deny block
+ok 19 - no public API endpoint is caught by an .htaccess <Files>/<FilesMatch> deny block
+  ---
+  duration_ms: 1.9158
+  type: 'test'
+  ...
+# Subtest: retired daily PDF publication is absent while native daily briefings remain accessible
+ok 20 - retired daily PDF publication is absent while native daily briefings remain accessible
+  ---
+  duration_ms: 0.5598
+  type: 'test'
+  ...
+# Subtest: the synchronous prerender cache uses the same parsed public content as the browser reader
+ok 21 - the synchronous prerender cache uses the same parsed public content as the browser reader
+  ---
+  duration_ms: 5.8888
+  type: 'test'
+  ...
+# Subtest: every packaged public Vistagram post supports direct navigation with authentic text and existing exclusions
+ok 22 - every packaged public Vistagram post supports direct navigation with authentic text and existing exclusions
+  ---
+  duration_ms: 161.7787
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 627.0921
+
+> css-vista@1.0.0 test:essay-themes
+> node --test tests/essayThemes.test.ts
+
+TAP version 13
+# Subtest: the roadmap ships 25 themes in two tiers
+ok 1 - the roadmap ships 25 themes in two tiers
+  ---
+  duration_ms: 1.2282
+  type: 'test'
+  ...
+# Subtest: every theme carries the complete A-M research spine with content
+ok 2 - every theme carries the complete A-M research spine with content
+  ---
+  duration_ms: 0.9624
+  type: 'test'
+  ...
+# Subtest: checkpoint ids are unique across the whole roadmap
+ok 3 - checkpoint ids are unique across the whole roadmap
+  ---
+  duration_ms: 0.6176
+  type: 'test'
+  ...
+# Subtest: checkpoint ids are derived from content, so a re-import keeps a student's ticks
+ok 4 - checkpoint ids are derived from content, so a re-import keeps a student's ticks
+  ---
+  duration_ms: 0.2447
+  type: 'test'
+  ...
+# Subtest: the bundled index agrees with the full roadmap
+ok 5 - the bundled index agrees with the full roadmap
+  ---
+  duration_ms: 0.2915
+  type: 'test'
+  ...
+# Subtest: the Evidence Capture Card keeps all six source fields
+ok 6 - the Evidence Capture Card keeps all six source fields
+  ---
+  duration_ms: 0.0936
+  type: 'test'
+  ...
+# Subtest: universal research rules are stored once, not repeated per theme
+ok 7 - universal research rules are stored once, not repeated per theme
+  ---
+  duration_ms: 0.2356
+  type: 'test'
+  ...
+# Subtest: the section is signed-in only, noindex, and ad-free
+ok 8 - the section is signed-in only, noindex, and ad-free
+  ---
+  duration_ms: 0.4841
+  type: 'test'
+  ...
+# Subtest: the roadmap asset is published for the browser to fetch
+ok 9 - the roadmap asset is published for the browser to fetch
+  ---
+  duration_ms: 0.5337
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.9617
+
+> css-vista@1.0.0 test:islamic-references
+> node --test tests/islamicReferences.test.ts
+
+TAP version 13
+# Subtest: all seven CSS Islamic Studies chapters are published
+ok 1 - all seven CSS Islamic Studies chapters are published
+  ---
+  duration_ms: 1.1811
+  type: 'test'
+  ...
+# Subtest: every chapter and topic carries both an English and an Urdu title
+ok 2 - every chapter and topic carries both an English and an Urdu title
+  ---
+  duration_ms: 0.3392
+  type: 'test'
+  ...
+# Subtest: topic reference counts add up to the chapter total, with no gaps
+ok 3 - topic reference counts add up to the chapter total, with no gaps
+  ---
+  duration_ms: 41.5152
+  type: 'test'
+  ...
+# Subtest: the English and Urdu columns are never swapped
+ok 4 - the English and Urdu columns are never swapped
+  ---
+  duration_ms: 121.177
+  type: 'test'
+  ...
+# Subtest: Arabic source passages are kept out of the two language columns
+ok 5 - Arabic source passages are kept out of the two language columns
+  ---
+  duration_ms: 28.2215
+  type: 'test'
+  ...
+# Subtest: every entry carries real content
+ok 6 - every entry carries real content
+  ---
+  duration_ms: 26.6455
+  type: 'test'
+  ...
+# Subtest: verification links are preserved as real URLs
+ok 7 - verification links are preserved as real URLs
+  ---
+  duration_ms: 0.5896
+  type: 'test'
+  ...
+# Subtest: the reference bank is public, indexable and ad-eligible
+ok 8 - the reference bank is public, indexable and ad-eligible
+  ---
+  duration_ms: 0.5189
+  type: 'test'
+  ...
+# Subtest: every published topic has a data file the browser can fetch
+ok 9 - every published topic has a data file the browser can fetch
+  ---
+  duration_ms: 2.8202
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 340.4874
+
+> css-vista@1.0.0 test:optional-notes
+> node --test tests/optionalNotes.test.ts
+
+TAP version 13
+# Subtest: notes are published for subjects across all seven FPSC groups
+ok 1 - notes are published for subjects across all seven FPSC groups
+  ---
+  duration_ms: 1.4527
+  type: 'test'
+  ...
+# Subtest: every subject is a real FPSC optional subject in its declared group
+ok 2 - every subject is a real FPSC optional subject in its declared group
+  ---
+  duration_ms: 0.2773
+  type: 'test'
+  ...
+# Subtest: subject and topic slugs are unique
+ok 3 - subject and topic slugs are unique
+  ---
+  duration_ms: 0.2559
+  type: 'test'
+  ...
+# Subtest: every topic carries real content, and none swallowed its whole subject
+ok 4 - every topic carries real content, and none swallowed its whole subject
+  ---
+  duration_ms: 35.6608
+  type: 'test'
+  ...
+# Subtest: block kinds are all ones the renderer knows
+ok 5 - block kinds are all ones the renderer knows
+  ---
+  duration_ms: 32.9557
+  type: 'test'
+  ...
+# Subtest: the notes are public, indexable and ad-eligible
+ok 6 - the notes are public, indexable and ad-eligible
+  ---
+  duration_ms: 0.8514
+  type: 'test'
+  ...
+# Subtest: every published topic has a data file the browser can fetch
+ok 7 - every published topic has a data file the browser can fetch
+  ---
+  duration_ms: 12.4409
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 189.9765
+
+> css-vista@1.0.0 test:grammar
+> node --test tests/grammarState.test.ts tests/grammarPractice.test.ts tests/grammarSync.test.ts && node tests/pro/grammar-preservation.mjs && node scripts/grammar/export-catalog.mjs --check
+
+TAP version 13
+# Subtest: targeted beginners use authored warm-up and drill, while covered lessons use drill only
+ok 1 - targeted beginners use authored warm-up and drill, while covered lessons use drill only
+  ---
+  duration_ms: 3.2435
+  type: 'test'
+  ...
+# Subtest: mixed practice requires three genuinely covered lessons and balances source days
+ok 2 - mixed practice requires three genuinely covered lessons and balances source days
+  ---
+  duration_ms: 1.6323
+  type: 'test'
+  ...
+# Subtest: revision selects due and legacy-missed questions only, oldest first; future reviews remain unavailable
+ok 3 - revision selects due and legacy-missed questions only, oldest first; future reviews remain unavailable
+  ---
+  duration_ms: 0.4104
+  type: 'test'
+  ...
+# Subtest: spaced successes advance 1/3/7/14/30 days, early retries do not, and failure resets
+ok 4 - spaced successes advance 1/3/7/14/30 days, early retries do not, and failure resets
+  ---
+  duration_ms: 0.3107
+  type: 'test'
+  ...
+# Subtest: retry never changes first-response score or review, and completed history is written once
+ok 5 - retry never changes first-response score or review, and completed history is written once
+  ---
+  duration_ms: 1.7833
+  type: 'test'
+  ...
+# Subtest: saved cursor, answers, drafts, reveals and reviews survive refresh only in their owner namespace
+ok 6 - saved cursor, answers, drafts, reveals and reviews survive refresh only in their owner namespace
+  ---
+  duration_ms: 0.4766
+  type: 'test'
+  ...
+# Subtest: malformed rounds, unknown questions, options and schedules are rejected without losing legacy work
+ok 7 - malformed rounds, unknown questions, options and schedules are rejected without losing legacy work
+  ---
+  duration_ms: 0.5605
+  type: 'test'
+  ...
+# Subtest: weak-question counts require two spaced successes, retaining mistake history
+ok 8 - weak-question counts require two spaced successes, retaining mistake history
+  ---
+  duration_ms: 0.3853
+  type: 'test'
+  ...
+# Subtest: new rounds prefer lesser-used authored questions without promising a repetition-free bank
+ok 9 - new rounds prefer lesser-used authored questions without promising a repetition-free bank
+  ---
+  duration_ms: 0.4578
+  type: 'test'
+  ...
+# Subtest: guest fallback preserves legacy history without changing its key
+ok 10 - guest fallback preserves legacy history without changing its key
+  ---
+  duration_ms: 1.8465
+  type: 'test'
+  ...
+# Subtest: accounts cannot adopt guest, legacy or other-account writing
+ok 11 - accounts cannot adopt guest, legacy or other-account writing
+  ---
+  duration_ms: 0.4218
+  type: 'test'
+  ...
+# Subtest: saved step, answers, first responses, model reveals and writing survive refresh
+ok 12 - saved step, answers, first responses, model reveals and writing survive refresh
+  ---
+  duration_ms: 0.5431
+  type: 'test'
+  ...
+# Subtest: corrupt/out-of-range entries cannot create completion, hidden questions or broken navigation
+ok 13 - corrupt/out-of-range entries cannot create completion, hidden questions or broken navigation
+  ---
+  duration_ms: 0.2124
+  type: 'test'
+  ...
+# Subtest: unavailable storage and malformed JSON leave the public curriculum usable
+ok 14 - unavailable storage and malformed JSON leave the public curriculum usable
+  ---
+  duration_ms: 0.3065
+  type: 'test'
+  ...
+# Subtest: account and attempt namespaces never alias old account or guest work
+ok 15 - account and attempt namespaces never alias old account or guest work
+  ---
+  duration_ms: 1.0841
+  type: 'test'
+  ...
+# Subtest: interrupted saves retain the exact identity, base version and payload despite later edits
+ok 16 - interrupted saves retain the exact identity, base version and payload despite later edits
+  ---
+  duration_ms: 0.8164
+  type: 'test'
+  ...
+# Subtest: replayed acknowledgement cannot clear a different in-flight snapshot
+ok 17 - replayed acknowledgement cannot clear a different in-flight snapshot
+  ---
+  duration_ms: 0.1201
+  type: 'test'
+  ...
+# Subtest: fresh account history replaces clean cache; unsaved cache conflicts rather than overwrites
+ok 18 - fresh account history replaces clean cache; unsaved cache conflicts rather than overwrites
+  ---
+  duration_ms: 0.1246
+  type: 'test'
+  ...
+# Subtest: pending lost-response recovery replays before deciding that an advanced server version conflicts
+ok 19 - pending lost-response recovery replays before deciding that an advanced server version conflicts
+  ---
+  duration_ms: 0.163
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 127.7983
+PASS: all existing Grammar source checksums, 30 lessons, 480 questions and 180 correction items preserved.
+PASS: server Grammar catalog matches all authored lessons and answers.
+
+> css-vista@1.0.0 test:grammar-v5
+> node scripts/grammar-v5/build.mjs --check && node --test tests/grammarV5.test.ts tests/tutor/return.test.ts
+
+PASS: 30/30 days, 120 substantive entries, 1429 distinct tasks. 0 review warnings. 30405b4c3981b96e17d6455966255af79fbb0569594727a6e01b0162e34625b0
+TAP version 13
+# Subtest: the new edition never reads legacy answers as new mastery; backup is exact and scoped
+ok 1 - the new edition never reads legacy answers as new mastery; backup is exact and scoped
+  ---
+  duration_ms: 1.4966
+  type: 'test'
+  ...
+# Subtest: first response is immutable while repeated exposures and spaced retention remain separate
+ok 2 - first response is immutable while repeated exposures and spaced retention remain separate
+  ---
+  duration_ms: 3.1819
+  type: 'test'
+  ...
+# Subtest: round-trip retains long original writing, notes, bookmarks, self-review and exact position
+ok 3 - round-trip retains long original writing, notes, bookmarks, self-review and exact position
+  ---
+  duration_ms: 1.8394
+  type: 'test'
+  ...
+# Subtest: every scored task points to a real principle, source and genuine reinforcement; all open formats exist
+ok 4 - every scored task points to a real principle, source and genuine reinforcement; all open formats exist
+  ---
+  duration_ms: 3.9705
+  type: 'test'
+  ...
+# Subtest: saved historical assistance returns through legacy numbering while new contexts retain their edition
+ok 5 - saved historical assistance returns through legacy numbering while new contexts retain their edition
+  ---
+  duration_ms: 0.9386
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 133.7296
+
+> css-vista@1.0.0 test:precis
+> node --test tests/precis.test.ts tests/precisGuide.test.ts tests/precisWritingAnalyzer.test.ts tests/precisBook.test.ts && python3 tests/precis/test_import_handbook.py && python3 scripts/precis/check-handbook.py
+
+TAP version 13
+# Subtest: Précis counts preserve the native Unicode word convention
+ok 1 - Précis counts preserve the native Unicode word convention
+  ---
+  duration_ms: 2.2518
+  type: 'test'
+  ...
+# Subtest: Explicit length is measured separately from guidance
+ok 2 - Explicit length is measured separately from guidance
+  ---
+  duration_ms: 0.9146
+  type: 'test'
+  ...
+# Subtest: Draft keys separate users, attempts, sources and immutable versions
+ok 3 - Draft keys separate users, attempts, sources and immutable versions
+  ---
+  duration_ms: 0.231
+  type: 'test'
+  ...
+# Subtest: book is the default and legacy reading links still resolve to the same book
+ok 4 - book is the default and legacy reading links still resolve to the same book
+  ---
+  duration_ms: 0.9182
+  type: 'test'
+  ...
+# Subtest: saved writing and revision deep links remain reachable
+ok 5 - saved writing and revision deep links remain reachable
+  ---
+  duration_ms: 0.5222
+  type: 'test'
+  ...
+# Subtest: earlier positional notes and completions match only identical real source sections
+ok 6 - earlier positional notes and completions match only identical real source sections
+  ---
+  duration_ms: 10.2266
+  type: 'test'
+  ...
+# Subtest: All original teaching blocks, including tables and bullets, are preserved once
+ok 7 - All original teaching blocks, including tables and bullets, are preserved once
+  ---
+  duration_ms: 3.0936
+  type: 'test'
+  ...
+# Subtest: Pace selection partitions the whole source sequentially with no omission or duplication
+ok 8 - Pace selection partitions the whole source sequentially with no omission or duplication
+  ---
+  duration_ms: 0.7902
+  type: 'test'
+  ...
+# Subtest: Studied sections survive changes in course duration without acquiring fake completion
+ok 9 - Studied sections survive changes in course duration without acquiring fake completion
+  ---
+  duration_ms: 0.3411
+  type: 'test'
+  ...
+# Subtest: Daily question uses existing authored questions with no answer key in browser
+ok 10 - Daily question uses existing authored questions with no answer key in browser
+  ---
+  duration_ms: 0.2507
+  type: 'test'
+  ...
+# Subtest: Invalid day and section parameters fall back safely
+ok 11 - Invalid day and section parameters fall back safely
+  ---
+  duration_ms: 0.3908
+  type: 'test'
+  ...
+# Subtest: flags clear repeated words, grammar, prepositions, double comparisons and modals
+ok 12 - flags clear repeated words, grammar, prepositions, double comparisons and modals
+  ---
+  duration_ms: 10.0793
+  type: 'test'
+  ...
+# Subtest: checks detectable article, punctuation and agreement errors with an exact excerpt
+ok 13 - checks detectable article, punctuation and agreement errors with an exact excerpt
+  ---
+  duration_ms: 0.4774
+  type: 'test'
+  ...
+# Subtest: preserves qualification and contrast as review prompts rather than invented semantic errors
+ok 14 - preserves qualification and contrast as review prompts rather than invented semantic errors
+  ---
+  duration_ms: 0.3179
+  type: 'test'
+  ...
+# Subtest: checks explicit word limit and title without inventing an official score
+ok 15 - checks explicit word limit and title without inventing an official score
+  ---
+  duration_ms: 0.2668
+  type: 'test'
+  ...
+# Subtest: warns on copied extended sequences but does not treat every shared phrase as plagiarism
+ok 16 - warns on copied extended sequences but does not treat every shared phrase as plagiarism
+  ---
+  duration_ms: 0.3058
+  type: 'test'
+  ...
+# Subtest: offers selective offline spelling suggestions without claiming certainty
+ok 17 - offers selective offline spelling suggestions without claiming certainty
+  ---
+  duration_ms: 0.2513
+  type: 'test'
+  ...
+# Subtest: avoids overclaim when original contains an identical absolute statement
+ok 18 - avoids overclaim when original contains an identical absolute statement
+  ---
+  duration_ms: 0.2421
+  type: 'test'
+  ...
+# Subtest: empty answer receives an actionable prompt, not a made-up evaluation
+ok 19 - empty answer receives an actionable prompt, not a made-up evaluation
+  ---
+  duration_ms: 0.6128
+  type: 'test'
+  ...
+# Subtest: accepted owner-handbook worked models do not trigger false source or length alarms
+ok 20 - accepted owner-handbook worked models do not trigger false source or length alarms
+  ---
+  duration_ms: 2.6436
+  type: 'test'
+  ...
+# Subtest: substantially uncompressed writing still triggers a cautious length review
+ok 21 - substantially uncompressed writing still triggers a cautious length review
+  ---
+  duration_ms: 0.6024
+  type: 'test'
+  ...
+# Subtest: valid irrealis and mandative subjunctives are not agreement errors
+ok 22 - valid irrealis and mandative subjunctives are not agreement errors
+  ---
+  duration_ms: 1.6704
+  type: 'test'
+  ...
+1..22
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 150.5728
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.522s
+
+OK
+PASS: real DOCX matches 25 chapters, 33 front-matter blocks and 293 chapter blocks; six practice copies; 94/108 earlier units have a unique exact-text match. Earlier records are not rewritten.
+
+> css-vista@1.0.0 test:answer-timer
+> node --test tests/accurateCountdown.test.ts tests/answerTimerRecovery.test.ts
+
+TAP version 13
+# Subtest: countdowns derive time from a deadline instead of interval tick counts
+ok 1 - countdowns derive time from a deadline instead of interval tick counts
+  ---
+  duration_ms: 0.801
+  type: 'test'
+  ...
+# Subtest: countdowns fail safely for invalid clock values
+ok 2 - countdowns fail safely for invalid clock values
+  ---
+  duration_ms: 0.3178
+  type: 'test'
+  ...
+# Subtest: answer-writing overtime continues below zero without changing standard countdowns
+ok 3 - answer-writing overtime continues below zero without changing standard countdowns
+  ---
+  duration_ms: 0.2106
+  type: 'test'
+  ...
+# Subtest: overtime helpers safely reject invalid clock values
+ok 4 - overtime helpers safely reject invalid clock values
+  ---
+  duration_ms: 1.3621
+  type: 'test'
+  ...
+# Subtest: restores running single timer with elapsed wall-clock time, including overtime
+ok 5 - restores running single timer with elapsed wall-clock time, including overtime
+  ---
+  duration_ms: 1.3286
+  type: 'test'
+  ...
+# Subtest: paused single answer is unchanged while browser is closed
+ok 6 - paused single answer is unchanged while browser is closed
+  ---
+  duration_ms: 0.2176
+  type: 'test'
+  ...
+# Subtest: restores paused paper question and paper clocks without counting closed time
+ok 7 - restores paused paper question and paper clocks without counting closed time
+  ---
+  duration_ms: 0.8003
+  type: 'test'
+  ...
+# Subtest: restores running paper clocks through expiry and overtime
+ok 8 - restores running paper clocks through expiry and overtime
+  ---
+  duration_ms: 0.1418
+  type: 'test'
+  ...
+# Subtest: allocates remaining paper time dynamically after MCQs and each answer
+ok 9 - allocates remaining paper time dynamically after MCQs and each answer
+  ---
+  duration_ms: 0.1462
+  type: 'test'
+  ...
+# Subtest: restores an MCQ section and a dynamically allocated descriptive question
+ok 10 - restores an MCQ section and a dynamically allocated descriptive question
+  ---
+  duration_ms: 0.2105
+  type: 'test'
+  ...
+# Subtest: rejects invalid timer data rather than crashing on corrupted localStorage
+ok 11 - rejects invalid timer data rather than crashing on corrupted localStorage
+  ---
+  duration_ms: 0.2281
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 138.8466
+
+> css-vista@1.0.0 test:workspace
+> node --test tests/cssVistaOptional.test.ts tests/workspace.test.ts tests/plannerWorkspace.test.ts tests/localStudySession.test.ts tests/quizRecovery.test.mjs tests/accountSetup.test.ts tests/pmsPlanner.test.ts tests/vistaGuide.test.ts tests/pmsPublicSeo.test.ts tests/preparationReset.test.ts tests/pmsStore.test.mjs tests/fitnessCoach.test.ts tests/fitnessRecipeStudio.test.ts tests/fitnessWorkoutSession.test.ts tests/fitnessAccountSync.test.ts
+
+TAP version 13
+# Subtest: one-page signup validates all existing profile requirements and photo together
+ok 1 - one-page signup validates all existing profile requirements and photo together
+  ---
+  duration_ms: 3.7986
+  type: 'test'
+  ...
+# Subtest: account creation needs three fields; legacy sign-in does not acquire new password restrictions
+ok 2 - account creation needs three fields; legacy sign-in does not acquire new password restrictions
+  ---
+  duration_ms: 0.4853
+  type: 'test'
+  ...
+# Subtest: new passwords respect the native 72-byte boundary, including Unicode
+ok 3 - new passwords respect the native 72-byte boundary, including Unicode
+  ---
+  duration_ms: 0.2768
+  type: 'test'
+  ...
+# Subtest: password recovery retains confirmation and the existing six-digit code requirement
+ok 4 - password recovery retains confirmation and the existing six-digit code requirement
+  ---
+  duration_ms: 22.4697
+  type: 'test'
+  ...
+# Subtest: return destinations preserve queries and anchors without account redirect loops
+ok 5 - return destinations preserve queries and anchors without account redirect loops
+  ---
+  duration_ms: 5.0539
+  type: 'test'
+  ...
+# Subtest: the native mandatory history answer is present in the first savable profile step
+ok 6 - the native mandatory history answer is present in the first savable profile step
+  ---
+  duration_ms: 1.0396
+  type: 'test'
+  ...
+# Subtest: profile step validation is scoped and does not impose a competing optional-subject rule engine
+ok 7 - profile step validation is scoped and does not impose a competing optional-subject rule engine
+  ---
+  duration_ms: 2.2818
+  type: 'test'
+  ...
+# Subtest: profile adapters retain existing arrays, plain imported names and unrecognized selections
+ok 8 - profile adapters retain existing arrays, plain imported names and unrecognized selections
+  ---
+  duration_ms: 2.1795
+  type: 'test'
+  ...
+# Subtest: profile continuation comes from saved server requirements, while completed profiles stay editable
+ok 9 - profile continuation comes from saved server requirements, while completed profiles stay editable
+  ---
+  duration_ms: 0.8406
+  type: 'test'
+  ...
+# Subtest: all student account photo pickers optimize automatically without linking to a separate compressor
+ok 10 - all student account photo pickers optimize automatically without linking to a separate compressor
+  ---
+  duration_ms: 1.9631
+  type: 'test'
+  ...
+# Subtest: all 45 CSS optional papers appear with exactly their source wording and original order
+ok 11 - all 45 CSS optional papers appear with exactly their source wording and original order
+  ---
+  duration_ms: 24.4307
+  type: 'test'
+  ...
+# Subtest: every transcribed CSS optional has a topic command and source-entry copy actions
+ok 12 - every transcribed CSS optional has a topic command and source-entry copy actions
+  ---
+  duration_ms: 79.0579
+  type: 'test'
+  ...
+# Subtest: all 45 public CSS subject URLs are routed and 3 untranscribed scan-only pages avoid indexing
+ok 13 - all 45 public CSS subject URLs are routed and 3 untranscribed scan-only pages avoid indexing
+  ---
+  duration_ms: 3.483
+  type: 'test'
+  ...
+# Subtest: latest plan wins, with both devices retaining distinct weight logs and workout days
+ok 14 - latest plan wins, with both devices retaining distinct weight logs and workout days
+  ---
+  duration_ms: 9.6967
+  type: 'test'
+  ...
+# Subtest: old device does not restore deleted recipes or outdated daily choices
+ok 15 - old device does not restore deleted recipes or outdated daily choices
+  ---
+  duration_ms: 0.2042
+  type: 'test'
+  ...
+# Subtest: cross-account snapshots cannot be copied into the new account
+ok 16 - cross-account snapshots cannot be copied into the new account
+  ---
+  duration_ms: 0.1377
+  type: 'test'
+  ...
+# Subtest: two-month target uses 8 weeks and returns conservative adult energy estimate
+ok 17 - two-month target uses 8 weeks and returns conservative adult energy estimate
+  ---
+  duration_ms: 2.6172
+  type: 'test'
+  ...
+# Subtest: realistic gain pace can receive an illustrative calorie estimate
+ok 18 - realistic gain pace can receive an illustrative calorie estimate
+  ---
+  duration_ms: 0.2951
+  type: 'test'
+  ...
+# Subtest: loss recommendations are withheld for an underweight body or target
+ok 19 - loss recommendations are withheld for an underweight body or target
+  ---
+  duration_ms: 0.9529
+  type: 'test'
+  ...
+# Subtest: medical review withholds personalised calorie target
+ok 20 - medical review withholds personalised calorie target
+  ---
+  duration_ms: 0.1679
+  type: 'test'
+  ...
+# Subtest: male and female reference calculations differ while goals remain unrestricted
+ok 21 - male and female reference calculations differ while goals remain unrestricted
+  ---
+  duration_ms: 0.3256
+  type: 'test'
+  ...
+# Subtest: restricted items are filtered even if ticked available
+ok 22 - restricted items are filtered even if ticked available
+  ---
+  duration_ms: 0.3467
+  type: 'test'
+  ...
+# Subtest: meals contain only available, unrestricted foods and totals sum
+ok 23 - meals contain only available, unrestricted foods and totals sum
+  ---
+  duration_ms: 1.1072
+  type: 'test'
+  ...
+# Subtest: adult inputs and target direction validated
+ok 24 - adult inputs and target direction validated
+  ---
+  duration_ms: 0.379
+  type: 'test'
+  ...
+# Subtest: the workout provides basic movements and scales volume with time
+ok 25 - the workout provides basic movements and scales volume with time
+  ---
+  duration_ms: 0.7452
+  type: 'test'
+  ...
+# Subtest: Pakistan food composition source contains exactly the 17 historically measured dishes
+ok 26 - Pakistan food composition source contains exactly the 17 historically measured dishes
+  ---
+  duration_ms: 0.5971
+  type: 'test'
+  ...
+# Subtest: daily meal override does not require changing permanent home foods
+ok 27 - daily meal override does not require changing permanent home foods
+  ---
+  duration_ms: 0.6112
+  type: 'test'
+  ...
+# Subtest: traditional one-plate dishes do not double-count added rice or cooking oil
+ok 28 - traditional one-plate dishes do not double-count added rice or cooking oil
+  ---
+  duration_ms: 0.271
+  type: 'test'
+  ...
+# Subtest: prepared meals are suppressed when ingredient allergens have not been checked
+ok 29 - prepared meals are suppressed when ingredient allergens have not been checked
+  ---
+  duration_ms: 0.2174
+  type: 'test'
+  ...
+# Subtest: weekly review requires enough elapsed time and never guarantees a target date
+ok 30 - weekly review requires enough elapsed time and never guarantees a target date
+  ---
+  duration_ms: 15.4603
+  type: 'test'
+  ...
+# Subtest: very low intake from reference equations is not issued as an unsupervised target
+ok 31 - very low intake from reference equations is not issued as an unsupervised target
+  ---
+  duration_ms: 0.1665
+  type: 'test'
+  ...
+# Subtest: home workout prioritises focus but preserves whole-body sessions
+ok 32 - home workout prioritises focus but preserves whole-body sessions
+  ---
+  duration_ms: 0.1939
+  type: 'test'
+  ...
+# Subtest: three distinct strength days use different movements rather than repeating one loop
+ok 33 - three distinct strength days use different movements rather than repeating one loop
+  ---
+  duration_ms: 0.3452
+  type: 'test'
+  ...
+# Subtest: 10, 20 and 30 minute sessions have truthful durations, with warmup and cooldown
+ok 34 - 10, 20 and 30 minute sessions have truthful durations, with warmup and cooldown
+  ---
+  duration_ms: 0.1897
+  type: 'test'
+  ...
+# Subtest: 126 indexed dish names from eight verified categories, without invented nutrition
+ok 35 - 126 indexed dish names from eight verified categories, without invented nutrition
+  ---
+  duration_ms: 7.8715
+  type: 'test'
+  ...
+# Subtest: reference portion recipe formula respects measured cooked yield
+ok 36 - reference portion recipe formula respects measured cooked yield
+  ---
+  duration_ms: 0.5209
+  type: 'test'
+  ...
+# Subtest: unsafe recipe inputs and unknown food IDs are rejected
+ok 37 - unsafe recipe inputs and unknown food IDs are rejected
+  ---
+  duration_ms: 0.2552
+  type: 'test'
+  ...
+# Subtest: allergen restrictions prevent a flagged recipe from entering meal plans
+ok 38 - allergen restrictions prevent a flagged recipe from entering meal plans
+  ---
+  duration_ms: 1.4927
+  type: 'test'
+  ...
+# Subtest: user recipe joins planning as a single measured serving rather than arbitrary 250g reference dish
+ok 39 - user recipe joins planning as a single measured serving rather than arbitrary 250g reference dish
+  ---
+  duration_ms: 1.8069
+  type: 'test'
+  ...
+# Subtest: daily switches exclude a home recipe without removing it permanently
+ok 40 - daily switches exclude a home recipe without removing it permanently
+  ---
+  duration_ms: 0.8801
+  type: 'test'
+  ...
+# Subtest: local budget never claims a price-complete menu with unknown prices
+ok 41 - local budget never claims a price-complete menu with unknown prices
+  ---
+  duration_ms: 0.7665
+  type: 'test'
+  ...
+# Subtest: 7-day plan rotates available breakfast ingredients, not only meal labels
+ok 42 - 7-day plan rotates available breakfast ingredients, not only meal labels
+  ---
+  duration_ms: 0.4802
+  type: 'test'
+  ...
+# Subtest: empty menus cannot be incorrectly labelled affordable
+ok 43 - empty menus cannot be incorrectly labelled affordable
+  ---
+  duration_ms: 0.5886
+  type: 'test'
+  ...
+# Subtest: switching just lunch does not silently alter breakfast or dinner
+ok 44 - switching just lunch does not silently alter breakfast or dinner
+  ---
+  duration_ms: 1.0772
+  type: 'test'
+  ...
+# Subtest: workout steps match displayed duration including warm-up, rests and cooldown
+ok 45 - workout steps match displayed duration including warm-up, rests and cooldown
+  ---
+  duration_ms: 3.3342
+  type: 'test'
+  ...
+# Subtest: exercise timer moves through actual stages and never immediately finishes
+ok 46 - exercise timer moves through actual stages and never immediately finishes
+  ---
+  duration_ms: 1.7358
+  type: 'test'
+  ...
+# Subtest: background or locked device cannot burn through exercise time
+ok 47 - background or locked device cannot burn through exercise time
+  ---
+  duration_ms: 0.2947
+  type: 'test'
+  ...
+# Subtest: session can be restored as paused only for same owner date and plan
+ok 48 - session can be restored as paused only for same owner date and plan
+  ---
+  duration_ms: 0.471
+  type: 'test'
+  ...
+# Subtest: skip moves through steps and stops at actual completed stage
+ok 49 - skip moves through steps and stops at actual completed stage
+  ---
+  duration_ms: 0.4464
+  type: 'test'
+  ...
+# Subtest: all focus levels use controlled instructions and honest duration
+ok 50 - all focus levels use controlled instructions and honest duration
+  ---
+  duration_ms: 0.4501
+  type: 'test'
+  ...
+# Subtest: legacy recovery belongs only to the known previous account and remains unchanged
+ok 51 - legacy recovery belongs only to the known previous account and remains unchanged
+  ---
+  duration_ms: 1.5015
+  type: 'test'
+  ...
+# Subtest: late callbacks and discarded sessions cannot leak or resurrect previous records
+ok 52 - late callbacks and discarded sessions cannot leak or resurrect previous records
+  ---
+  duration_ms: 0.2511
+  type: 'test'
+  ...
+# Subtest: unowned legacy sessions remain guest data and guest updates preserve their existing keys
+ok 53 - unowned legacy sessions remain guest data and guest updates preserve their existing keys
+  ---
+  duration_ms: 0.2913
+  type: 'test'
+  ...
+# Subtest: blocked writes return failure without replacing saved recovery
+ok 54 - blocked writes return failure without replacing saved recovery
+  ---
+  duration_ms: 0.2146
+  type: 'test'
+  ...
+# Subtest: an expired legacy session without a CSRF cookie never becomes guest recovery
+ok 55 - an expired legacy session without a CSRF cookie never becomes guest recovery
+  ---
+  duration_ms: 0.1945
+  type: 'test'
+  ...
+# Subtest: a failed legacy binding does not attribute the old record to the next account
+ok 56 - a failed legacy binding does not attribute the old record to the next account
+  ---
+  duration_ms: 0.2119
+  type: 'test'
+  ...
+# Subtest: a literal null string is preserved separately from an intentional discard
+ok 57 - a literal null string is preserved separately from an intentional discard
+  ---
+  duration_ms: 0.1577
+  type: 'test'
+  ...
+# Subtest: a full preparation reset prevents stale callbacks and legacy session recovery
+ok 58 - a full preparation reset prevents stale callbacks and legacy session recovery
+  ---
+  duration_ms: 0.1862
+  type: 'test'
+  ...
+# Subtest: planner routes retain legacy settings anchors, syllabus links and explicit views
+ok 59 - planner routes retain legacy settings anchors, syllabus links and explicit views
+  ---
+  duration_ms: 1.4966
+  type: 'test'
+  ...
+# Subtest: calendar uses valid local date keys and Monday-to-Sunday weeks across year boundaries
+ok 60 - calendar uses valid local date keys and Monday-to-Sunday weeks across year boundaries
+  ---
+  duration_ms: 2.3634
+  type: 'test'
+  ...
+# Subtest: legacy PMS links keep the exam when moving to the daily agenda or another planner view
+ok 61 - legacy PMS links keep the exam when moving to the daily agenda or another planner view
+  ---
+  duration_ms: 0.4559
+  type: 'test'
+  ...
+# Subtest: workload counts estimates without inferring measured time, and detects only genuine overlaps
+ok 62 - workload counts estimates without inferring measured time, and detects only genuine overlaps
+  ---
+  duration_ms: 12.5649
+  type: 'test'
+  ...
+# Subtest: revision groups distinguish upcoming work from genuine previously reviewed records
+ok 63 - revision groups distinguish upcoming work from genuine previously reviewed records
+  ---
+  duration_ms: 0.6043
+  type: 'test'
+  ...
+# Subtest: every published PPSC subject has its unmodified, hashed PDF and source-linked outline
+ok 64 - every published PPSC subject has its unmodified, hashed PDF and source-linked outline
+  ---
+  duration_ms: 32.8631
+  type: 'test'
+  ...
+# Subtest: PMS selections are independent and alternatives occupy one current slot without changing history
+ok 65 - PMS selections are independent and alternatives occupy one current slot without changing history
+  ---
+  duration_ms: 1.5131
+  type: 'test'
+  ...
+# Subtest: distribution rotates genuine topics, skips rest days and respects shared CSS/PMS workload
+ok 66 - distribution rotates genuine topics, skips rest days and respects shared CSS/PMS workload
+  ---
+  duration_ms: 2.207
+  type: 'test'
+  ...
+# Subtest: manual coverage uses only this source outline and never claims assessment performance
+ok 67 - manual coverage uses only this source outline and never claims assessment performance
+  ---
+  duration_ms: 0.3331
+  type: 'test'
+  ...
+# Subtest: native PMS tasks and earlier PMS-labelled schedule tasks stay on PMS Today, not CSS Today
+ok 68 - native PMS tasks and earlier PMS-labelled schedule tasks stay on PMS Today, not CSS Today
+  ---
+  duration_ms: 0.2425
+  type: 'test'
+  ...
+# Subtest: all public PMS syllabi exactly match the uploaded source and do not invent chapters or readings
+ok 69 - all public PMS syllabi exactly match the uploaded source and do not invent chapters or readings
+  ---
+  duration_ms: 10.0455
+  type: 'test'
+  ...
+# Subtest: PMS Vista hub and forty individual subject routes can be indexed; personal records stay noindex
+ok 70 - PMS Vista hub and forty individual subject routes can be indexed; personal records stay noindex
+  ---
+  duration_ms: 4.3041
+  type: 'test'
+  ...
+# Subtest: the checked PPSC sources, supplied PDFs and stable study records agree
+ok 71 - the checked PPSC sources, supplied PDFs and stable study records agree
+  ---
+  duration_ms: 22.019
+  type: 'test'
+  ...
+# Subtest: homepage, navigation and prerender use the same public PMS Vista destination
+ok 72 - homepage, navigation and prerender use the same public PMS Vista destination
+  ---
+  duration_ms: 0.7412
+  type: 'test'
+  ...
+# Subtest: the source-backed Mental Ability guidebook has a public, crawlable route without modifying the 40 original PDFs
+ok 73 - the source-backed Mental Ability guidebook has a public, crawlable route without modifying the 40 original PDFs
+  ---
+  duration_ms: 0.7696
+  type: 'test'
+  ...
+# Subtest: PMS revision completion stays separate from manually completed topic coverage
+ok 74 - PMS revision completion stays separate from manually completed topic coverage
+  ---
+  duration_ms: 3.3095
+  type: 'test'
+  ...
+# Subtest: adding sessions never trims saved records and repeated topics in a batch are deduplicated
+ok 75 - adding sessions never trims saved records and repeated topics in a batch are deduplicated
+  ---
+  duration_ms: 15.581
+  type: 'test'
+  ...
+# Subtest: post-reset partitions ignore legacy tab writes and old account stashes
+ok 76 - post-reset partitions ignore legacy tab writes and old account stashes
+  ---
+  duration_ms: 1.3507
+  type: 'test'
+  ...
+# Subtest: new Vista study sessions are not presented as started before a candidate begins studying
+ok 77 - new Vista study sessions are not presented as started before a candidate begins studying
+  ---
+  duration_ms: 0.4157
+  type: 'test'
+  ...
+# Subtest: subject/date reset retains other tasks, coverage, bookmarks and writing
+ok 78 - subject/date reset retains other tasks, coverage, bookmarks and writing
+  ---
+  duration_ms: 2.1145
+  type: 'test'
+  ...
+# Subtest: planner and preparation reset have explicit retention boundaries
+ok 79 - planner and preparation reset have explicit retention boundaries
+  ---
+  duration_ms: 0.9756
+  type: 'test'
+  ...
+# Subtest: reset replay applies only events after a known generation and partitions old tabs
+ok 80 - reset replay applies only events after a known generation and partitions old tabs
+  ---
+  duration_ms: 0.526
+  type: 'test'
+  ...
+# Subtest: unsupported partial records are retained instead of being silently rewritten
+ok 81 - unsupported partial records are retained instead of being silently rewritten
+  ---
+  duration_ms: 0.703
+  type: 'test'
+  ...
+# Subtest: seeded daily questions are identical under reversed shard response timing
+ok 82 - seeded daily questions are identical under reversed shard response timing
+  ---
+  duration_ms: 137.4864
+  type: 'test'
+  ...
+# Subtest: PMS Vista consolidated dataset has 40 subjects with preserved sections
+ok 83 - PMS Vista consolidated dataset has 40 subjects with preserved sections
+  ---
+  duration_ms: 12.0496
+  type: 'test'
+  ...
+# Subtest: schedules at most two distinct subjects per day and retains every chapter
+ok 84 - schedules at most two distinct subjects per day and retains every chapter
+  ---
+  duration_ms: 2.2357
+  type: 'test'
+  ...
+# Subtest: finished chapters and already-scheduled tasks are not duplicated
+ok 85 - finished chapters and already-scheduled tasks are not duplicated
+  ---
+  duration_ms: 0.4254
+  type: 'test'
+  ...
+# Subtest: one subject per day respects a rest day and impossible deadline rejects
+ok 86 - one subject per day respects a rest day and impossible deadline rejects
+  ---
+  duration_ms: 0.7689
+  type: 'test'
+  ...
+# Subtest: legacy-safe preferences and comprehensive full syllabus command
+ok 87 - legacy-safe preferences and comprehensive full syllabus command
+  ---
+  duration_ms: 0.5069
+  type: 'test'
+  ...
+# Subtest: CSS guide includes a clearly labelled essay activity without pretending it was in syllabus JSON
+ok 88 - CSS guide includes a clearly labelled essay activity without pretending it was in syllabus JSON
+  ---
+  duration_ms: 0.4291
+  type: 'test'
+  ...
+# Subtest: 40-subject structure includes all 1,414 leaf topics, 5 Urdu and Punjabi parts and prescribed reading lists
+ok 89 - 40-subject structure includes all 1,414 leaf topics, 5 Urdu and Punjabi parts and prescribed reading lists
+  ---
+  duration_ms: 8.5757
+  type: 'test'
+  ...
+# Subtest: nested official chapters are scheduled individually with parent syllabus context
+ok 90 - nested official chapters are scheduled individually with parent syllabus context
+  ---
+  duration_ms: 0.2475
+  type: 'test'
+  ...
+# Subtest: six-hour single-subject days can contain multiple realistic sessions
+ok 91 - six-hour single-subject days can contain multiple realistic sessions
+  ---
+  duration_ms: 0.8618
+  type: 'test'
+  ...
+# Subtest: three-subject rotation preserves daily time and distinct-subject bounds
+ok 92 - three-subject rotation preserves daily time and distinct-subject bounds
+  ---
+  duration_ms: 1.1025
+  type: 'test'
+  ...
+# Subtest: a selected one-subject day cannot silently add a second already-scheduled subject
+ok 93 - a selected one-subject day cannot silently add a second already-scheduled subject
+  ---
+  duration_ms: 1.2503
+  type: 'test'
+  ...
+# Subtest: PMS English Essay schedules research, outlines, writing and review, never the assessment instructions
+ok 94 - PMS English Essay schedules research, outlines, writing and review, never the assessment instructions
+  ---
+  duration_ms: 6.6218
+  type: 'test'
+  ...
+# Subtest: selected starting subjects and priority order override the original catalogue order
+ok 95 - selected starting subjects and priority order override the original catalogue order
+  ---
+  duration_ms: 0.4132
+  type: 'test'
+  ...
+# Subtest: essay activity cards link to theme preparation instead of a generic copied command
+ok 96 - essay activity cards link to theme preparation instead of a generic copied command
+  ---
+  duration_ms: 0.7169
+  type: 'test'
+  ...
+# Subtest: Essay Themes 2027 adds exactly 25 clearly labelled preparation units, not fictional prescribed sections
+ok 97 - Essay Themes 2027 adds exactly 25 clearly labelled preparation units, not fictional prescribed sections
+  ---
+  duration_ms: 5.814
+  type: 'test'
+  ...
+# Subtest: study home and feature directory retain both examination guides
+ok 98 - study home and feature directory retain both examination guides
+  ---
+  duration_ms: 1.3367
+  type: 'test'
+  ...
+# Subtest: account dashboard no longer mounts the obsolete four-step daily-study widget
+ok 99 - account dashboard no longer mounts the obsolete four-step daily-study widget
+  ---
+  duration_ms: 0.5279
+  type: 'test'
+  ...
+# Subtest: CSS and PMS share the chapter guide without promoting legacy PDF redirects or the previous PMS planner
+ok 100 - CSS and PMS share the chapter guide without promoting legacy PDF redirects or the previous PMS planner
+  ---
+  duration_ms: 0.6076
+  type: 'test'
+  ...
+# Subtest: Practice replaces obsolete activity widgets with the original General Science Course
+ok 101 - Practice replaces obsolete activity widgets with the original General Science Course
+  ---
+  duration_ms: 0.4891
+  type: 'test'
+  ...
+# Subtest: the November PPSC Mental Ability guidebook is a separate, source-backed compulsory track
+ok 102 - the November PPSC Mental Ability guidebook is a separate, source-backed compulsory track
+  ---
+  duration_ms: 4.3984
+  type: 'test'
+  ...
+# Subtest: the PMS syllabus permits at most one selected optional paper
+ok 103 - the PMS syllabus permits at most one selected optional paper
+  ---
+  duration_ms: 3.8172
+  type: 'test'
+  ...
+# Subtest: preparation choices are persisted atomically so cloud arrays cannot restore deselections
+ok 104 - preparation choices are persisted atomically so cloud arrays cannot restore deselections
+  ---
+  duration_ms: 0.5232
+  type: 'test'
+  ...
+# Subtest: all three source-only General Knowledge sections remain schedulable
+ok 105 - all three source-only General Knowledge sections remain schedulable
+  ---
+  duration_ms: 4.8376
+  type: 'test'
+  ...
+# Subtest: the same notes command resolves actual historical FPSC schedule topic IDs without rewriting saved records
+ok 106 - the same notes command resolves actual historical FPSC schedule topic IDs without rewriting saved records
+  ---
+  duration_ms: 2.3321
+  type: 'test'
+  ...
+# Subtest: CSS section commands preserve each official syllabus line as an individual numbered subtopic
+ok 107 - CSS section commands preserve each official syllabus line as an individual numbered subtopic
+  ---
+  duration_ms: 0.6857
+  type: 'test'
+  ...
+# Subtest: universal notes prompt covers discipline-specific reasoning, visual evidence and uncertainty for both exams
+ok 108 - universal notes prompt covers discipline-specific reasoning, visual evidence and uncertainty for both exams
+  ---
+  duration_ms: 0.2002
+  type: 'test'
+  ...
+# Subtest: every transcribed CSS optional source entry is available in the timetable and notes commands
+ok 109 - every transcribed CSS optional source entry is available in the timetable and notes commands
+  ---
+  duration_ms: 2018.6165
+  type: 'test'
+  ...
+# Subtest: CSS optional study sessions preserve selected paper and daily task behavior
+ok 110 - CSS optional study sessions preserve selected paper and daily task behavior
+  ---
+  duration_ms: 49.6464
+  type: 'test'
+  ...
+# Subtest: previous whole-section optional tasks remain preserved without duplicated source blocks
+ok 111 - previous whole-section optional tasks remain preserved without duplicated source blocks
+  ---
+  duration_ms: 5.6209
+  type: 'test'
+  ...
+# Subtest: missing FPSC optional source sections are reported rather than silently scheduled
+ok 112 - missing FPSC optional source sections are reported rather than silently scheduled
+  ---
+  duration_ms: 4.1251
+  type: 'test'
+  ...
+# Subtest: My Subjects optional-paper progress uses the same blocks and saved completions as the timetable
+ok 113 - My Subjects optional-paper progress uses the same blocks and saved completions as the timetable
+  ---
+  duration_ms: 5.2579
+  type: 'test'
+  ...
+# Subtest: an empty Part I divider is not treated as an official chapter, while substantive heading-only sections remain schedulable
+ok 114 - an empty Part I divider is not treated as an official chapter, while substantive heading-only sections remain schedulable
+  ---
+  duration_ms: 5.2919
+  type: 'test'
+  ...
+# Subtest: legacy per-line CSS optional tasks are credited without rewriting the earlier source schedule
+ok 115 - legacy per-line CSS optional tasks are credited without rewriting the earlier source schedule
+  ---
+  duration_ms: 6.9504
+  type: 'test'
+  ...
+# Subtest: each CSS optional has a real syllabus notes command or a clearly marked official-source lookup command
+ok 116 - each CSS optional has a real syllabus notes command or a clearly marked official-source lookup command
+  ---
+  duration_ms: 15.7134
+  type: 'test'
+  ...
+# Subtest: legacy optional syllabus-line credit also protects a single-block section
+ok 117 - legacy optional syllabus-line credit also protects a single-block section
+  ---
+  duration_ms: 6.9538
+  type: 'test'
+  ...
+# Subtest: completed personal and imported tasks do not masquerade as syllabus source progress
+ok 118 - completed personal and imported tasks do not masquerade as syllabus source progress
+  ---
+  duration_ms: 1.3934
+  type: 'test'
+  ...
+# Subtest: six compulsory slots preserve the alternative without double counting
+ok 119 - six compulsory slots preserve the alternative without double counting
+  ---
+  duration_ms: 0.3375
+  type: 'test'
+  ...
+# Subtest: sample and another valid optional selection use the established group validator
+ok 120 - sample and another valid optional selection use the established group validator
+  ---
+  duration_ms: 0.6714
+  type: 'test'
+  ...
+# Subtest: coverage uses original item identifiers and never invents missing details
+ok 121 - coverage uses original item identifiers and never invents missing details
+  ---
+  duration_ms: 2.4935
+  type: 'test'
+  ...
+# Subtest: date-only targets distinguish invalid, present and past days
+ok 122 - date-only targets distinguish invalid, present and past days
+  ---
+  duration_ms: 1.23
+  type: 'test'
+  ...
+# Subtest: registry deduplicates routes, searches aliases and preserves pause policy
+ok 123 - registry deduplicates routes, searches aliases and preserves pause policy
+  ---
+  duration_ms: 1.0657
+  type: 'test'
+  ...
+# Subtest: subject search destinations resolve original syllabus identifiers
+ok 124 - subject search destinations resolve original syllabus identifiers
+  ---
+  duration_ms: 2.6114
+  type: 'test'
+  ...
+# Subtest: planner goals and scheduling are discoverable through the canonical workspace registry
+ok 125 - planner goals and scheduling are discoverable through the canonical workspace registry
+  ---
+  duration_ms: 0.4633
+  type: 'test'
+  ...
+1..125
+# tests 125
+# suites 0
+# pass 125
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2577.0971
+
+> css-vista@1.0.0 test:gsa-tutor
+> node --test tests/gsaTutorPlan.test.mjs tests/gsaTutorSync.test.mjs
+
+TAP version 13
+# Subtest: course loads only a small catalogue until a chapter is opened
+ok 1 - course loads only a small catalogue until a chapter is opened
+  ---
+  duration_ms: 236.2053
+  type: 'test'
+  ...
+# Subtest: every duration retains all 141 unique lessons
+ok 2 - every duration retains all 141 unique lessons
+  ---
+  duration_ms: 442.2099
+  type: 'test'
+  ...
+# Subtest: deep lesson uses full original sections with progressive reading and written recall
+ok 3 - deep lesson uses full original sections with progressive reading and written recall
+  ---
+  duration_ms: 109.1982
+  type: 'test'
+  ...
+# Subtest: rescheduling keeps saved completion, revision, bookmarks and drafts
+ok 4 - rescheduling keeps saved completion, revision, bookmarks and drafts
+  ---
+  duration_ms: 118.8823
+  type: 'test'
+  ...
+# Subtest: another account hydration does not leak previous account study history
+ok 5 - another account hydration does not leak previous account study history
+  ---
+  duration_ms: 49.9028
+  type: 'test'
+  ...
+# Subtest: standalone stale course cannot write into a different account
+ok 6 - standalone stale course cannot write into a different account
+  ---
+  duration_ms: 90.3238
+  type: 'test'
+  ...
+# Subtest: standalone storage ownership change hides the previous course before another action
+ok 7 - standalone storage ownership change hides the previous course before another action
+  ---
+  duration_ms: 47.0326
+  type: 'test'
+  ...
+# Subtest: standalone uses reset partitions and rejects a stale generation without overwriting legacy data
+ok 8 - standalone uses reset partitions and rejects a stale generation without overwriting legacy data
+  ---
+  duration_ms: 137.5418
+  type: 'test'
+  ...
+# Subtest: chapter inventories preserve every source question and model answer without invention
+ok 9 - chapter inventories preserve every source question and model answer without invention
+  ---
+  duration_ms: 435.7091
+  type: 'test'
+  ...
+# Subtest: chapter practice records the actual missed question and preserves every retest
+ok 10 - chapter practice records the actual missed question and preserves every retest
+  ---
+  duration_ms: 101.9609
+  type: 'test'
+  ...
+# Subtest: revision notebook takes the learner directly to the exact missed question
+ok 11 - revision notebook takes the learner directly to the exact missed question
+  ---
+  duration_ms: 140.8107
+  type: 'test'
+  ...
+# Subtest: studied lessons are distinct from self-rated clear lessons
+ok 12 - studied lessons are distinct from self-rated clear lessons
+  ---
+  duration_ms: 46.0281
+  type: 'test'
+  ...
+# Subtest: a wrong concept check cannot be self-rated clear until it is passed
+ok 13 - a wrong concept check cannot be self-rated clear until it is passed
+  ---
+  duration_ms: 171.6319
+  type: 'test'
+  ...
+# Subtest: rest days are excluded without dropping lessons or changing the total number of study sessions
+ok 14 - rest days are excluded without dropping lessons or changing the total number of study sessions
+  ---
+  duration_ms: 73.5892
+  type: 'test'
+  ...
+# Subtest: dated recall is explicitly scheduled and retained after plan changes
+ok 15 - dated recall is explicitly scheduled and retained after plan changes
+  ---
+  duration_ms: 65.0331
+  type: 'test'
+  ...
+# Subtest: science models show the correct source-linked concept and respond to the learner
+ok 16 - science models show the correct source-linked concept and respond to the learner
+  ---
+  duration_ms: 437.5204
+  type: 'test'
+  ...
+# Subtest: corrupt day or impossible all-week-off plans are refused without removing saved work
+ok 17 - corrupt day or impossible all-week-off plans are refused without removing saved work
+  ---
+  duration_ms: 49.1478
+  type: 'test'
+  ...
+# Subtest: short course clearly warns when tentative workload exceeds available time
+ok 18 - short course clearly warns when tentative workload exceeds available time
+  ---
+  duration_ms: 52.0794
+  type: 'test'
+  ...
+# Subtest: newer cloud timetable is not overwritten by an older device
+ok 19 - newer cloud timetable is not overwritten by an older device
+  ---
+  duration_ms: 1.5614
+  type: 'test'
+  ...
+# Subtest: a later completion resolves earlier revision even on a second device
+ok 20 - a later completion resolves earlier revision even on a second device
+  ---
+  duration_ms: 0.3033
+  type: 'test'
+  ...
+# Subtest: bookmarks honour a later explicit removal and can be re-added
+ok 21 - bookmarks honour a later explicit removal and can be re-added
+  ---
+  duration_ms: 0.2333
+  type: 'test'
+  ...
+# Subtest: unrelated study records remain untouched by GSA merge policy
+ok 22 - unrelated study records remain untouched by GSA merge policy
+  ---
+  duration_ms: 0.1478
+  type: 'test'
+  ...
+# Subtest: cross-device review resolution wins over older incorrect answers
+ok 23 - cross-device review resolution wins over older incorrect answers
+  ---
+  duration_ms: 0.2682
+  type: 'test'
+  ...
+# Subtest: newer incorrectly answered question can reopen a prior resolved question
+ok 24 - newer incorrectly answered question can reopen a prior resolved question
+  ---
+  duration_ms: 0.1327
+  type: 'test'
+  ...
+# Subtest: later dated recall wins and separate recall attempt histories survive device merges
+ok 25 - later dated recall wins and separate recall attempt histories survive device merges
+  ---
+  duration_ms: 0.2282
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3473.0897
+
+> css-vista@1.0.0 test:tutorial-video
+> node --test tests/tutorialVideo.test.mjs
+
+TAP version 13
+# Subtest: featured tutorial remains available on the public homepage and in learner help
+ok 1 - featured tutorial remains available on the public homepage and in learner help
+  ---
+  duration_ms: 1.4062
+  type: 'test'
+  ...
+# Subtest: featured thumbnail and text link both open the official tutorial
+ok 2 - featured thumbnail and text link both open the official tutorial
+  ---
+  duration_ms: 0.1547
+  type: 'test'
+  ...
+# Subtest: three earlier tutorial links have matching YouTube thumbnails inside a collapsed disclosure
+ok 3 - three earlier tutorial links have matching YouTube thumbnails inside a collapsed disclosure
+  ---
+  duration_ms: 0.1837
+  type: 'test'
+  ...
+1..3
+# tests 3
+# suites 0
+# pass 3
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 69.3886

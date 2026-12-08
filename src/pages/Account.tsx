@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Link, Navigate, useNavigate, useSearchParams } from 'react-router'
 import { LoaderCircle } from 'lucide-react'
@@ -87,11 +88,11 @@ export default function Account() {
     try { const result = await account.signOut(); if (result.error) setError(result.error) }
     finally { setBusy(false) }
   }
-  if (!loading && mode === 'create' && !reset && !verify && (!user || !user.profile_complete)) return <main><div className="mx-auto max-w-6xl px-4 py-8 sm:py-10"><RegistrationForm destination={destination}/></div></main>
+  if (!loading && mode === 'create' && !reset && !verify && (!user || !user.profile_complete)) return <MainContent><div className="mx-auto max-w-6xl px-4 py-8 sm:py-10"><RegistrationForm destination={destination}/></div></MainContent>
   if (!loading && user && !user.profile_complete && !reset && !verify) return <ProfileGate>{null}</ProfileGate>
   if (!loading && user && !reset && !verify && params.get('settings') !== '1') return <Navigate to={destination} replace />
   const notices = <div>{error && <p role="alert" className="ac-error">{error}</p>}{message && <p role="status" className="ac-success">{message}</p>}</div>
-  return <main>
+  return <MainContent>
     {(user || verify) && <PageHeader title="Your CSS Vista Account" description="Create your free student account, complete your profile and keep your preparation connected across devices." />}
     <div className={user || verify ? "mx-auto max-w-4xl px-4 py-8 sm:py-10" : "mx-auto max-w-6xl px-4 py-8 sm:py-10"}>
       {loading ? <div className="vista-card flex items-center justify-center gap-2 p-10 text-sm text-muted-foreground" role="status"><LoaderCircle className="h-5 w-5 animate-spin" />Checking your account…</div>
@@ -99,5 +100,5 @@ export default function Account() {
         : user && !reset ? <div className="space-y-5">{notices}<div className="grid gap-5 md:grid-cols-2"><section className="vista-card p-6"><p className="text-xs font-bold uppercase tracking-wide text-emerald-700">Signed in</p><h2 className="mt-2 break-words text-2xl font-bold text-pine">{user.display_name || user.email.split('@')[0]}</h2><p className="mt-1 break-all text-sm text-muted-foreground">{user.email}</p><div className="mt-6 flex flex-wrap gap-3"><Link className={button} to="/account/dashboard">Open My CSS Vista</Link><Link className={button} to="/account/progress">My Progress</Link><Link className="inline-flex min-h-11 items-center font-semibold text-pine underline" to="/account/settings">Profile & settings</Link><button className="min-h-11 rounded-md border px-4 font-semibold" disabled={busy} onClick={() => void signOut()}>{busy ? 'Signing out…' : 'Sign out'}</button></div></section><section className="vista-card p-6"><h2 className="text-lg font-bold text-pine">Progress sync</h2><p className="mt-3 text-sm text-muted-foreground">Your device keeps working offline. When connected, progress is merged into your private account.</p><button className={`${button} mt-4`} disabled={account.syncStatus === 'syncing'} onClick={() => void account.syncNow()}>{account.syncStatus === 'syncing' ? 'Syncing…' : 'Sync progress now'}</button>{account.lastSyncedAt && <p className="mt-3 text-xs text-muted-foreground">Last synced: {account.lastSyncedAt.toLocaleString()}</p>}{account.syncError && <p role="alert" className="mt-3 text-sm text-red-800">{account.syncError}</p>}</section></div><StudentProfilePanel key={user.id} email={user.email} /><AuthenticatedAccountAd sensitiveControlsVisible={reset || verify} /></div>
         : <AccessForm mode={mode} reset={reset} codeRecovery={codeRecovery} hasToken={!!token} returnTo={destination} busy={busy} values={values} errors={fieldErrors} notices={notices} onSubmit={event => void submit(event)} onMode={switchMode} onReset={() => void sendResetEmail()} onBack={() => account.clearPasswordRecovery()} onChange={(key, value) => { ({ name: setName, email: setEmail, password: setPassword, confirmation: setConfirmation, resetCode: setResetCode })[key](value); setFieldErrors(current => { const next = { ...current }; delete next[key]; return next }) }} />}
     </div>
-  </main>
+  </MainContent>
 }

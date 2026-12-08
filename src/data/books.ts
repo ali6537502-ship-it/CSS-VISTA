@@ -5,6 +5,7 @@ export interface Book {
   subtitle: string
   description: string
   cover: string
+  previewCover?: string
   file: string
   pages: number
   accountRequired?: boolean
@@ -13,6 +14,7 @@ export interface Book {
 export const books: Book[] = [
   {
     id: 'qawaid-e-urdu',
+    previewCover: '/images/study-atlas/qawaid-e-urdu-cover.webp',
     title: 'Qawaid-e-Urdu',
     subtitle: 'By Sir Ali Hassan Sargana · 2027 edition',
     description: 'Urdu grammar for CSS MPT, PMS and other competitive examinations. Download the book free from My Vista Resources after completing your profile 100%.',
@@ -23,6 +25,7 @@ export const books: Book[] = [
   },
   {
     id: 'constitutional-history',
+    previewCover: '/images/study-atlas/constitutional-history-cover.webp',
     title: 'Constitutional History of Pakistan',
     subtitle: 'By Ali Hassan Sargana',
     description:
@@ -33,6 +36,7 @@ export const books: Book[] = [
   },
   {
     id: 'master-grammar',
+    previewCover: '/images/study-atlas/master-grammar-cover.webp',
     title: 'Master Grammar - 30-Day Course',
     subtitle: 'By Ali Hassan Sargana',
     description:

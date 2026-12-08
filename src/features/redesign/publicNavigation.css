@@ -1,0 +1,86 @@
+.vista-header .vista-header-inner { gap:clamp(14px,2vw,30px); }
+.vista-header .vista-desktop-nav { gap:clamp(1px,.55vw,9px); }
+.vista-header .vista-nav-group summary {
+  padding:0 10px; border-radius:10px; color:#22304e; font-weight:600;
+}
+.vista-nav-group summary:hover,.vista-header .vista-nav-group[open] summary {
+  background:#e8eefa; color:#213c92;
+}
+.vista-nav-group .vista-disclosure-arrow,.vista-mobile-group .vista-disclosure-arrow { color:#4c617e; flex:none; }
+:is(.vista-nav-group,.vista-mobile-group)[open] > summary .vista-disclosure-arrow { transform:rotate(180deg); }
+.vista-header .vista-resource-panel {
+  top:calc(100% + 8px); left:0; width:390px; padding:8px;
+  border:1px solid #b8c9e1; border-radius:16px; box-shadow:0 4px 10px #1124420e,0 18px 44px #11244229;
+}
+.vista-nav-group:nth-last-child(-n+2) > .vista-resource-panel { left:auto; right:0; }
+.vista-resource-panel ul { list-style:none; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; margin:5px 0 0; padding:0; }
+.vista-resource-panel li { min-width:0; }
+.vista-header .vista-resource-panel .vista-group-overview,.vista-mobile-drawer nav .vista-group-overview {
+  display:flex; align-items:center; justify-content:flex-start; gap:10px; padding:10px 12px; min-height:50px;
+  font-weight:650; font-size:14px; color:#182e56; border:1px solid #c0cfe8; border-radius:10px;
+  background:linear-gradient(115deg,#d4e3ff,#edf3ff); margin:0;
+}
+.vista-group-overview > svg:last-child { margin-left:auto; flex:none; }
+.vista-overview-icon { display:grid; place-items:center; width:32px; height:32px; flex:none; border-radius:8px; background:#fff9; color:#233e95; }
+.vista-resource-panel li a:first-child,.vista-mobile-drawer .vista-resource-panel li a {
+  display:flex; align-items:center; justify-content:space-between; gap:4px; height:100%; min-height:44px; margin:0; padding:8px 10px;
+  color:#273650; font-size:13px; line-height:1.35; font-weight:500; border:0; border-radius:7px; background:transparent;
+}
+.vista-resource-panel li a svg { flex:none; color:#4b6082; }
+.vista-resource-panel li a:is(:hover,:focus-visible,[aria-current=page]),.vista-mobile-drawer .vista-resource-panel li a:is(:hover,:focus-visible,[aria-current=page]) { color:#203c93; background:#e7effe; }
+.vista-resource-panel .vista-group-overview:hover { background:#d2ddfb; }
+.vista-header :is(summary,a,button):focus-visible,.vista-mobile-drawer :is(summary,a,button):focus-visible {
+  outline:3px solid #284fc9; outline-offset:2px;
+}
+.vista-header .vista-account-link,.vista-mobile-drawer nav .vista-drawer-account {
+  background:#263eac; color:white; border:1px solid #283e9a; border-radius:10px; box-shadow:0 2px 4px #142e6826;
+}
+.vista-header .vista-account-link:hover,.vista-mobile-drawer nav .vista-drawer-account:hover { background:#192e82; }
+dialog.vista-mobile-drawer {
+  padding:20px 16px; background:#f2f5fc; overscroll-behavior:contain; box-shadow:-8px 0 45px #162d4e35;
+}
+.vista-mobile-drawer > header { margin-bottom:20px; }
+.vista-mobile-drawer header h2 { --font-primary:Inter,sans-serif; letter-spacing:-.035em; color:#152748; }
+.vista-mobile-drawer nav { display:grid; gap:7px; }
+.vista-mobile-group { background:#fff; border:1px solid #c2cfe2; border-radius:12px; }
+.vista-mobile-group > summary {
+  display:flex; align-items:center; gap:10px; padding:12px; min-height:50px; cursor:pointer; list-style:none;
+  font-size:14px; font-weight:650; color:#243652;
+}
+.vista-mobile-group > summary::-webkit-details-marker { display:none; }
+.vista-mobile-group > summary .vista-disclosure-arrow { margin-left:auto; }
+.vista-mobile-group .vista-resource-panel { margin:0 7px 7px; }
+.vista-mobile-group .vista-resource-panel ul { grid-template-columns:1fr; gap:0; }
+.vista-mobile-drawer nav .vista-drawer-account { padding:12px 14px; margin-top:6px; font-weight:650; }
+.vista-mobile-drawer > p { margin:9px 2px; font-size:12px; }
+@media(max-width:1080px) {
+  .vista-header .vista-desktop-nav { display:none; }
+  .vista-header .vista-menu-toggle { display:inline-grid; }
+  .vista-header .vista-header-actions { margin-left:auto; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .vista-disclosure-arrow { transition:transform .16s ease-out; }
+  .vista-nav-group[open] > .vista-resource-panel { animation:vista-panel-in .16s ease-out both; }
+  .vista-mobile-drawer[open] { animation:vista-drawer-in .19s ease-out; }
+  @keyframes vista-panel-in { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes vista-drawer-in { from { opacity:.6; transform:translateX(14px); } to { opacity:1; transform:translateX(0); } }
+}
+
+.vista-header .vista-icon-button,.vista-mobile-drawer .vista-icon-button { color:#25459a; }
+@media(max-width:360px) {
+  .vista-header .vista-brand { width:108px; }
+  .vista-header .vista-header-inner { gap:4px; padding-inline:12px; }
+  .vista-header .vista-account-link { white-space:nowrap; }
+}
+
+.vista-shell .vista-header { border-bottom: 3px solid #213868; background: #fff; }
+.vista-header .vista-account-link { border-radius: 8px; }
+.vista-header .vista-nav-group[open] > summary { box-shadow: inset 0 -2px #293fb5; }
+.vista-header .vista-resource-panel { border-top: 4px solid #293fb5; }
+.vista-mobile-drawer > header { border-bottom: 3px solid #253d80; padding-bottom: 12px; }
+
+.vista-public-footer { background: #14233e; color: #f2f6ff; border-top: 5px solid #aacaec; }
+.vista-public-footer > div > section > h2 { color: #fff; }
+.vista-public-footer > div > section > :is(p,ul), .vista-public-footer > .text-muted-foreground, .vista-public-footer button[aria-label="Mentor announcements"], .vista-public-footer > div > a.text-pine { color: #cbd6e9; }
+.vista-public-footer section > ul > li > a:hover, .vista-public-footer > div > a:hover { color: #d0ff74; }
+.vista-public-footer a:has(> img) { background: white; padding: 4px 10px; border-radius: 8px; }

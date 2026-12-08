@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import {
@@ -181,7 +182,7 @@ function GrammarCourseView({ initialDay, initialView, returnTo, userId, loading,
         </div>
       </PageHeader>
 
-      <main inert={loading} className="mx-auto max-w-7xl px-4 py-7 sm:py-9 [&_:focus-visible]:outline [&_:focus-visible]:outline-2 [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-indigo-600">
+      <MainContent inert={loading} className="mx-auto max-w-7xl px-4 py-7 sm:py-9 [&_:focus-visible]:outline [&_:focus-visible]:outline-2 [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-indigo-600">
         {accountPanel}
         <section hidden={view === 'lab' || view === 'profile'} className="overflow-hidden rounded-3xl bg-slate-950 text-white">
           <div className="grid gap-7 p-6 sm:p-8 lg:grid-cols-[minmax(0,1fr)_320px]">
@@ -647,7 +648,7 @@ function GrammarCourseView({ initialDay, initialView, returnTo, userId, loading,
             </section>
           </div>
         )}
-      </main>
+      </MainContent>
     </div>
   )
 }

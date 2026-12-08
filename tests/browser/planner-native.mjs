@@ -1,4 +1,3 @@
-import { selectWorkspacePreview } from './preview-fixture.mjs'
 import { chromium } from 'playwright-core'
 import { execFileSync } from 'node:child_process'
 import assert from 'node:assert/strict'
@@ -9,9 +8,9 @@ const base=process.env.CSSV_TEST_BROWSER_ORIGIN||'https://localhost:3444'
 if(!['localhost','127.0.0.1'].includes(new URL(base).hostname))throw Error('Loopback only')
 const env={...process.env};for(const key of ['DOCKER_HOST','DOCKER_CONTEXT','DOCKER_TLS','DOCKER_TLS_VERIFY','DOCKER_CERT_PATH'])delete env[key]
 const email=`planner-ui-${Date.now()}@example.invalid`
-execFileSync('docker',['--host=unix:///var/run/docker.sock','exec',process.env.CSSV_TEST_PHP_CONTAINER,'php','tests/current-affairs/setup.php','user',email],{env})
-selectWorkspacePreview(email)
-const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox']})
+if (process.env.CSSV_TEST_PHP_CONTAINER) execFileSync('docker',['--host=unix:///var/run/docker.sock','exec',process.env.CSSV_TEST_PHP_CONTAINER,'php','tests/current-affairs/setup.php','user',email],{env})
+else execFileSync('php',['tests/current-affairs/setup.php','user',email],{env})
+const browser=await chromium.launch({executablePath:process.env.CSSV_BROWSER_EXECUTABLE||'/usr/bin/chromium',headless:true,args:['--no-sandbox']})
 const context=await browser.newContext({ignoreHTTPSErrors:true,viewport:{width:1440,height:1000},reducedMotion:'reduce'})
 await isolateNetwork(context,base)
 const page=await context.newPage(),errors=[]
@@ -51,7 +50,7 @@ try {
    await page.getByRole('navigation',{name:'Attempt workspace',exact:true}).getByRole('button',{name:label,exact:true}).click()
    await page.waitForURL(url=>url.searchParams.get('view')===id)
    await page.locator('.prep-workspace').waitFor()
-   if(id==='reading' && new URL(page.url()).searchParams.get('kind')!=='vistagram') { await page.getByRole('link',{name:'Open free Vistagram reading',exact:true}).waitFor(); await page.screenshot({path:'test-artifacts/planner-restructure/native-reading-free-access.png',fullPage:true}); await page.getByRole('link',{name:'Open free Vistagram reading',exact:true}).click(); await page.locator('.prep-workspace').waitFor() }
+   if(id==='reading' && new URL(page.url()).searchParams.get('kind')!=='vistagram') { await page.getByRole('combobox',{name:'Reading area',exact:true}).selectOption('vistagram'); await page.screenshot({path:'test-artifacts/planner-restructure/native-reading-free-access.png',fullPage:true}); await page.locator('.prep-workspace').waitFor() }
    if(id==='settings')await page.getByLabel('Target CSS year',{exact:true}).waitFor()
    else await page.getByRole('heading',{name:{plan:'Continue learning',coverage:'Coverage matrix',reading:'Connect what you read',readiness:'Preparation evidence',reviews:'Progress reviews',history:'Saved plan history'}[id],exact:true}).waitFor()
    await page.waitForFunction(()=>!Array.from(document.querySelectorAll('[role=status]')).some(el=>el.textContent.trim().startsWith('Loading')))

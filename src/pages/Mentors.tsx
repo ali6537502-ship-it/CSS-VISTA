@@ -80,7 +80,7 @@ export default function Mentors() {
           </MentorCard>
         </div>
 
-        <ConsultationCard heading="Choose a CSS VISTA mentor for private guidance" description="Book a paid 1-on-1 Google Meet session to discuss your CSS preparation, subject choices, study strategy or answer-writing direction." />
+        <ConsultationCard heading="Choose a CSS VISTA mentor for private guidance" description="Request a free 1-on-1 Google Meet session to discuss your CSS preparation, subject choices, study strategy or answer-writing direction." />
 
         {/* WhatsApp group */}
         <div className="rounded-xl border bg-gradient-to-r from-emerald-950 to-pine p-6 text-emerald-50">

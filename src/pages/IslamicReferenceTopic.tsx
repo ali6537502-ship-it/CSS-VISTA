@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowLeft, ArrowRight, Search } from 'lucide-react'
@@ -6,6 +7,7 @@ import {
 } from '@/data/islamicReferences'
 import { BilingualRow, LanguageSwitch, WideRow, type LanguageView } from '@/features/islamic-references/Bilingual'
 import LessonNotesCapture from '@/features/notes/LessonNotesCapture'
+import LearningActions from '@/features/learning-journey/LearningActions'
 
 /**
  * One reference.
@@ -91,13 +93,13 @@ export default function IslamicReferenceTopic() {
 
   if (!found) {
     return (
-      <main className="mx-auto max-w-3xl px-4 py-16 text-center">
+      <MainContent className="mx-auto max-w-3xl px-4 py-16 text-center">
         <h1 className="font-display text-2xl font-bold text-pine">Topic not found</h1>
         <p className="mt-2 text-sm text-muted-foreground">This topic is not part of the Islamic Studies reference bank.</p>
         <Link to="/study-material/islamic-studies" className="mt-5 inline-flex items-center gap-1.5 rounded-lg bg-pine px-4 py-2 text-sm font-semibold text-emerald-50">
           <ArrowLeft className="h-4 w-4" /> All chapters
         </Link>
-      </main>
+      </MainContent>
     )
   }
 
@@ -107,7 +109,7 @@ export default function IslamicReferenceTopic() {
   const next = position >= 0 && position < chapter.topics.length - 1 ? chapter.topics[position + 1] : null
 
   return (
-    <div className="mx-auto max-w-5xl px-4 py-5">
+    <div className="vista-reader">
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-[12px] text-muted-foreground">
         <Link to="/study-material/islamic-studies" className="font-medium text-emerald-800 hover:underline underline-offset-2">Islamic Studies</Link>
         <span aria-hidden="true">/</span>
@@ -116,7 +118,7 @@ export default function IslamicReferenceTopic() {
         </Link>
       </nav>
 
-      <header className="mt-3 rounded-xl border bg-white p-4">
+      <header className="reading-masthead mt-3 rounded-xl border bg-white p-4">
         <div className="flex flex-wrap items-start justify-between gap-3">
           <div className="min-w-0">
             <h1 className="font-display text-xl font-bold leading-tight text-pine sm:text-2xl">{topic.titleEn}</h1>
@@ -136,6 +138,7 @@ export default function IslamicReferenceTopic() {
         )}
       </header>
 
+      <LearningActions title={topic.titleEn} subject="Islamic Studies" ready={!!payload}/>
       <div className="mt-3"><LessonNotesCapture title={topic.titleEn} /></div>
 
       <div className="relative mt-4">

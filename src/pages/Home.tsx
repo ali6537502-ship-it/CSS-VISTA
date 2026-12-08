@@ -3,14 +3,21 @@ import { Suspense, useEffect, useMemo, useRef, useState, type CSSProperties, typ
 import { useLocation } from 'react-router'
 import {
   ArrowRight, BarChart3, BookOpen, CalendarCheck2, ChevronRight,
-  CheckCircle2, ClipboardCheck, FileText, Globe2, LibraryBig,
-  NotebookPen, PlayCircle, Search, Eye, EyeOff,
+  CheckCircle2, ClipboardCheck, FileText, Globe2, ListChecks, Map, SpellCheck,
+  PlayCircle, Search, Eye, EyeOff,
   TimerReset, UserPlus, type LucideIcon,
 } from 'lucide-react'
 import { getState, getStats } from '@/lib/store'
 import { getRevisionStats, recentActivities, type Activity } from '@/lib/progress'
 import { defaultHomeCards, sortHomeCardsByPriority } from '@/data/homeCards'
-import { cardIcons } from '@/data/homeCardIcons'
+import { firstLesson, nextLearning } from '@/features/learning-journey/model'
+import { useJourney } from '@/features/learning-journey/useJourney'
+import HomeStudySamples from '@/features/redesign/HomeStudySamples'
+import { HomeSectionIndex, HomeResourceRail } from '@/features/redesign/HomeRails'
+import HomeDirectory from '@/features/redesign/HomeDirectory'
+import { css2026WrittenResult } from '@/data/css2026Result'
+import '@/features/redesign/homeCatalogue.css'
+import '@/features/redesign/homeLayout.css'
 import { buildDailyPlan, localDateKey } from '@/lib/studyPlanner'
 import { lazyWithRecovery } from '@/lib/chunkRecovery'
 import { scheduleIdleWork } from '@/lib/idle'
@@ -25,94 +32,73 @@ interface LinkCard {
   description: string
   to: string
   icon: LucideIcon
-  tone: 'emerald' | 'gold' | 'blue'
 }
 
 const quickActions: LinkCard[] = [
   {
-    title: 'CSS Vista — Optional Study Guide',
-    description: 'All 45 optional papers, source topics and copyable notes commands',
+    title: 'CSS optional subject guides',
+    description: '45 subject outlines and topic guides',
     to: '/css-vista',
     icon: BookOpen,
-    tone: 'emerald',
   },
   {
-    title: 'PMS Vista',
-    description: 'Free PMS preparation & updated PPSC syllabus',
+    title: 'Punjab PMS syllabus',
+    description: '40 subject outlines and chapter plans',
     to: '/pms-vista',
-    icon: BookOpen,
-    tone: 'emerald',
+    icon: Map,
   },
   {
-    title: 'CSS Study Material',
-    description: 'Optional notes, Islamic references & essay roadmap',
-    to: '/study-material',
-    icon: BookOpen,
-    tone: 'emerald',
-  },
-  {
-    title: 'All CSS Subject MCQs',
-    description: 'Compulsory & optional banks',
+    title: 'CSS subject MCQs',
+    description: 'Compulsory and optional question banks',
     to: '/css-mcqs',
-    icon: LibraryBig,
-    tone: 'blue',
+    icon: ListChecks,
   },
   {
-    title: 'English Grammar Course',
+    title: 'English grammar course',
     description: '30 days · lessons, practice & reference',
     to: '/grammar-course',
-    icon: BookOpen,
-    tone: 'emerald',
+    icon: SpellCheck,
   },
   {
-    title: 'CSS Past Paper Analysis',
+    title: 'Past paper analysis',
     description: '3,277 questions mapped topic-wise',
     to: '/css-past-paper-analysis',
     icon: BarChart3,
-    tone: 'emerald',
   },
   {
     title: 'CSS MPT',
     description: 'MCQs, timed mocks & review',
     to: '/mpt',
     icon: TimerReset,
-    tone: 'gold',
   },
   {
-    title: 'GK World',
+    title: 'General Knowledge quizzes',
     description: 'One-liners and category-wise MCQs',
     to: '/gk',
     icon: Globe2,
-    tone: 'blue',
   },
 ]
 
 const featuredServices = [
   {
-    eyebrow: 'BY MS. SADIA ZAHOOR',
     title: 'Customized Written Test Series',
-    description: 'By Miss Sadia Zahoor, PAS · alternate papers · divided syllabus · printable plan. Written mocks only; MPT mocks remain separate.',
+    description: 'Choose your subjects and print a test schedule with Miss Sadia Zahoor, PAS.',
     to: '/test-series',
     action: 'Start customizing',
-    icon: ClipboardCheck,
     variant: 'test',
   },
   {
-    eyebrow: 'HANDWRITTEN NOTES',
-    title: 'Notes by Miss Sadia Zahoor, PAS',
+    title: 'Miss Sadia Zahoor’s handwritten notes',
     description: 'Handwritten, annotated preparation for CSS subjects.',
     to: '/handwritten-notes',
     action: 'Explore notes',
-    icon: NotebookPen,
     variant: 'handwritten',
   },
   {
-    eyebrow: 'CSS NOTES',
     title: 'CSS Notes by Sir Ali Hassan Sargana',
     description: 'Structured examination notes for Current Affairs, Pakistan Affairs, Criminology and Political Science.',
     to: '/notes',
     action: 'View library',
-    icon: LibraryBig,
     variant: 'library',
   },
 ]
@@ -137,37 +123,45 @@ function HomeHero() {
 
   return (
     <section
-      className="cssv-home-hero cssv-home-hero-poster mt-3"
+      className="catalogue-hero"
       aria-labelledby="css-vista-home-title"
     >
-      <div className="cssv-home-hero-copy">
-        <p className="cssv-home-hero-kicker"><span aria-hidden="true" /> CSS Vista</p>
-        <h1 id="css-vista-home-title" className="cssv-home-hero-title">
-          Everything you need to prepare. <span>One platform. Completely free.</span>
-        </h1>
-        <p className="cssv-home-hero-description">
-          Your sincere preparation partner for daily Current Affairs, MCQs, past papers, notes, mock exams and structured study—all in one place.
-        </p>
+      <img className="catalogue-art" src="/images/study-atlas/islamabad-paper-atlas-960.webp"
+        srcSet="/images/study-atlas/islamabad-paper-atlas-560.webp 560w, /images/study-atlas/islamabad-paper-atlas-960.webp 960w"
+        sizes="(max-width: 600px) 57vw, (max-width: 1000px) 54vw, 560px" width="960" height="640" alt="" fetchPriority="high" />
+      <div className="catalogue-intro">
+        <p className="catalogue-kicker">Pakistan’s CSS &amp; PMS exams</p>
+        <h1 id="css-vista-home-title">Everything you need to prepare. <span>One platform. Completely free.</span></h1>
+        <p>Work through past papers, test yourself with subject MCQs, or study grammar and essay writing with CSS Vista’s mentors.</p>
+        <div className="catalogue-actions">
+          <Link to="#all-css-vista-features">All CSS Vista features <ArrowRight size={16}/></Link>
+          <Link to={user ? '/account/dashboard' : '/start-css'}>{user ? 'My study home' : 'Beginner’s guide to CSS'} <ChevronRight size={15}/></Link>
+        </div>
       </div>
+    </section>
+  )
+}
+
+function HomeAccount() {
+  const { user } = useAccount()
+  return (
       <div className="cssv-home-account-column">
         <div className="cssv-home-account-heading">
           <span className="cssv-home-account-icon" aria-hidden="true"><UserPlus className="h-5 w-5" /></span>
           <span className="cssv-home-account-status"><i /> Always free</span>
         </div>
-        <p className="cssv-home-account-overline">Start your personal workspace</p>
         <h2 className="cssv-home-account-title"><span>Free</span> student account</h2>
-        <p className="cssv-home-account-intro">Turn CSS Vista into your own connected preparation dashboard.</p>
+        <p className="cssv-home-account-intro">Save lessons for revision and keep your place across study sessions.</p>
         <ul className="cssv-home-account-benefits" aria-label="Free account benefits">
           <li><CheckCircle2 /><span><strong>Continue instantly</strong> from your last question or resource</span></li>
           <li><CheckCircle2 /><span><strong>Access daily Current Affairs</strong> alongside MCQs and study resources</span></li>
           <li><CheckCircle2 /><span><strong>Keep everything together</strong>—planner, progress, bookmarks and mistakes</span></li>
         </ul>
-        <Link to={user ? '/account/dashboard' : '/account'} className="cssv-home-account-cta">
+        <Link to={user ? '/account/dashboard' : '/account?mode=create'} className="cssv-home-account-cta">
           {user ? 'Open my dashboard' : 'Create my free account'} <ArrowRight className="h-4 w-4" />
         </Link>
         {!user && <span className="cssv-home-account-note">No payment required · Private study data</span>}
       </div>
-    </section>
   )
 }
 
@@ -176,7 +170,7 @@ const VistagramHomePreview = lazyWithRecovery(() => import('@/features/vistagram
 const TutorialAnnouncement = lazyWithRecovery(() => import('@/components/TutorialAnnouncement'))
 const MilestoneCelebration = lazyWithRecovery(() => import('@/components/MilestoneCelebration').then((m) => ({ default: m.MilestoneCelebration })))
 
-function DeferredExamIntelligenceHomeCard({ enabled }: { enabled: boolean }) {
+function NearViewport({ enabled = true, children, id }: { enabled?: boolean; children: ReactNode; id?: string }) {
   const markerRef = useRef<HTMLDivElement>(null)
   const [ready, setReady] = useState(false)
 
@@ -202,42 +196,8 @@ function DeferredExamIntelligenceHomeCard({ enabled }: { enabled: boolean }) {
   if (!enabled) return null
 
   return (
-    <div ref={markerRef} className="min-h-px">
-      {ready && <Suspense fallback={null}><ExamIntelligenceHomeCard /></Suspense>}
-    </div>
-  )
-}
-
-function DeferredHomeExtras() {
-  const markerRef = useRef<HTMLDivElement>(null)
-  const [ready, setReady] = useState(false)
-
-  useEffect(() => {
-    if (ready) return undefined
-    const marker = markerRef.current
-    if (!marker) return undefined
-
-    if (!('IntersectionObserver' in window)) {
-      return scheduleIdleWork(() => setReady(true), { timeout: 5_000, fallbackDelay: 3_500 })
-    }
-
-    const observer = new IntersectionObserver((entries) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return
-      setReady(true)
-      observer.disconnect()
-    }, { rootMargin: '120px 0px' })
-
-    observer.observe(marker)
-    return () => observer.disconnect()
-  }, [ready])
-
-  return (
-    <div ref={markerRef} className="min-h-px">
-      {ready && (
-        <Suspense fallback={null}>
-          <TutorialAnnouncement showCard={false} />
-        </Suspense>
-      )}
+    <div ref={markerRef} id={id} className="min-h-px">
+      {ready && <Suspense fallback={null}>{children}</Suspense>}
     </div>
   )
 }
@@ -294,7 +254,7 @@ function VisibilityToggle({ open, onToggle, label }: { open: boolean; onToggle: 
 
 function AnimatedCollapse({ open, children }: { open: boolean; children: ReactNode }) {
   return (
-    <div className={`cssv-collapsible-panel ${open ? 'is-open' : 'is-closing'}`} aria-hidden={!open}>
+    <div className={`cssv-collapsible-panel ${open ? 'is-open' : 'is-closing'}`} aria-hidden={!open} inert={!open}>
       <div className="cssv-collapsible-panel-inner">{children}</div>
     </div>
   )
@@ -309,33 +269,54 @@ function getContinueProgress(activity: Activity | undefined, stats: ReturnType<t
 }
 
 export default function Home() {
+  const { user, loading } = useAccount()
+  return <HomeContent key={user?.id ?? (loading ? 'loading' : 'visitor')} />
+}
+
+function hasStoredAccount() {
+  try { return Boolean(localStorage.getItem('cssvista:progress-owner')) } catch { return true }
+}
+
+function HomeContent() {
   const location = useLocation()
   const { user } = useAccount()
   const [showContinueStudy, setShowContinueStudy] = useState(true)
   const [homeCards, setHomeCards] = useState(defaultHomeCards)
-  const initialState = useMemo(() => getState(), [])
-  const stats = useMemo(() => getStats(initialState), [initialState])
-  const activity = useMemo(() => recentActivities(4)[0], [])
-  const revisionStats = useMemo(() => getRevisionStats(), [])
+  const { loading } = useAccount()
+  const readPersonalState = !loading && (Boolean(user) || !hasStoredAccount())
+  const initialState = readPersonalState ? getState() : undefined
+
+  const { journey } = useJourney()
+  const history = readPersonalState ? recentActivities(40) : []
+  const lastLesson = nextLearning(journey, history)
+  const legacy = history.find(item => item.path.startsWith('/') && !item.path.startsWith('//') && !item.path.includes('\\'))
+  const activity: Activity | undefined = lastLesson && (!legacy || lastLesson.visitedAt >= legacy.ts)
+    ? { path: lastLesson.path, label: lastLesson.title, ts: lastLesson.visitedAt, type: 'page' }
+    : legacy
+  const start = user ? firstLesson.path : '/start-css'
+  const due = readPersonalState ? getRevisionStats().due : 0
   const today = useMemo(() => localDateKey(), [])
-  const completed = initialState.planTaskCompletions?.[today] ?? []
-  const plannerSettings = initialState.studyPlanner
+  const completed = initialState?.planTaskCompletions?.[today] ?? []
+  const plannerSettings = initialState?.studyPlanner
   const hasPlanner = Boolean(plannerSettings)
   const todayTasks = useMemo(
-    () => plannerSettings
-      ? buildDailyPlan(plannerSettings, initialState.subjectProgress, today, revisionStats.due).slice(0, 4)
+    () => plannerSettings && initialState
+      ? buildDailyPlan(plannerSettings, initialState.subjectProgress, today, due).slice(0, 4)
       : [],
-    [initialState.subjectProgress, plannerSettings, revisionStats.due, today],
+    [initialState, plannerSettings, due, today],
   )
   const completedCount = todayTasks.filter((task) => completed.includes(task.id)).length
-  const [showDailyCelebration, setShowDailyCelebration] = useState(() => {
-    if (!todayTasks.length || completedCount !== todayTasks.length) return false
-    const milestoneKey = `cssvista:celebrated:daily-plan:${today}`
-    if (localStorage.getItem(milestoneKey)) return false
-    localStorage.setItem(milestoneKey, '1')
-    return true
-  })
-  const continueProgress = getContinueProgress(activity, stats, initialState)
+  const [showDailyCelebration, setShowDailyCelebration] = useState(false)
+  useEffect(() => {
+    if (!todayTasks.length || completedCount !== todayTasks.length) return
+    const key = ['cssvista:celebrated:daily-plan', user?.id ?? 'visitor', today].join(':')
+    try {
+      if (localStorage.getItem(key)) return
+      localStorage.setItem(key, '1')
+      setShowDailyCelebration(true)
+    } catch { /* Device storage is optional for the celebration. */ }
+  }, [completedCount, todayTasks.length, today, user?.id])
+  const continueProgress = initialState && activity ? getContinueProgress(activity, getStats(initialState), initialState) : 0
   const allFeatures = useMemo(
     () => sortHomeCardsByPriority(homeCards
       .filter((card) => (
@@ -343,7 +324,6 @@ export default function Home() {
         && !(MPT_HIBERNATED && (card.to.startsWith('/mpt') || card.id === 'mpt-grand-mock'))
         && card.id !== 'pms-grand-mock'
         && !card.to.includes('mode=pms-mock')
-        && card.id !== 'current-affairs'
         && !card.to.includes('/current-affairs')
         && card.id !== 'pakistan-affairs'
         && !card.to.includes('/pakistan-affairs')
@@ -353,24 +333,31 @@ export default function Home() {
         && !card.to.startsWith('/book-summaries')
         && card.id !== 'downloads'
         && !card.to.includes('/downloads')
-        && card.id !== 'one-liner-gk'
-        && (hasPlanner || card.id !== 'study-planner')
+        && !['study-material', 'optional-notes'].includes(card.id)
+        && !['/study-material', '/study-material/optional'].includes(card.to.split(/[?#]/)[0].replace(/\/+$/, ''))
       )))
       ,
-    [hasPlanner, homeCards],
+    [homeCards],
   )
 
   useEffect(() => {
     setShowContinueStudy(true)
   }, [location.key])
 
-  useEffect(() => scheduleIdleWork(() => {
-    void import('@/lib/admin')
-      .then(({ mergedHomeCards }) => setHomeCards(mergedHomeCards(defaultHomeCards)))
-      .catch(() => {
-        // The static homepage catalogue remains complete if optional admin content cannot load.
-      })
-  }, { timeout: 3_000, fallbackDelay: 900 }), [])
+  useEffect(() => {
+    let active = true
+    let unsubscribe: (() => void) | undefined
+    const cancel = scheduleIdleWork(() => {
+      void import('@/lib/admin').then(({ ADMIN_CONTENT_EVENT, mergedHomeCards }) => {
+        if (!active) return
+        const refresh = () => setHomeCards(mergedHomeCards(defaultHomeCards))
+        refresh()
+        window.addEventListener(ADMIN_CONTENT_EVENT, refresh)
+        unsubscribe = () => window.removeEventListener(ADMIN_CONTENT_EVENT, refresh)
+      }).catch(() => { /* Keep the bundled catalogue available offline. */ })
+    }, { timeout: 3000, fallbackDelay: 900 })
+    return () => { active = false; cancel(); unsubscribe?.() }
+  }, [])
 
   useEffect(() => {
     const restoreDismissedPanels = () => {
@@ -384,9 +371,13 @@ export default function Home() {
     }
   }, [])
 
+  const challenge = allFeatures.find(card => card.id === 'five-minute')
+  const shelf = allFeatures.find(card => card.id === 'books')
   return (
-    <div className="cssv-home min-h-screen pb-4 text-slate-900">
-      <div className="mx-auto max-w-[1240px] px-3 py-4 sm:px-5 sm:py-5 lg:px-8 lg:py-7">
+    <div className="cssv-home catalogue-home min-h-screen pb-4 text-slate-900">
+      <div className={'home-layout' + (challenge || shelf ? ' has-resource-rail' : '')}>
+        <HomeSectionIndex cards={allFeatures}/>
+        <div className="home-canvas">
         <div id="cssv-home-ad-free-top" data-cssv-auto-ad-exclusion="home-top">
           <div
             className="cssv-reveal mb-2 flex w-full flex-col items-center gap-1 text-center text-[11px] leading-tight text-emerald-800 sm:flex-row sm:justify-between sm:gap-2 sm:text-[12px]"
@@ -406,14 +397,49 @@ export default function Home() {
             aria-label="Search notes, MCQs, subjects, past papers and more"
           >
             <Search className="h-4 w-4 shrink-0 text-emerald-700" />
-            <span className="min-w-0 flex-1 truncate text-[13px] text-slate-400">Search notes, MCQs, subjects, past papers…</span>
-            <span className="hidden rounded-md bg-slate-100 px-1.5 py-1 text-[9px] font-bold text-slate-500 sm:block">⌘ K</span>
+            <span className="min-w-0 flex-1 truncate text-[13px] text-slate-600">Search notes, MCQs, subjects, past papers…</span>
+            <kbd className="hidden rounded-md bg-slate-100 px-2 py-1 text-[11px] font-semibold text-slate-700 sm:block">Ctrl K / ⌘ K</kbd>
           </button>
 
           <HomeHero />
         </div>
 
-        <TutorialVideoCard className="mt-4" />
+        <section className="cssv-reveal mt-6" style={{ '--cssv-delay': '120ms' } as CSSProperties} aria-labelledby="quick-access">
+          <div className="catalogue-section-head"><h2 id="quick-access">Start preparing</h2><Link to={css2026WrittenResult.pagePath}>CSS 2026 written result <ArrowRight size={15}/></Link></div>
+          <div className="catalogue-quick">
+            {quickActions.filter((item) => !(MPT_HIBERNATED && item.to.startsWith('/mpt'))).map((item) => (
+              <Link
+                key={item.title}
+                to={item.to}
+                className="catalogue-shortcut"
+              >
+                <span className="catalogue-icon"><item.icon size={22} aria-hidden="true"/></span>
+                <span><strong>{item.title}</strong><small>{item.description}</small></span>
+                <ChevronRight className="catalogue-shortcut-arrow" size={15} aria-hidden="true"/>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <section className="cssv-reveal mt-6" style={{ '--cssv-delay': '160ms' } as CSSProperties} aria-labelledby="featured-services">
+          <SectionHeading title="Mentor notes and written tests" headingId="featured-services" />
+          <div className="catalogue-mentors">
+            {featuredServices.map((service) => (
+              <Link
+                key={service.to}
+                to={service.to}
+                className={'catalogue-mentor catalogue-mentor-' + service.variant}
+              >
+                {service.variant === 'test' ? <span className="catalogue-mentor-art"><ClipboardCheck size={44} strokeWidth={1.4}/></span>
+                  : <img loading="lazy" src={service.variant === 'library' ? '/images/study-atlas/mentor-ali.jpg' : '/images/study-atlas/mentor-sadia.jpg'} width="64" height="76" alt=""/>}
+                <span className="catalogue-mentor-copy"><strong>{service.title}</strong><small>{service.description}</small>
+                  <b>{service.action} <ArrowRight size={14}/></b></span>
+              </Link>
+            ))}
+          </div>
+        </section>
+
+        <HomeDirectory cards={allFeatures} />
 
         <section className="mt-4 rounded-[24px] border border-emerald-200 bg-gradient-to-r from-emerald-50 via-white to-[#e8f5e9] px-5 py-5 shadow-sm sm:px-7 sm:py-6" aria-labelledby="home-pms-vista-title">
           <div className="flex flex-wrap items-center justify-between gap-5">
@@ -427,7 +453,7 @@ export default function Home() {
         </section>
 
         <Link to="/100-million-trees" className="group relative isolate mt-4 block overflow-hidden rounded-[26px] border border-[#96c69b]/40 bg-[#092f23] text-white shadow-[0_18px_48px_rgba(5,47,29,0.16)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_25px_55px_rgba(5,47,29,0.24)] focus-visible:outline focus-visible:outline-4 focus-visible:outline-offset-4 focus-visible:outline-emerald-500" aria-label="Explore the Esar ul Ebad Welfare Foundation and CSS Vista 100 Million Trees for Punjab campaign">
-          <img src="https://images.unsplash.com/photo-1568309507341-b4cfba3caf92?auto=format&fit=crop&w=1400&q=78" width="1400" height="700" loading="lazy" decoding="async" alt="" aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-70 transition-transform duration-700 group-hover:scale-[1.035]"/>
+          <img onError={e => { e.currentTarget.style.opacity = "0" }} src="https://images.unsplash.com/photo-1568309507341-b4cfba3caf92?auto=format&fit=crop&w=1400&q=78" width="1400" height="700" loading="lazy" decoding="async" alt="" aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-70 transition-transform duration-700 group-hover:scale-[1.035]"/>
           <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#06291f] via-[#073a2b]/95 to-[#06291e]/55" aria-hidden="true"/>
           <div className="pointer-events-none absolute -right-8 -top-16 h-52 w-52 rounded-full border border-emerald-100/20 sm:h-72 sm:w-72" aria-hidden="true"/>
           <div className="relative flex min-h-[178px] flex-col justify-between gap-4 p-5 sm:min-h-[194px] sm:flex-row sm:items-center sm:gap-8 sm:p-7">
@@ -448,7 +474,7 @@ export default function Home() {
         <MptMockStrip className="mt-3" />
 
 
-        <Suspense fallback={null}><VistagramHomePreview /></Suspense>
+        <NearViewport id="home-vistagram"><VistagramHomePreview /></NearViewport>
 
         <section className="cssv-reveal mt-5" style={{ '--cssv-delay': '80ms' } as CSSProperties} aria-labelledby="continue-studying">
           <SectionHeading
@@ -470,10 +496,10 @@ export default function Home() {
                     {activity ? 'Pick up where you stopped' : 'Your first step'}
                   </p>
                   <h3 className="mt-0.5 line-clamp-1 text-[14px] font-bold">
-                    {activity?.label || 'Build your CSS preparation roadmap'}
+                    {activity?.label || (user ? firstLesson.title : 'Build your CSS preparation roadmap')}
                   </h3>
                   <p className="mt-0.5 line-clamp-1 text-[10px] text-slate-500">
-                    {activity ? relativeTime(activity.ts) : 'Choose subjects, understand the exam and begin with confidence.'}
+                    {activity ? relativeTime(activity.ts) : user ? firstLesson.subject : 'Choose subjects, understand the exam and begin with confidence.'}
                   </p>
                   {continueProgress > 0 && (
                     <div className="mt-1.5 flex items-center gap-2">
@@ -485,7 +511,7 @@ export default function Home() {
                   )}
                 </div>
                 <Link
-                  to={activity?.path || '/start-css'}
+                  to={activity?.path || start}
                   className="cssv-tap relative inline-flex h-9 shrink-0 items-center gap-1 rounded-lg bg-emerald-900 px-2.5 text-[10px] font-bold text-white shadow-[0_8px_20px_rgba(4,78,52,0.18)]"
                 >
                   {activity ? 'Resume' : <>Start<span className="sr-only"> CSS preparation</span></>} <ArrowRight className="h-3.5 w-3.5" />
@@ -495,7 +521,8 @@ export default function Home() {
           </AnimatedCollapse>
         </section>
 
-        <DeferredExamIntelligenceHomeCard enabled={Boolean(user)} />
+        <HomeAccount />
+        <NearViewport enabled={Boolean(user)}><ExamIntelligenceHomeCard /></NearViewport>
 
         {hasPlanner && (
           <section className="cssv-reveal mt-3" style={{ '--cssv-delay': '35ms' } as CSSProperties} aria-labelledby="planner-home-card">
@@ -511,73 +538,14 @@ export default function Home() {
           </section>
         )}
 
-        <section className="cssv-reveal mt-6" style={{ '--cssv-delay': '120ms' } as CSSProperties} aria-labelledby="quick-access">
-          <SectionHeading title="Start preparing" eyebrow="Quick access" />
-          <div id="quick-access" className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-6 lg:gap-2.5">
-            {quickActions.filter((item) => !(MPT_HIBERNATED && item.to.startsWith('/mpt'))).map((item) => (
-              <Link
-                key={item.title}
-                to={item.to}
-                className={`cssv-glass-panel cssv-quick-card cssv-quick-${item.tone} cssv-tap group flex min-h-[80px] min-w-0 flex-col items-start gap-1.5 rounded-xl border p-2.5 sm:flex-row sm:items-center sm:gap-2.5 sm:p-3`}
-              >
-                <span className="cssv-glass-icon cssv-quick-icon flex h-8 w-8 shrink-0 items-center justify-center rounded-lg sm:h-9 sm:w-9">
-                  <item.icon className={`h-4 w-4 sm:h-[18px] sm:w-[18px] ${item.title === 'GK World' ? 'cssv-globe' : item.title === 'CSS MPT' ? 'cssv-timer' : ''}`} />
-                </span>
-                <span className="min-w-0">
-                  <span className="block truncate text-[11px] font-bold leading-tight text-slate-900 sm:text-[13px]">{item.title}</span>
-                  <span className="mt-0.5 block line-clamp-1 text-[8px] leading-tight text-slate-500 sm:text-[10px]">{item.description}</span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
-
         <LuckyDrawDiscovery />
-        <DeferredHomeExtras />
 
-        <section className="cssv-reveal mt-6" style={{ '--cssv-delay': '160ms' } as CSSProperties} aria-labelledby="featured-services">
-          <SectionHeading title="Featured services" eyebrow="Built for serious preparation" />
-          <div id="featured-services" className="grid gap-3 md:grid-cols-3">
-            {featuredServices.map((service) => (
-              <Link
-                key={service.eyebrow}
-                to={service.to}
-                className="cssv-glass-panel cssv-feature-card cssv-tap group min-w-0 overflow-hidden rounded-2xl border"
-              >
-                <span className="flex min-w-0 flex-col p-4">
-                  <span className="text-[9px] font-extrabold uppercase tracking-[0.15em] text-emerald-700">{service.eyebrow}</span>
-                  <span className={`mt-2 font-bold leading-snug text-slate-900 ${service.variant === 'test' ? 'text-[19px] tracking-[-0.025em]' : 'text-[15px]'}`}>{service.title}</span>
-                  <span className={`mt-1 line-clamp-2 leading-relaxed text-slate-500 ${service.variant === 'test' ? 'text-[10px]' : 'text-[11px]'}`}>{service.description}</span>
-                  <span className="mt-3 inline-flex items-center gap-1 text-[11px] font-bold text-emerald-800">
-                    {service.action} <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-                  </span>
-                </span>
-              </Link>
-            ))}
-          </div>
-        </section>
 
-        <section className="cssv-reveal mt-6" aria-labelledby="all-css-vista-features">
-          <SectionHeading title="All CSS Vista features" eyebrow="Everything in one place" />
-          <div id="all-css-vista-features" className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-4">
-            {allFeatures.map((feature) => {
-              const FeatureIcon = cardIcons[feature.icon] ?? BookOpen
-              return (
-                <Link key={feature.id} to={feature.to} className="cssv-glass-panel cssv-feature-link cssv-tap group flex min-h-[58px] min-w-0 items-center gap-2.5 rounded-xl border p-2.5">
-                  <span className="cssv-glass-icon grid h-8 w-8 shrink-0 place-items-center rounded-lg text-emerald-800">
-                    <FeatureIcon className="h-4 w-4" />
-                  </span>
-                  <span className="min-w-0 flex-1">
-                    <span className="line-clamp-2 block text-[10px] font-bold leading-tight text-slate-800 sm:text-[11px]">{feature.title}</span>
-                    <span className="mt-0.5 line-clamp-1 block text-[8px] text-slate-400 sm:text-[9px]">{feature.desc}</span>
-                  </span>
-                  <ChevronRight className="h-3.5 w-3.5 shrink-0 text-slate-300" />
-                </Link>
-              )
-            })}
-          </div>
-        </section>
+        <HomeStudySamples/>
+        <TutorialVideoCard className="mt-4" inlinePlayer={<Suspense fallback={null}><TutorialAnnouncement inline /></Suspense>} />
 
+        </div>
+        <HomeResourceRail challenge={challenge} shelf={shelf}/>
       </div>
       {showDailyCelebration && (
         <Suspense fallback={null}>

@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { BookOpen, CheckCircle2, ChevronDown, Download, ExternalLink, FileText, Loader2, Newspaper, Printer, Search, X } from 'lucide-react'
@@ -169,7 +170,7 @@ export default function CurrentAffairs() {
   return (
     <div>
       <PageHeader title="Global Pakistan Affairs Expanded" description="Current and Pakistan affairs from the supplied 11 July–16 August 2026 dossier, with dated one-liners, MCQs, issue files and the weekly magazine." />
-      <main className="mx-auto max-w-6xl px-4 py-8">
+      <MainContent className="mx-auto max-w-6xl px-4 py-8">
         <section className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-emerald-200 bg-emerald-50/60 p-5"><div><h2 className="text-lg font-bold text-pine">Your Daily Current Affairs Briefing</h2><p className="mt-1 text-sm text-muted-foreground">Published daily news, explanations, revision facts and original sources — open to everyone without an account.</p></div><Link to="/daily-briefing" className="inline-flex min-h-11 items-center rounded-md bg-pine px-4 text-sm font-semibold text-white">Explore the daily dashboard</Link></section>
         {batch && <section className="mb-5 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4 sm:flex sm:items-center sm:justify-between sm:gap-4" aria-label="Supplied dossier coverage"><div><p className="text-xs font-extrabold uppercase tracking-[.15em] text-emerald-800">Global Pakistan Affairs Expanded</p><p className="mt-1 text-sm font-semibold text-pine">11 July–16 August 2026 · supplied source collection</p></div><p className="mt-2 text-xs font-bold text-emerald-900 sm:mt-0">{batch.oneLiners.length.toLocaleString()} one-liners · {batch.mcqs.length.toLocaleString()} MCQs</p></section>}
         <div className="grid grid-cols-2 gap-2 lg:grid-cols-4">
@@ -224,7 +225,7 @@ export default function CurrentAffairs() {
             </ul>
           </section>
         )}
-      </main>
+      </MainContent>
 
       {viewer && weeklyMagazine.pdfUrl && <div className="fixed inset-0 z-[100] flex flex-col bg-slate-950 text-white print:hidden" role="dialog" aria-modal="true" aria-label="Weekly magazine viewer"><div className="flex items-center justify-between gap-3 border-b border-white/15 p-3"><p className="truncate text-sm font-semibold">{weeklyMagazine.title} · {weeklyMagazine.issue}</p><button type="button" onClick={() => setViewer(false)} className="grid h-10 w-10 place-items-center rounded-lg border border-white/25" aria-label="Close magazine"><X className="h-5 w-5" /></button></div><object data={weeklyMagazine.pdfUrl} type="application/pdf" className="min-h-0 flex-1 bg-white"><p className="p-6">Your browser cannot display this PDF inline. <a href={weeklyMagazine.pdfUrl} className="underline">Open the magazine</a>.</p></object></div>}
     </div>

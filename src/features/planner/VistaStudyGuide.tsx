@@ -334,8 +334,8 @@ export default function VistaStudyGuide({ exam, mode = 'syllabus' }: { exam: Vis
   if(!catalogue)return <div className="pl-panel-loading" role="status">Loading your syllabus and preparation guide…</div>
   return <div className="vg-root">
     <section className="vg-hero">
-      <div><p className="pl-kicker">YOUR PERSONALIZED PREPARATION</p><h2>{exam==='pms-punjab'?'PMS Vista':'CSS Vista'}</h2><p>{exam==='pms-punjab'?'Choose your starting subjects and priorities. Build English Essay themes, follow a personal schedule, and track real study progress.':'Prepare for CSS through syllabus-based daily study plans, one to three parallel subjects, analytical chapter notes commands, revision and progress tracking.'}</p></div>
-      <button className="pl-secondary" onClick={()=>setSettingsOpen(open=>!open)}><Settings2 size={16}/>Subjects and routine</button>
+      <div><h2>My subjects and timetable</h2><p>Choose the papers you want to study and how many subjects to cover each day.</p></div>
+      {mode !== 'settings' && <button className="pl-secondary" aria-expanded={settingsOpen} onClick={()=>setSettingsOpen(open=>!open)}><Settings2 size={16}/>Subjects and routine</button>}
     </section>
     {exam==='pms-punjab'&&<section className="vg-panel vg-pms-today" aria-label="Today's PMS tasks">
       <div className="vg-section-head"><div><p className="pl-kicker">YOUR PMS DAILY PLAN</p><h3>Today's PMS tasks</h3><p>{readableDay(today)} · {todayRows.filter(task=>task.status==='completed').length} of {todayRows.length} scheduled tasks completed</p></div><Link className="pl-secondary" to={todayLink}>Open PMS Today</Link></div>
@@ -445,8 +445,13 @@ export default function VistaStudyGuide({ exam, mode = 'syllabus' }: { exam: Vis
         {(active.notes||[]).length>0&&<details className="vg-readings"><summary>Source instructions and notes</summary>{(active.notes||[]).map((n,i)=><p key={i}>{n}</p>)}</details>}
       </div>}
     </section>
-    <section className="vg-resources"><Link to="/account/precis"><BookOpen size={19}/><span><strong>Précis Guide</strong><small>Handbook, writing lessons and practice</small></span></Link><Link to="/study-material/essay-themes"><Sparkles size={19}/><span><strong>Essay Themes 2027</strong><small>Research themes and preparation roadmap</small></span></Link><Link to="/account/practice"><CheckCircle2 size={19}/><span><strong>Practice and mocks</strong><small>Apply and test what you have studied</small></span></Link><Link to="/account/progress"><Clock3 size={19}/><span><strong>My performance</strong><small>Review your recorded practice progress</small></span></Link></section>
-    {exam==='pms-punjab' && <p className="vg-note"><Link to="/account/tasks?exam=pms-punjab&view=pms">View previous PMS outline and historical checklist</Link></p>}
-    <p className="vg-note"><Clock3 size={14}/> Personal schedules and chapter checks are self-reported. Your original tasks, syllabus history and account records are not deleted.</p>
+    <section className="vg-resources">
+      <Link to="/account/precis"><BookOpen size={19}/><span><strong>Précis Guide</strong><small>Handbook, writing lessons and practice</small></span></Link>
+      <Link to="/study-material/essay-themes"><Sparkles size={19}/><span><strong>Essay Themes 2027</strong><small>Research themes and preparation roadmap</small></span></Link>
+      <Link to="/account/practice"><CheckCircle2 size={19}/><span><strong>General Science course</strong><small>Study science lessons and review your course progress</small></span></Link>
+      <Link to="/account/progress"><Clock3 size={19}/><span><strong>My performance</strong><small>Review your recorded practice progress</small></span></Link>
+    </section>
+    {exam==='pms-punjab' && <p className="vg-note"><Link to="/pms-vista">View the Punjab PMS syllabus and source documents</Link></p>}
+    <p className="vg-note"><Clock3 size={14} aria-hidden="true"/> Chapter progress reflects the work you mark complete.</p>
   </div>
 }

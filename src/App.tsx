@@ -1,9 +1,9 @@
-import WorkspaceVariant from '@/features/workspace-preview/WorkspaceVariant'
 import { useWorkspacePreview } from '@/features/workspace-preview/context'
 import { Suspense } from 'react'
 import { Navigate, Routes, Route, useLocation } from 'react-router'
 import { ProfileGate } from './components/ProfileGate'
 import Layout from './components/Layout'
+import RevisionRedirect from './features/redesign/RevisionRedirect'
 
 import ErrorBoundary from './components/ErrorBoundary'
 import { AdSenseProvider } from './components/Ads'
@@ -84,11 +84,6 @@ const AccountSubjects = lazy(() => import('./pages/account/Subjects'))
 const AccountPractice = lazy(() => import('./pages/account/WorkspaceSections').then(m => ({ default:m.Practice })))
 const AccountDirectory = lazy(() => import('./pages/account/WorkspaceSections').then(m => ({ default:m.Directory })))
 const AccountMore = lazy(() => import('./pages/account/WorkspaceSections').then(m => ({ default:m.More })))
-const ClassicAccount = lazy(() => import('./features/workspace-classic/pages/Account'))
-const ClassicAccountHome = lazy(() => import('./features/workspace-classic/pages/AccountHome'))
-const ClassicFpscSyllabus = lazy(() => import('./features/workspace-classic/pages/FpscSyllabus'))
-const ClassicAccountProgress = lazy(() => import('./features/workspace-classic/pages/account/Progress'))
-const ClassicAccountLibrary = lazy(() => import('./features/workspace-classic/pages/account/Library'))
 const AccountHome = lazy(() => import('./pages/AccountHome'))
 const AccountTasks = lazy(() => import('./pages/account/Tasks'))
 const AccountProgress = lazy(() => import('./pages/account/Progress'))
@@ -101,7 +96,7 @@ const AccountTutor = lazy(() => import('./pages/account/Tutor'))
 const AccountSkills = lazy(() => import('./pages/account/Skills'))
 const AccountAnswerPerformance = lazy(() => import('./pages/account/AnswerPerformance'))
 const AccountLearning = lazy(() => import('./pages/account/Learning'))
-const AccountLibrary = lazy(() => import('./pages/account/Library'))
+const AccountRevision = lazy(() => import('./pages/account/Revision'))
 const MyVistaNotes = lazy(() => import('./features/notes/MyVistaNotes'))
 const NotesProtectionPending = lazy(() => import('./features/notes/NotesProtectionPending'))
 const AccountVistagram = lazy(() => import('./pages/account/Vistagram'))
@@ -217,7 +212,7 @@ export default function App() {
         <Route path="/answer-evaluation" element={<S><AnswerEvaluation /></S>} />
         <Route path="/past-papers/view/:id" element={<S><PastPaperOpen /></S>} />
         <Route path="/live-theme-demos" element={<S><LiveThemeDemos /></S>} />
-        <Route path="/fpsc-syllabus" element={<S><WorkspaceVariant classic={<ClassicFpscSyllabus />}><FpscSyllabus /></WorkspaceVariant></S>} />
+        <Route path="/fpsc-syllabus" element={<S><FpscSyllabus /></S>} />
         <Route path="/css-past-paper-analysis" element={<S><CssPastPaperAnalysis /></S>} />
         <Route path="/gk/cat/:slug" element={<S><GKCategory /></S>} />
         <Route path="/gk/quiz" element={<S><GKQuiz /></S>} />
@@ -234,18 +229,18 @@ export default function App() {
         <Route path="/journal/opinion-the-next-48-hours" element={<S><JournalArchiveArticle articleSlug="opinion-the-next-48-hours" /></S>} />
         <Route path="/journal/opinion-harassers-calculus" element={<S><JournalArchiveArticle articleSlug="opinion-harassers-calculus" /></S>} />
         <Route path="/opinions" element={<Navigate to="/journal" replace />} />
-        <Route path="/account" element={<S><WorkspaceVariant entry classic={<ClassicAccount />}><Account /></WorkspaceVariant></S>} />
+        <Route path="/account" element={<S><Account /></S>} />
         {/* The account home is the chooser; each declared account route renders
             its own focused page, so a bookmark or a refresh lands where the
             student expects. */}
-        <Route path="/account/dashboard" element={<ProfileGate><S><WorkspaceVariant classic={<ClassicAccountHome />}><AccountHome /></WorkspaceVariant></S></ProfileGate>} />
-        <Route path="/account/subjects" element={<ProfileGate><S><WorkspaceVariant classic={<Navigate to="/account/dashboard" replace />}><AccountSubjects /></WorkspaceVariant></S></ProfileGate>} />
-        <Route path="/account/practice" element={<ProfileGate><S><WorkspaceVariant classic={<Navigate to="/account/dashboard" replace />}><AccountPractice /></WorkspaceVariant></S></ProfileGate>} />
-        <Route path="/account/directory" element={<ProfileGate><S><WorkspaceVariant classic={<Navigate to="/account/dashboard" replace />}><AccountDirectory /></WorkspaceVariant></S></ProfileGate>} />
-        <Route path="/account/more" element={<ProfileGate><S><WorkspaceVariant classic={<Navigate to="/account/dashboard" replace />}><AccountMore /></WorkspaceVariant></S></ProfileGate>} />
+        <Route path="/account/dashboard" element={<ProfileGate><S><AccountHome /></S></ProfileGate>} />
+        <Route path="/account/subjects" element={<ProfileGate><S><AccountSubjects /></S></ProfileGate>} />
+        <Route path="/account/practice" element={<ProfileGate><S><AccountPractice /></S></ProfileGate>} />
+        <Route path="/account/directory" element={<ProfileGate><S><AccountDirectory /></S></ProfileGate>} />
+        <Route path="/account/more" element={<ProfileGate><S><AccountMore /></S></ProfileGate>} />
         <Route path="/account/plan" element={<ProfileGate><S><StudyPlanner /></S></ProfileGate>} />
         <Route path="/account/tasks" element={<ProfileGate><S><AccountTasks /></S></ProfileGate>} />
-        <Route path="/account/progress" element={<ProfileGate><S><WorkspaceVariant classic={<ClassicAccountProgress />}><AccountProgress /></WorkspaceVariant></S></ProfileGate>} />
+        <Route path="/account/progress" element={<ProfileGate><S><AccountProgress /></S></ProfileGate>} />
         <Route path="/account/gsa-tutor" element={<ProfileGate><S><GSATutor /></S></ProfileGate>} />
         <Route path="/account/fitness-coach" element={<ProfileGate><S><FitnessCoach /></S></ProfileGate>} />
         <Route path="/account/english" element={<ProfileGate><S><AccountEnglish /></S></ProfileGate>} />
@@ -262,7 +257,8 @@ export default function App() {
         <Route path="/account/general-ability/*" element={<Navigate to="/account/practice" replace />} />
         <Route path="/account/membership/*" element={<Navigate to="/account/settings" replace />} />
         <Route path="/account/ai-usage/*" element={<Navigate to="/account/progress" replace />} />
-        <Route path="/account/library" element={<ProfileGate><S><WorkspaceVariant classic={<ClassicAccountLibrary />}><AccountLibrary /></WorkspaceVariant></S></ProfileGate>} />
+        <Route path="/account/revision" element={<ProfileGate><S><AccountRevision /></S></ProfileGate>} />
+        <Route path="/account/library" element={<RevisionRedirect />} />
         <Route path="/account/notes" element={<ProfileGate><S>{NOTES_RELEASED ? <MyVistaNotes /> : <NotesProtectionPending />}</S></ProfileGate>} />
         <Route path="/account/vistagram" element={<ProfileGate><S><AccountVistagram /></S></ProfileGate>} />
         {/* MPT examination portal (docs/mpt). The server enforces every rule;

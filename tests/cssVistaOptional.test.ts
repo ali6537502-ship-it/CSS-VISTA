@@ -58,12 +58,12 @@ test('every transcribed CSS optional has a topic command and source-entry copy a
 test('all 45 public CSS subject URLs are routed and 3 untranscribed scan-only pages avoid indexing',()=>{
   const app=readFileSync('src/App.tsx','utf8')
   const prerender=readFileSync('scripts/prerender/routes.tsx','utf8')
-  const navbar=readFileSync('src/components/Layout.tsx','utf8')
+  const navbar=readFileSync('src/features/redesign/navigation.ts','utf8')
   const subjects=readFileSync('src/pages/account/Subjects.tsx','utf8')
   assert.match(app,/path="\/css-vista"/)
   assert.match(app,/path="\/css-vista\/syllabus\/:subject"/)
   assert.match(prerender,/cssVistaOptionals\.map/)
-  assert.match(navbar,/CSS Vista — Optional Topic Guides/)
+  assert.match(navbar,/CSS topic guides/)
   assert.match(subjects,/Browse every optional paper/)
   assert.equal(findRouteDefinition('/css-vista')?.indexable,true)
   for(const paper of published) {

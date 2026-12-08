@@ -1,5 +1,5 @@
-// Public catalogue of owner-authorised note samples. The complete paid notes
-// are delivered privately and are never bundled into the public application.
+// Free public catalogue of owner-authorised notes. Unpublished source documents
+// remain private and are never bundled into the public application.
 export interface NoteDocument {
   id: string
   title: string
@@ -143,7 +143,7 @@ const criminologyTopics = [
   'Urban & Rural Crime',
 ]
 
-export const notesPurchaseActionLabel = 'Contact to purchase'
+export const notesPurchaseActionLabel = 'Ask about availability'
 
 export const noteProducts: NoteProduct[] = [
   {
@@ -151,7 +151,7 @@ export const noteProducts: NoteProduct[] = [
     subject: 'Current Affairs and Pakistan Affairs',
     description: 'Issue-wise current-affairs analysis and broad Pakistan Affairs coverage with background, evidence, quotations and answer-writing angles.',
     topics: currentPakistanAffairsTopics,
-    pricing: { regularPrice: 7000, offerPrice: 5250 },
+    pricing: { regularPrice: 0, offerPrice: 0 },
     samples: [
       { id: 'cpec', title: 'China–Pakistan Economic Corridor (CPEC)', kind: 'docx', url: '/samples/cpec-css-notes-with-maps.docx', pages: 19, sizeBytes: 1608084 },
       { id: 'pakistan-india-relations-pages', title: 'Pakistan–India Relations and Kashmir', kind: 'pdf', url: '/samples/pakistan-india-relations-kashmir-ca-pa.pdf', pages: 36, sizeBytes: 274098 },
@@ -165,7 +165,7 @@ export const noteProducts: NoteProduct[] = [
     subject: 'Criminology',
     description: 'Theories of crime, criminal justice, investigation, forensics, juvenile justice and examination-focused practice material.',
     topics: criminologyTopics,
-    pricing: { regularPrice: 3600, offerPrice: 2700 },
+    pricing: { regularPrice: 0, offerPrice: 0 },
     samples: [
       { id: 'psychological-theory-crime', title: 'Psychological Theory of Crime', kind: 'pdf', url: '/samples/psychological-theory-of-crime-criminology-sample.pdf', pages: 45, sizeBytes: 29760155 },
       { id: 'cybercrime', title: 'Cybercrime', kind: 'pdf', url: '/samples/cybercrime-criminology-sample.pdf', pages: 49, sizeBytes: 40115324 },
@@ -176,7 +176,7 @@ export const noteProducts: NoteProduct[] = [
     subject: 'Political Science',
     description: 'Paper I and II coverage, including Western and Muslim political thought, constitutions, political systems and comparative politics.',
     topics: politicalScienceTopics,
-    pricing: { regularPrice: 4000, offerPrice: 3000 },
+    pricing: { regularPrice: 0, offerPrice: 0 },
     samples: [
       { id: 'state-system-pages', title: 'The State System and Islamic State', kind: 'pdf', url: '/samples/state-system-political-science-sample.pdf', pages: 33, sizeBytes: 30000398 },
       { id: 'forms-of-government', title: 'Forms of Government', kind: 'pdf', url: '/samples/forms-of-government-political-science-sample.pdf', pages: 21, sizeBytes: 14829678 },
@@ -188,7 +188,7 @@ export const noteProducts: NoteProduct[] = [
     subject: 'European History',
     description: 'Structured European History material covering major events, personalities, ideologies and analytical examination themes.',
     topics: [],
-    pricing: { regularPrice: 6000, offerPrice: 6000 },
+    pricing: { regularPrice: 0, offerPrice: 0 },
     previewVideoId: 'Rin64vnoMFQ',
     samples: [
       { id: 'french-revolution', title: 'Events of the French Revolution (1789–1799)', kind: 'image-pages', previewFolder: 'french-revolution', pages: 3, sizeBytes: 310490 },
@@ -197,7 +197,7 @@ export const noteProducts: NoteProduct[] = [
   },
 ]
 
-export const notesCoverageStatement = 'Complete subject coverage designed to reduce dependence on multiple books and scattered preparation material.'
+export const notesCoverageStatement = 'Read every published document for free. The topic lists describe the wider collection; some source documents are not yet published.'
 
 export const bundle = {
   title: 'Complete Notes Bundle',

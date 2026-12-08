@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode, type ClipboardEvent } from 'react'
 import { useAccount } from '@/lib/accountContext'
 import { useSearchParams } from 'react-router'
@@ -521,7 +522,7 @@ export default function MyVistaNotes() {
 
   const ToolbarButton=({label,command,value,children}:{label:string;command:string;value?:string;children:ReactNode})=><button type="button" disabled={loadingPage||!selectedPage||busy} title={label} aria-label={label} className={toolStyle} onMouseDown={event=>event.preventDefault()} onClick={()=>format(command,value)}>{children}</button>
 
-  return <main className="vista-notes" aria-label="My VISTA Notes">
+  return <MainContent className="vista-notes" aria-label="My VISTA Notes">
     <header className="notes-main-header">
       <div><p className="notes-eyebrow">YOUR PRIVATE STUDY NOTEBOOK</p><h1>My Notes</h1><p>Organise subjects, write freely and sync across your devices.</p></div>
       <div className="notes-header-actions"><button type="button" onClick={()=>void loadList(false)} title="Refresh notes"><RefreshCw size={17}/> Refresh</button><button type="button" className="notes-primary" onClick={()=>void createNote()} disabled={busy||trash}><Plus size={17}/> New note</button></div>
@@ -618,5 +619,5 @@ export default function MyVistaNotes() {
     {(error||message)&&<div className={'notes-message'+(error?' error':'')} role="alert"><span>{error||message}</span><button type="button" aria-label="Dismiss message" onClick={()=>{setError('');setMessage('')}}><X size={15}/></button></div>}
     {folderForm&&<div className="notes-modal-backdrop" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)setFolderForm(null)}}><form className="notes-modal" onSubmit={event=>void saveFolder(event)} aria-label="Folder settings"><h2>{folderForm.id?'Edit folder':'New folder'}</h2><label>Name <input autoFocus required maxLength={180} value={folderForm.name} onChange={e=>setFolderForm({...folderForm,name:e.target.value})}/></label><label>Inside <select value={folderForm.parent_id??''} onChange={e=>setFolderForm({...folderForm,parent_id:e.target.value||null})}><option value="">Root level</option>{folders.filter(f=>!f.deleted_at&&f.id!==folderForm.id&&folderIsVisible(f.id)).map(f=><option value={f.id} key={f.id}>{'— '.repeat(Math.max(0,f.depth-1))+f.name}</option>)}</select></label><div className="notes-modal-actions">{folderForm.id&&<button type="button" onClick={()=>{if(window.confirm('Move this folder to Recently deleted? Its notes remain recoverable.'))void mutation({action:'folder_trash',id:folderForm.id},()=>{setFolderForm(null);setSelectedFolder(null)})}}><Trash2 size={16}/> Delete</button>}<button type="button" onClick={()=>setFolderForm(null)}>Cancel</button><button className="notes-primary" type="submit" disabled={busy}>Save folder</button></div></form></div>}
     {history&&<div className="notes-modal-backdrop" role="presentation" onMouseDown={e=>{if(e.target===e.currentTarget)setHistory(null)}}><section className="notes-modal notes-history" aria-label="Version history"><div className="notes-pane-heading"><h2>Page history</h2><button onClick={()=>setHistory(null)} aria-label="Close history"><X size={18}/></button></div>{history.length?history.map(row=><button key={row.version} className="notes-history-row" onClick={()=>void previewRevision(row.version)}>Version {row.version} — {fmtTime(row.created_at)}</button>):<p>No earlier versions yet.</p>}{historyPreview&&<><h3>Version {historyPreview.version}</h3><div className="notes-history-preview" dangerouslySetInnerHTML={{__html:sanitizeNoteHtml(historyPreview.html)}}/><button type="button" className="notes-primary" onClick={()=>void restoreRevision()} disabled={dirty||busy}>Restore this version</button></>}<p className="notes-storage-note">Restoring creates a new version and preserves the current page in history.</p></section></div>}
-  </main>
+  </MainContent>
 }

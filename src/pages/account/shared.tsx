@@ -1,5 +1,4 @@
-import WorkspaceVariant from '@/features/workspace-preview/WorkspaceVariant'
-import * as Classic from '@/features/workspace-classic/pages/account/shared'
+import MainContent from '@/components/MainContent'
 import { subjectVisual } from '@/features/workspace/Visuals'
 import WorkspaceAvatar from '@/features/workspace/WorkspaceAvatar'
 import { completedSourceTopics, targetDays } from '@/features/workspace/model'
@@ -109,7 +108,7 @@ export function useSyllabusTotal() {
 function PreviewAccountPage({ title, intro, action, children }: { title: string; intro: string; action?: ReactNode; children: ReactNode }) {
   const { user, syncStatus } = useAccount()
   return (
-    <main className="ws-account-page min-h-screen bg-white">
+    <MainContent className="ws-account-page min-h-screen bg-white">
       <div className="mx-auto max-w-5xl px-4 py-8 sm:py-12">
         <Link to="/account/dashboard" className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-slate-500 hover:text-emerald-800">
           <ArrowLeft className="h-4 w-4" /> My CSS Vista
@@ -136,7 +135,7 @@ function PreviewAccountPage({ title, intro, action, children }: { title: string;
             route registry, not by this page. */}
         <div className="mt-12"><AuthenticatedAccountAd /></div>
       </div>
-    </main>
+    </MainContent>
   )
 }
 
@@ -192,12 +191,12 @@ function PreviewTaskItem({ task, refresh }: { task: StudyScheduleTask; refresh: 
   )
 }
 
-export function AccountPage(props: Parameters<typeof PreviewAccountPage>[0]) { return <WorkspaceVariant classic={<Classic.AccountPage {...props}/>}><PreviewAccountPage {...props}/></WorkspaceVariant> }
+export function AccountPage(props: Parameters<typeof PreviewAccountPage>[0]) { return <PreviewAccountPage {...props}/> }
 
-export function SectionTitle(props: Parameters<typeof PreviewSectionTitle>[0]) { return <WorkspaceVariant classic={<Classic.SectionTitle {...props}/>}><PreviewSectionTitle {...props}/></WorkspaceVariant> }
+export function SectionTitle(props: Parameters<typeof PreviewSectionTitle>[0]) { return <PreviewSectionTitle {...props}/> }
 
-export function Metric(props: Parameters<typeof PreviewMetric>[0]) { return <WorkspaceVariant classic={<Classic.Metric {...props}/>}><PreviewMetric {...props}/></WorkspaceVariant> }
+export function Metric(props: Parameters<typeof PreviewMetric>[0]) { return <PreviewMetric {...props}/> }
 
-export function EmptyNote(props: Parameters<typeof PreviewEmptyNote>[0]) { return <WorkspaceVariant classic={<Classic.EmptyNote {...props}/>}><PreviewEmptyNote {...props}/></WorkspaceVariant> }
+export function EmptyNote(props: Parameters<typeof PreviewEmptyNote>[0]) { return <PreviewEmptyNote {...props}/> }
 
-export function TaskItem(props: Parameters<typeof PreviewTaskItem>[0]) { return <WorkspaceVariant classic={<Classic.TaskItem {...props}/>}><PreviewTaskItem {...props}/></WorkspaceVariant> }
+export function TaskItem(props: Parameters<typeof PreviewTaskItem>[0]) { return <PreviewTaskItem {...props}/> }

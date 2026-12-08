@@ -1,5 +1,6 @@
 import { preparationGeneration, preparationOwner, preparationPhysicalKey, preparationKeys, preparationWriteCurrent } from './preparationStorage'
 import { notifyProgressChanged } from '@/lib/progressEvents'
+import { JOURNEY_KEY, mergeJourneys } from '../features/learning-journey/model.ts'
 
 export type ProgressSnapshot = Record<string, unknown>
 
@@ -158,6 +159,11 @@ export function mergeProgressSnapshots(
   local: ProgressSnapshot,
 ): ProgressSnapshot {
   const merged = mergeValues(cloud, local) as ProgressSnapshot
+  if (JOURNEY_KEY in cloud || JOURNEY_KEY in local) {
+    const owner = preparationOwner()
+    if (owner) merged[JOURNEY_KEY] = mergeJourneys(cloud[JOURNEY_KEY], local[JOURNEY_KEY], owner)
+    else delete merged[JOURNEY_KEY]
+  }
   if (GSA_PROGRESS_KEY in cloud || GSA_PROGRESS_KEY in local) {
     merged[GSA_PROGRESS_KEY] = mergeGsaProgress(cloud[GSA_PROGRESS_KEY], local[GSA_PROGRESS_KEY])
   }

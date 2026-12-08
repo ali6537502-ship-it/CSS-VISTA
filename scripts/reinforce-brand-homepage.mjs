@@ -42,6 +42,12 @@ function reinforceHomepage(html) {
   if (!next.includes('rel="home"')) {
     next = next.replace('<link rel="canonical"', `<link rel="home" href="${homeCanonical}" title="CSS Vista" />\n    <link rel="canonical"`)
   }
+  // React emits the responsive hero preload with the prerendered body. Move
+  // that same hint ahead of the homepage scripts without duplicating the image.
+  const heroPreload = next.match(/<link\b[^>]*rel="preload"[^>]*islamabad-paper-atlas[^>]*>/i)?.[0]
+  if (heroPreload) {
+    next = next.replace(heroPreload, '').replace(/(<meta name="viewport"[^>]*>)/, (viewport) => viewport + '\n    ' + heroPreload)
+  }
   return next
 }
 

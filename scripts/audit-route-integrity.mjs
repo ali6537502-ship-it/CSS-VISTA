@@ -150,6 +150,24 @@ for (const key of [...collections].slice(0, 20)) {
   await check(`/past-papers/${key}`, { canonical: `${CANONICAL_ORIGIN}/past-papers/${key}`, indexable: true })
 }
 
+// Account roadmaps and published briefing links must survive a refresh.
+const essayIndex = JSON.parse(await readFile(join(root, 'src/data/bundled/essay-themes-index.json'), 'utf8'))
+for (const { slug } of essayIndex.themes) {
+  await check('/study-material/essay-themes/' + slug, { indexable: false })
+}
+if (resolveRequest(rules, clientDir, '/study-material/essay-themes/no-such-roadmap').status !== 404) {
+  failures.push('Unknown essay roadmap must return 404')
+}
+await check('/daily-briefing/2027-01-01-01', { indexable: false })
+for (const [legacy, destination] of Object.entries({
+  'general-ability': 'practice', membership: 'settings', 'ai-usage': 'progress',
+})) {
+  const result = resolveRequest(rules, clientDir, '/account/' + legacy + '/history')
+  if (result.status !== 302 || result.redirect !== '/account/' + destination) {
+    failures.push('Legacy account link did not redirect to ' + destination)
+  }
+}
+
 // --- Redirects -------------------------------------------------------------
 // One hop to the final canonical URL, never a chain and never a loop.
 for (const redirect of ROUTE_REDIRECTS) {

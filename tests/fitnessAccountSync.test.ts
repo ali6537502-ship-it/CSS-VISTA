@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import * as learningJourney from '../src/features/learning-journey/model.ts'
 import { readFileSync } from 'node:fs'
 import ts from 'typescript'
 
@@ -10,6 +11,7 @@ const moduleExports={}
 new Function('exports','require',code)(moduleExports,path=>{
  if(path==='./preparationStorage')return {preparationOwner:()=>owner}
  if(path==='@/lib/progressEvents')return {notifyProgressChanged:()=>{}}
+ if(path.endsWith('learning-journey/model.ts'))return learningJourney
  throw Error('Unknown test module '+path)
 })
 const merge=(moduleExports as {mergeProgressSnapshots:(cloud:Record<string,unknown>,local:Record<string,unknown>)=>Record<string,unknown>}).mergeProgressSnapshots

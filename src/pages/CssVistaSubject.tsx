@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowRight, BookOpen, Check, ChevronRight, ClipboardCopy } from 'lucide-react'
@@ -48,21 +49,21 @@ export default function CssVistaSubject() {
   const [only, setOnly] = useState('')
   const paper = useMemo(() => item ? cssGuideSubjects({ subjects: [item] }).find(entry => entry.id === item.slug) : undefined, [item])
   const units = useMemo(() => paper ? guideUnits(paper,'css') : [], [paper])
-  if (!item || !paper) return <main className="mx-auto max-w-4xl px-4 py-12">
+  if (!item || !paper) return <MainContent className="mx-auto max-w-4xl px-4 py-12">
     <h1 className="text-2xl font-bold">Optional subject not found</h1>
     <Link to="/css-vista" className="mt-4 inline-block font-semibold text-emerald-800 underline">Browse CSS optional subjects</Link>
-  </main>
+  </MainContent>
   const idx = cssVistaOptionals.findIndex(p=>p.slug===item.slug)
   const previous = cssVistaOptionals[idx-1]
   const next = cssVistaOptionals[idx+1]
   const plannerUrl = '/account/tasks?exam=css&view=syllabus&subject='+encodeURIComponent(item.slug)
   const configUrl = '/account/tasks?exam=css&view=settings'
   const hasTranscription = item.sections.length>0
-  return <main className="mx-auto max-w-5xl px-4 pb-16 pt-6 sm:px-6">
+  return <MainContent className="mx-auto max-w-5xl px-4 pb-16 pt-6 sm:px-6">
     <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-xs text-slate-600">
       <Link to="/">Home</Link><ChevronRight size={12}/><Link to="/css-vista" className="text-emerald-800">CSS Vista</Link><ChevronRight size={12}/><span dir="auto">{item.name}</span>
     </nav>
-    <header className="rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white p-6 sm:p-8">
+    <header className="syllabus-detail rounded-2xl border border-emerald-200 bg-gradient-to-br from-emerald-50 to-white p-6 sm:p-8">
       <p className="text-xs font-bold uppercase tracking-wide text-emerald-800">FPSC CSS · Optional group {item.group} · {item.marks} marks</p>
       <h1 className="mt-2 font-[Georgia,serif] text-3xl font-semibold leading-tight text-slate-900">{item.name} — syllabus and preparation commands</h1>
       <p className="mt-3 text-sm leading-7 text-slate-700">
@@ -139,5 +140,5 @@ export default function CssVistaSubject() {
       {next && <Link to={'/css-vista/syllabus/'+next.slug} className="ml-auto underline">Next: {next.name}</Link>}
     </nav>
     <p className="mt-8 text-xs leading-6 text-slate-600">Source: {cssVistaSource.title}, {cssVistaSource.publisher}. <a href={cssVistaSource.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-emerald-800 underline">Original FPSC syllabus PDF</a>. The original official syllabus remains authoritative.</p>
-  </main>
+  </MainContent>
 }

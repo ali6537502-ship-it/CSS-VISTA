@@ -47,7 +47,7 @@ test('owner-removed preview cards are absent from the public notes catalogue', (
   assert.ok(removedIds.every((id) => !publicIds.includes(id)))
 })
 
-test('owner-supplied topic coverage and September offer prices are preserved exactly', () => {
+test('owner-supplied topic coverage is retained and every published note is free', () => {
   const products = getVisibleNoteProducts(Date.parse('2026-08-31T12:00:00+05:00'))
   const currentPakistan = products.find((product) => product.id === 'ca-pa')!
   const politicalScience = products.find((product) => product.id === 'political-science')!
@@ -60,12 +60,12 @@ test('owner-supplied topic coverage and September offer prices are preserved exa
   assert.equal(criminology.topics.length, 23)
   assert.deepEqual(
     [currentPakistan, politicalScience, criminology].map((product) => getNoteDisplayPrice(product, duringOffer).price),
-    [5250, 3000, 2700],
+    [0, 0, 0],
   )
   assert.equal(isNotesDiscountActive(duringOffer), true)
   assert.equal(isNotesDiscountActive(afterOffer), false)
   assert.deepEqual(
     [currentPakistan, politicalScience, criminology].map((product) => getNoteDisplayPrice(product, afterOffer).price),
-    [7000, 4000, 3600],
+    [0, 0, 0],
   )
 })

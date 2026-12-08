@@ -1,0 +1,164 @@
+
+> css-vista@1.0.0 test:gsa-tutor
+> node --test tests/gsaTutorPlan.test.mjs tests/gsaTutorSync.test.mjs
+
+TAP version 13
+# Subtest: course loads only a small catalogue until a chapter is opened
+ok 1 - course loads only a small catalogue until a chapter is opened
+  ---
+  duration_ms: 192.7556
+  type: 'test'
+  ...
+# Subtest: every duration retains all 141 unique lessons
+ok 2 - every duration retains all 141 unique lessons
+  ---
+  duration_ms: 382.1839
+  type: 'test'
+  ...
+# Subtest: deep lesson uses full original sections with progressive reading and written recall
+ok 3 - deep lesson uses full original sections with progressive reading and written recall
+  ---
+  duration_ms: 111.0034
+  type: 'test'
+  ...
+# Subtest: rescheduling keeps saved completion, revision, bookmarks and drafts
+ok 4 - rescheduling keeps saved completion, revision, bookmarks and drafts
+  ---
+  duration_ms: 130.683
+  type: 'test'
+  ...
+# Subtest: another account hydration does not leak previous account study history
+ok 5 - another account hydration does not leak previous account study history
+  ---
+  duration_ms: 48.3986
+  type: 'test'
+  ...
+# Subtest: standalone stale course cannot write into a different account
+ok 6 - standalone stale course cannot write into a different account
+  ---
+  duration_ms: 93.0859
+  type: 'test'
+  ...
+# Subtest: standalone storage ownership change hides the previous course before another action
+ok 7 - standalone storage ownership change hides the previous course before another action
+  ---
+  duration_ms: 45.317
+  type: 'test'
+  ...
+# Subtest: standalone uses reset partitions and rejects a stale generation without overwriting legacy data
+ok 8 - standalone uses reset partitions and rejects a stale generation without overwriting legacy data
+  ---
+  duration_ms: 137.8741
+  type: 'test'
+  ...
+# Subtest: chapter inventories preserve every source question and model answer without invention
+ok 9 - chapter inventories preserve every source question and model answer without invention
+  ---
+  duration_ms: 4.5628
+  type: 'test'
+  ...
+# Subtest: chapter practice records the actual missed question and preserves every retest
+ok 10 - chapter practice records the actual missed question and preserves every retest
+  ---
+  duration_ms: 98.3983
+  type: 'test'
+  ...
+# Subtest: revision notebook takes the learner directly to the exact missed question
+ok 11 - revision notebook takes the learner directly to the exact missed question
+  ---
+  duration_ms: 134.7782
+  type: 'test'
+  ...
+# Subtest: studied lessons are distinct from self-rated clear lessons
+ok 12 - studied lessons are distinct from self-rated clear lessons
+  ---
+  duration_ms: 46.0472
+  type: 'test'
+  ...
+# Subtest: a wrong concept check cannot be self-rated clear until it is passed
+ok 13 - a wrong concept check cannot be self-rated clear until it is passed
+  ---
+  duration_ms: 172.9857
+  type: 'test'
+  ...
+# Subtest: rest days are excluded without dropping lessons or changing the total number of study sessions
+ok 14 - rest days are excluded without dropping lessons or changing the total number of study sessions
+  ---
+  duration_ms: 76.5232
+  type: 'test'
+  ...
+# Subtest: dated recall is explicitly scheduled and retained after plan changes
+ok 15 - dated recall is explicitly scheduled and retained after plan changes
+  ---
+  duration_ms: 62.9098
+  type: 'test'
+  ...
+# Subtest: science models show the correct source-linked concept and respond to the learner
+ok 16 - science models show the correct source-linked concept and respond to the learner
+  ---
+  duration_ms: 423.4182
+  type: 'test'
+  ...
+# Subtest: corrupt day or impossible all-week-off plans are refused without removing saved work
+ok 17 - corrupt day or impossible all-week-off plans are refused without removing saved work
+  ---
+  duration_ms: 48.2597
+  type: 'test'
+  ...
+# Subtest: short course clearly warns when tentative workload exceeds available time
+ok 18 - short course clearly warns when tentative workload exceeds available time
+  ---
+  duration_ms: 57.6308
+  type: 'test'
+  ...
+# Subtest: newer cloud timetable is not overwritten by an older device
+ok 19 - newer cloud timetable is not overwritten by an older device
+  ---
+  duration_ms: 1.8116
+  type: 'test'
+  ...
+# Subtest: a later completion resolves earlier revision even on a second device
+ok 20 - a later completion resolves earlier revision even on a second device
+  ---
+  duration_ms: 0.28
+  type: 'test'
+  ...
+# Subtest: bookmarks honour a later explicit removal and can be re-added
+ok 21 - bookmarks honour a later explicit removal and can be re-added
+  ---
+  duration_ms: 0.2139
+  type: 'test'
+  ...
+# Subtest: unrelated study records remain untouched by GSA merge policy
+ok 22 - unrelated study records remain untouched by GSA merge policy
+  ---
+  duration_ms: 0.1481
+  type: 'test'
+  ...
+# Subtest: cross-device review resolution wins over older incorrect answers
+ok 23 - cross-device review resolution wins over older incorrect answers
+  ---
+  duration_ms: 0.2733
+  type: 'test'
+  ...
+# Subtest: newer incorrectly answered question can reopen a prior resolved question
+ok 24 - newer incorrectly answered question can reopen a prior resolved question
+  ---
+  duration_ms: 0.1382
+  type: 'test'
+  ...
+# Subtest: later dated recall wins and separate recall attempt histories survive device merges
+ok 25 - later dated recall wins and separate recall attempt histories survive device merges
+  ---
+  duration_ms: 0.2253
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2805.7461

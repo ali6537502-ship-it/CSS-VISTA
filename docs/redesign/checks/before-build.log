@@ -1,0 +1,36 @@
+
+> css-vista@1.0.0 prebuild
+> npm run audit:mpt-release
+
+
+> css-vista@1.0.0 audit:mpt-release
+> node scripts/mpt/audit-release.mjs
+
+{
+  "gate": "source",
+  "series": "37e077d8e04f860f",
+  "papers": 37,
+  "questions": 7400,
+  "kept": 594,
+  "warnings": [
+    "Mock 11: mpt-ga-d-0478: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":8,\"classes\":[\"uncertain\",\"uncertain\",\"false\",\"uncertain\"]})",
+    "Mock 11: mpt-ga-d-0416: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0351: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0364: “between” does not explicitly mean immediate neighbours",
+    "Mock 12: mpt-ga-d-0452: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":8,\"classes\":[\"uncertain\",\"uncertain\"]})",
+    "Mock 12: mpt-ga-d-0475: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 14: mpt-ga-d-0479: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 15: mpt-ga-d-0343: “between” does not explicitly mean immediate neighbours",
+    "Mock 15: mpt-ga-d-0476: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\",\"uncertain\",\"uncertain\"]})",
+    "Mock 15: mpt-ga-d-0387: “between” does not explicitly mean immediate neighbours",
+    "Mock 16: mpt-ga-d-0455: unique keyed answer not entailed by the delivered text ({\"valid\":[],\"models\":16,\"classes\":[\"uncertain\",\"uncertain\"]})",
+    "Mock 17: mpt-ga-d-0411: “between” does not explicitly mean immediate neighbours"
+  ]
+}
+MPT release gate PASS
+
+> css-vista@1.0.0 build
+> node scripts/build-target.mjs hostinger
+
+HOSTINGER PREFLIGHT ERROR: Node 26.13.0 is outside the supported range >=22.0.0 <25. Use Node 22.x on Hostinger.
+Hostinger preflight passed: Node runtime, canonical origin, and public build-time environment are safe for deployment.

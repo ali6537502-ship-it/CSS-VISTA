@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { preparationPhysicalKey, preparationGeneration } from '@/lib/preparationStorage'
 import { RESET_CHANGED_EVENT } from '@/features/preparation-reset/model'
 import { useEffect, useRef, useState } from 'react'
@@ -39,7 +40,7 @@ function snapshot(progress: GsaProgress) {
 }
 export default function GSATutorPage() {
   const { user, loading } = useAccount()
-  if (loading) return <main className="p-8" role="status">Loading your GSA study space…</main>
+  if (loading) return <MainContent className="p-8" role="status">Loading your GSA study space…</MainContent>
   return <GSATutorWorkspace key={user?.id ?? 'guest'} />
 }
 
@@ -105,11 +106,11 @@ function GSATutorWorkspace() {
     setManualSync(result.error || 'Your account sync completed.')
   }
 
-  if (loading) return <main className="p-8" role="status">Loading your GSA study space…</main>
+  if (loading) return <MainContent className="p-8" role="status">Loading your GSA study space…</MainContent>
   return (
-    <main className="bg-[#f7f8f5] text-slate-900">
+    <MainContent className="bg-[#f7f8f5] text-slate-900">
       <div className="mx-auto max-w-screen-2xl px-3 pb-4 pt-5 sm:px-6">
-        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+        <div className="course-workbench mb-4 flex flex-wrap items-center justify-between gap-3">
           <div>
             <p className="text-[11px] font-extrabold uppercase tracking-[.14em] text-emerald-800">CSS VISTA · General Science Part I</p>
             <h1 className="mt-1 text-xl font-bold sm:text-2xl">GSA Tutor</h1>
@@ -143,7 +144,7 @@ function GSATutorWorkspace() {
         key={user?.id ?? (loading ? "session-loading" : "guest")}
         ref={iframeRef}
         title="CSS VISTA GSA Tutor interactive lessons and personal course schedule"
-        src="/gsa-tutor/studio.html?v=gsa-tutor-upgrade-20261106"
+        src="/gsa-tutor/studio.html?v=study-desk-20261207"
         className="block w-full border-0 bg-white"
         style={{ height: frameHeight }}
         onLoad={() => {
@@ -161,6 +162,6 @@ function GSATutorWorkspace() {
       <div className="mx-auto max-w-screen-2xl px-5 py-6 text-xs leading-6 text-slate-600">
         This preview follows the uploaded General Science textbook. Its source questions and explanations still require complete editorial verification before a final educational release.
       </div>
-    </main>
+    </MainContent>
   )
 }

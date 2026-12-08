@@ -26,6 +26,10 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 3000,
     allowedHosts: ['terminal.local'],
+    // Explicit opt-in for the disposable native PHP runtime during local work.
+    proxy: process.env.CSSV_NATIVE_API_ORIGIN ? {
+      '/api': { target: process.env.CSSV_NATIVE_API_ORIGIN, changeOrigin: true, headers: { Origin: process.env.CSSV_SITE_ORIGIN || process.env.CSSV_NATIVE_API_ORIGIN } },
+    } : undefined,
   },
   resolve: {
     alias: {

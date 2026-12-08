@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 
 
 import { useEffect, useMemo, useState } from 'react'
@@ -188,9 +189,9 @@ export default function CssSubjectMcqs() {
       <div>
       <PageHeader
           title={selected.name}
-          description="Focused CSS subject practice from the complete structurally validated owner-supplied bank. Every answer, save, response time and mistake connects to the existing progress system."
+          description="Filter by syllabus topic, answer a question, then check your reasoning. Your answered questions and mistakes appear in the practice filters below."
         />
-        <main className="mx-auto max-w-6xl px-4 py-7 sm:py-9">
+        <MainContent className="mx-auto max-w-6xl px-4 py-7 sm:py-9">
           <button type="button" onClick={closeSubject} className="inline-flex min-h-10 items-center gap-1.5 text-sm font-bold text-emerald-800 hover:underline">
             <ArrowLeft className="h-4 w-4" /> All CSS subjects
           </button>
@@ -272,7 +273,7 @@ export default function CssSubjectMcqs() {
               <button type="button" onClick={() => { setMode('topic'); setTopic('All topics'); setWithinQuery('') }} className="mt-3 rounded-lg border px-4 py-2 text-sm font-bold text-pine">Reset filters</button>
             </div>
           )}
-        </main>
+        </MainContent>
       </div>
     )
     return content
@@ -282,25 +283,16 @@ export default function CssSubjectMcqs() {
     <div>
       <PageHeader
         title="All CSS Subject MCQs"
-        description="Quality-gated banks for compulsory and optional papers. Every official subject remains visible while additional questions complete academic review."
+        description="Choose a compulsory or optional subject, answer questions by syllabus area, and revisit your mistakes."
       />
-      <main className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
-        <section className="overflow-hidden rounded-2xl bg-pine text-white shadow-sm" aria-label="MCQ bank overview">
-          <div className="grid gap-5 p-5 sm:grid-cols-[1fr_auto] sm:items-center sm:p-7">
-            <div>
-              <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-amber-300">CSS written subjects</p>
-              <h2 className="mt-2 max-w-2xl font-display text-xl font-bold leading-tight sm:text-2xl">Pick your subject. Challenge your recall. Master the paper.</h2>
-            </div>
-            <div className="grid grid-cols-2 gap-2 text-center">
-              <div className="rounded-xl bg-white/10 px-4 py-3"><strong className="block text-xl">{index?.subjects.length ?? '–'}</strong><span className="text-[10px] text-emerald-100">Active subjects</span></div>
-              <div className="rounded-xl bg-white/10 px-4 py-3"><strong className="block text-xl">{index?.total.toLocaleString() ?? '–'}</strong><span className="text-[10px] text-emerald-100">Practice MCQs</span></div>
-            </div>
-          </div>
-        </section>
-
+      <MainContent className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
+        <div className="bank-summary" aria-label="MCQ bank overview">
+          <span><strong>{index?.subjects.length ?? '–'}</strong> active subjects</span>
+          <span><strong>{index?.total.toLocaleString() ?? '–'}</strong> practice MCQs</span>
+        </div>
         <section className="mt-6" aria-labelledby="subject-bank-directory">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
-            <div><h2 id="subject-bank-directory" className="font-display text-xl font-bold text-pine">Choose a subject</h2><p className="mt-1 text-xs text-muted-foreground">Inactive syllabus slots stay visible so the official subject hierarchy remains complete.</p></div>
+            <div><h2 id="subject-bank-directory" className="font-display text-xl font-bold text-pine">Choose a subject</h2><p className="mt-1 text-xs text-muted-foreground">Select a subject with a question count to open its bank.</p></div>
             <label className="relative block sm:w-80"><Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" /><span className="sr-only">Search CSS subjects</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search a CSS subject…" className="h-10 w-full rounded-lg border bg-white pl-9 pr-3 text-sm outline-none focus:border-emerald-700 focus:ring-2 focus:ring-emerald-700/15" /></label>
           </div>
 
@@ -316,14 +308,14 @@ export default function CssSubjectMcqs() {
               const Icon = subject.kind === 'Compulsory' ? BookOpenCheck : Layers3
               return <button key={`${subject.kind}-${subject.slug}`} type="button" disabled={!subject.bank} onClick={() => subject.bank && openSubject(subject.bank)} className={`flex min-h-[78px] items-center gap-3 rounded-xl border bg-white p-3 text-left transition-colors ${subject.bank ? 'hover:border-emerald-700/40 hover:bg-emerald-50/40' : 'cursor-default'}`}>
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><Icon className="h-4 w-4" /></span>
-                <span className="min-w-0 flex-1"><span className="block text-[10px] font-bold uppercase tracking-wide text-emerald-700">{subject.kind}{subject.group ? ` · Group ${subject.group}` : ''} · {subject.marks} marks</span><span className="mt-0.5 block text-sm font-bold leading-snug text-slate-900">{subject.name}</span><span className={`mt-1 inline-flex items-center gap-1 text-[10px] font-semibold ${subject.bank ? 'text-emerald-700' : 'text-slate-400'}`}>{subject.bank ? <><CheckCircle2 className="h-3 w-3" /> {subject.bank.count.toLocaleString()} practice MCQs</> : 'No supplied question file'}</span></span>
+                <span className="min-w-0 flex-1"><span className="block text-[10px] font-bold uppercase tracking-wide text-emerald-700">{subject.kind}{subject.group ? ` · Group ${subject.group}` : ''} · {subject.marks} marks</span><span className="mt-0.5 block text-sm font-bold leading-snug text-slate-900">{subject.name}</span><span className={`mt-1 inline-flex items-center gap-1 text-[10px] font-semibold ${subject.bank ? 'text-emerald-700' : 'text-slate-400'}`}>{subject.bank ? <><CheckCircle2 className="h-3 w-3" /> {subject.bank.count.toLocaleString()} practice MCQs</> : 'Questions unavailable'}</span></span>
                 {subject.bank && <ArrowRight className="h-4 w-4 shrink-0 text-emerald-700" />}
               </button>
             })}
           </div>}
           {!loading && !error && !filtered.length && <p className="mt-5 rounded-xl border border-dashed bg-secondary/40 px-4 py-8 text-center text-sm text-muted-foreground">No subject matches this search.</p>}
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

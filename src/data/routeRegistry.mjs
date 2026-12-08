@@ -134,7 +134,7 @@ export const ROUTE_REGISTRY = [
   // The study-material section root, so the parent URL resolves rather than
   // 404ing when a student truncates a deeper link.
   publicPage('/resources', 'Research and Data Library', 'One-click links to daily newspaper reading, Pakistan statistics, international datasets, criminology journals and policy research.', 'Research and Data Library', { contentQuality: 'utility', adMode: 'disabled', minimumHeight: 0 }),
-  publicPage('/study-material', 'CSS Study Material — Notes, References and Essay Roadmap', 'Topic-wise CSS optional subject notes, the bilingual Islamic Studies reference bank and the essay theme research roadmap, in one place.', 'CSS study material', { contentQuality: 'substantial', adMode: 'enabled' }),
+  publicPage('/study-material', 'CSS Study Material — Islamic Studies References and Essay Themes', 'Explore the bilingual Islamic Studies reference bank and follow the essay theme research roadmap.', 'CSS study material', { contentQuality: 'substantial', adMode: 'enabled' }),
   // Topic-wise optional-subject notes. Real study content, so indexable.
   publicPage('/study-material/optional', 'CSS Optional Subject Notes (All 7 Groups)', 'Topic-wise CSS optional subject notes across all seven FPSC groups, organised by group, subject and topic.', 'CSS optional subject notes', { contentQuality: 'substantial', adMode: 'enabled' }),
   publicPage('/study-material/optional/:subject', 'CSS Optional Subject Notes', 'Topic-wise study notes for this CSS optional subject, following the FPSC syllabus.', 'CSS optional subject notes', { contentQuality: 'substantial', adMode: 'enabled', match: 'pattern' }),
@@ -219,6 +219,7 @@ export const ROUTE_REGISTRY = [
   protectedPage('/account/essay-builder', 'Essay Themes Builder', 'Private theme-bound brainstorming, thesis, arguments, outline and independent writing.', { robots: 'noindex, nofollow' }),
   protectedPage('/account/general-ability', 'Practice', 'Continue to free subject practice.', { h1: 'Practice', robots: 'noindex, nofollow' }),
   protectedPage('/account/library', 'My Library', 'Open saved items, factbook, archives and personal study material.', { robots: 'noindex, nofollow' }),
+  protectedPage('/account/revision', 'Revision', 'Reopen saved learning material and your existing revision notebooks.', { robots: 'noindex, nofollow' }),
   protectedPage('/account/notes', 'My Notes', 'Your private notes, study folders and synchronized notebook.', { robots: 'noindex, nofollow', adMode: 'disabled' }),
   protectedPage('/account/vistagram', 'My CSS Vistagram', 'Your private Vistagram saves, collections, reading history, followed topics and notes.', { robots: 'noindex, nofollow' }),
   protectedPage('/account/current-affairs', 'Current Affairs', 'Your protected CSS Vista Current Affairs daily edition.', { robots: 'noindex, nofollow' }),

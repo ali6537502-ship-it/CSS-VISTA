@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useLayoutEffect, useMemo, useState, type ChangeEvent, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { ArrowRight, BadgeCheck, Camera, CheckCircle2, ChevronRight, CircleHelp, CloudUpload, Globe2, Heart, Leaf, LogIn, LogOut, MapPin, Menu, ShieldCheck, Sprout, TreeDeciduous, Trophy, UserRound, X } from 'lucide-react'
@@ -650,7 +651,7 @@ export default function PunjabTrees() {
   useEffect(()=>{refresh();getApi('catalog').then(d=>setSpecies(d.species)).catch(()=>{});getApi('session').then(d=>{setMember(d.member);setCsrf(d.csrf_token||'')}).catch(()=>{});fetch('/api/admin-auth/session.php',{credentials:'same-origin'}).then(r=>r.ok?r.json():null).then(d=>{if(d?.authenticated){setIsAdmin(true);setAdminCsrf(d.csrf_token||'')}}).catch(()=>{})},[])
   const select=(next:Tab)=>{setTab(next);setMobileNav(false);if(next==='overview'||next==='leaderboard')void refresh();window.scrollTo({top:0,behavior:'smooth'})}
   async function logout(){try{await postApi('logout',{},csrf);setMember(null);setCsrf('');select('overview')}catch(e){setError(e instanceof Error?e.message:'Could not sign out.')}}
-  return <main className="trees-root">
+  return <MainContent className="trees-root">
     <div className="trees-topline"><div className="trees-shell"><span><Leaf size={13}/> 100 MILLION TREES FOR PUNJAB</span><span>ESAR UL EBAD WELFARE FOUNDATION <span className="trees-topline-x">×</span> CSS VISTA</span></div></div>
     <div className="trees-sitebar"><div className="trees-shell trees-sitebar-content"><Brand/><button type="button" className="trees-menu-toggle" aria-label="Toggle campaign navigation" onClick={()=>setMobileNav(!mobileNav)}>{mobileNav?<X/>:<Menu/>}</button><nav className={mobileNav?'is-open':''} aria-label="Tree campaign navigation"><button className={tab==='overview'?'active':''} type="button" onClick={()=>select('overview')}>Overview</button><button className={tab==='contribute'?'active':''} type="button" onClick={()=>select('contribute')}>Plant & report</button><button className={tab==='leaderboard'?'active':''} type="button" onClick={()=>select('leaderboard')}>Leaderboard</button><button className={tab==='account'?'active':''} type="button" onClick={()=>select('account')}>{member?'My account':'Join / sign in'}</button>{isAdmin&&<button className={tab==='review'?'active':''} type="button" onClick={()=>select('review')}>Review</button>}</nav><button className="trees-sitebar-cta" type="button" onClick={()=>select('contribute')}><Leaf size={15}/> Contribute <ArrowRight size={14}/></button></div></div>
     <div className="trees-shell trees-main-content">
@@ -662,5 +663,5 @@ export default function PunjabTrees() {
       {tab==='review'&&<Review csrf={adminCsrf} refresh={()=>{void refresh()}}/>}
     </div>
     <footer className="trees-footer"><div className="trees-shell"><div><Brand/><p>Growing a greener Punjab, one reviewed contribution at a time.</p></div><div><span>Transparency</span><p>Saplings and seeds are counted separately. Approved does not mean independently certified survival.</p></div><div><a href="https://esarulebad.org/" target="_blank" rel="noopener noreferrer">Foundation website <ArrowRight size={13}/></a><Link to="/privacy-policy">CSS Vista Privacy Policy <ArrowRight size={13}/></Link><Link to="/">Return to CSS Vista <ArrowRight size={13}/></Link></div></div></footer>
-  </main>
+  </MainContent>
 }

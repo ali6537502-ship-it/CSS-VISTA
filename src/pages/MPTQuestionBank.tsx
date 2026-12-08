@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { useParams, useSearchParams } from 'react-router'
 import { BookOpenCheck, Loader2, Search } from 'lucide-react'
@@ -117,7 +118,7 @@ export default function MPTQuestionBank() {
             ? 'Curated MPT-ready Islamic Studies questions, including reviewed past-paper items.'
             : 'Open the full, searchable source question bank. Similar templates are spaced apart for clearer study.'}
       />
-      <main className="mx-auto max-w-5xl px-4 py-6">
+      <MainContent className="mx-auto max-w-5xl px-4 py-6">
         <MptMockStrip className="mb-6" />
         {questions === null && (
           <div className="grid place-items-center py-20" aria-live="polite">
@@ -167,7 +168,7 @@ export default function MPTQuestionBank() {
             <QuestionPagination currentPage={page} totalItems={filtered.length} pageSize={QUESTIONS_PER_PAGE} onPageChange={setPage} className="mt-6" />
           </>
         )}
-      </main>
+      </MainContent>
     </div>
   )
 }

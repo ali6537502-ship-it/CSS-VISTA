@@ -22,14 +22,14 @@ export function BooksPage() {
         title="Books by Sir Ali"
         description="Complete books written by Ali Hassan Sargana - free to read and download for every aspirant."
       />
-      <div className="mx-auto max-w-5xl px-4 py-10">
-        <div className="grid gap-6 sm:grid-cols-2">
+      <div className="book-library mx-auto max-w-7xl px-4 py-8">
+        <div className="book-shelf">
           {books.map((b) => (
-            <div key={b.id} className="group overflow-hidden rounded-xl border bg-white transition-shadow hover:shadow-lg">
-              <div className="relative overflow-hidden bg-pine/5">
-                <img src={b.cover} alt={b.title} className="mx-auto h-64 w-auto object-contain py-4 transition-transform duration-300 group-hover:scale-[1.03]" />
+            <article key={b.id} className="book-edition">
+              <div className="book-stage">
+                <img src={b.previewCover ?? b.cover} alt="" width="148" height="206" />
               </div>
-              <div className="p-5">
+              <div className="book-details">
                 <p className="text-xs font-semibold uppercase tracking-wide text-emerald-700">{b.subtitle}</p>
                 <h2 className="mt-1 font-display text-xl font-bold text-pine">{b.title}</h2>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{b.description}</p>
@@ -49,7 +49,7 @@ export function BooksPage() {
                   </>}
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
         <Dialog open={downloadPrompt} onOpenChange={setDownloadPrompt}>

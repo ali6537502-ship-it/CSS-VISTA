@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { ArrowLeft, Bookmark, Check, Clock3, Copy, ExternalLink, FolderPlus, Share2, UserRound } from 'lucide-react'
@@ -123,8 +124,8 @@ export default function VistagramArticle() {
     return scored.slice(0, 4).map((entry) => entry.item)
   }, [indexPosts, post])
 
-  if (loading) return <main className="mx-auto min-h-screen max-w-4xl px-4 py-12"><div className="h-10 w-2/3 animate-pulse rounded bg-slate-100" /><div className="mt-4 h-5 w-full animate-pulse rounded bg-slate-100" /><div className="mt-10 space-y-3">{[1,2,3,4,5].map((item) => <div key={item} className="h-4 animate-pulse rounded bg-slate-100" />)}</div></main>
-  if (error || !post) return <main data-cssv-ad-state="error" className="mx-auto min-h-screen max-w-3xl px-4 py-14"><Link to="/vistagram" className="inline-flex items-center gap-2 text-sm font-bold text-emerald-800"><ArrowLeft className="h-4 w-4" /> Back to Vistagram</Link><div className="mt-6 rounded-2xl border border-red-200 bg-red-50 p-8 text-center text-sm text-red-800"><h1 className="font-display text-xl font-bold">Vistagram article unavailable</h1><p className="mt-3">{error || 'Article unavailable.'}</p></div></main>
+  if (loading) return <MainContent className="mx-auto min-h-screen max-w-4xl px-4 py-12"><div className="h-10 w-2/3 animate-pulse rounded bg-slate-100" /><div className="mt-4 h-5 w-full animate-pulse rounded bg-slate-100" /><div className="mt-10 space-y-3">{[1,2,3,4,5].map((item) => <div key={item} className="h-4 animate-pulse rounded bg-slate-100" />)}</div></MainContent>
+  if (error || !post) return <MainContent data-cssv-ad-state="error" className="mx-auto min-h-screen max-w-3xl px-4 py-14"><Link to="/vistagram" className="inline-flex items-center gap-2 text-sm font-bold text-emerald-800"><ArrowLeft className="h-4 w-4" /> Back to Vistagram</Link><div className="mt-6 rounded-2xl border border-red-200 bg-red-50 p-8 text-center text-sm text-red-800"><h1 className="font-display text-xl font-bold">Vistagram article unavailable</h1><p className="mt-3">{error || 'Article unavailable.'}</p></div></MainContent>
 
   const saved = memberState.saved.includes(post.id)
   const read = Boolean(memberState.read[post.id])
@@ -148,10 +149,10 @@ export default function VistagramArticle() {
   }
 
   return (
-    <main className="min-h-screen bg-white">
+    <MainContent className="min-h-screen bg-white">
       <article>
         <div className="mx-auto max-w-4xl px-4"><AttemptReadingConnection kind="vistagram" sourceId={post.id} /></div>
-        <header className="border-b bg-slate-50/80">
+        <header className="article-masthead border-b bg-slate-50/80">
           <div className="mx-auto max-w-4xl px-4 py-8 sm:py-12">
             <Link to="/vistagram" className="inline-flex min-h-10 items-center gap-2 text-sm font-bold text-emerald-800"><ArrowLeft className="h-4 w-4" /> CSS Vistagram</Link>
             <div className="mt-5 flex flex-wrap items-center gap-2 text-[10px] font-extrabold uppercase tracking-[.14em]">
@@ -264,6 +265,6 @@ export default function VistagramArticle() {
           </aside>
         </div>
       </article>
-    </main>
+    </MainContent>
   )
 }

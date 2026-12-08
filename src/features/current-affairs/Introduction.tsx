@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { ArrowLeft, ArrowRight, ArrowUpRight, CalendarDays, Search } from 'lucide-react'
@@ -169,7 +170,7 @@ function PublicEdition() {
 
 export default function Introduction() {
   const { storyId } = useParams()
-  return <main className="ca-intro ca-public-briefing">
+  return <MainContent className="ca-intro ca-public-briefing">
     {storyId ? <PublicArticle id={storyId} /> : <PublicEdition />}
-  </main>
+  </MainContent>
 }

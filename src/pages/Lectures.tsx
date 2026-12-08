@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { ChevronDown, Clock3, FileText, Search, TrendingUp, Video } from 'lucide-react'
@@ -134,7 +135,7 @@ export default function Lectures() {
         description="The topic map for every compulsory and optional subject, with the official syllabus and past-paper evidence for each one. Recorded lectures are still being prepared."
       />
 
-      <main className="mx-auto max-w-4xl px-4 py-8">
+      <MainContent className="mx-auto max-w-4xl px-4 py-8">
         <p className="flex gap-2.5 rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-sm text-amber-900">
           <Clock3 className="mt-0.5 h-4 w-4 shrink-0" />
           <span>
@@ -189,7 +190,7 @@ export default function Lectures() {
         )}
 
         <SourceNote source={lectureSyllabusSource.name} url={lectureSyllabusSource.url} />
-      </main>
+      </MainContent>
     </div>
   )
 }

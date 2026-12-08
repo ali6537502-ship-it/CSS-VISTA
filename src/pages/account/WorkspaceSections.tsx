@@ -6,7 +6,7 @@ import AccountGSATutorCard from '@/features/gsa-tutor/AccountGSATutorCard'
 import { sections } from '@/features/workspace/registry'
 
 export function Practice() {
-  return <AccountPage title="Practice" intro="Your General Science course, lessons and revision in one place.">
+  return <AccountPage title="General Science lessons and quizzes" intro="Your General Science course, lessons and revision in one place.">
     <section className="ws-practice-course-intro" aria-labelledby="general-science-course-title">
       <div className="ws-practice-course-copy">
         <p className="ws-practice-course-eyebrow"><GraduationCap size={16} aria-hidden="true"/> STRUCTURED COURSE</p>

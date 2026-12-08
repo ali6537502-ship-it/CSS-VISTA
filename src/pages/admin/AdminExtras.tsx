@@ -463,7 +463,7 @@ export function PricesEditor() {
   return (
     <div className="max-w-xl rounded-lg border bg-white p-5">
       <h3 className="font-semibold text-pine">Public notes pricing</h3>
-      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">The public Notes Library uses the WhatsApp action <strong className="text-pine">{notesPurchaseActionLabel}</strong>. Current prices and purchase details are shared privately by the verified notes author.</p>
+      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">The public Notes Library uses the WhatsApp action <strong className="text-pine">{notesPurchaseActionLabel}</strong>. Published notes are free. The verified notes author can confirm which unpublished documents are available; this does not publish private files.</p>
     </div>
   )
 }

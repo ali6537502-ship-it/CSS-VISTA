@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { ChevronDown, Eye, FileImage, FileText, ListChecks, MessageCircle, PlayCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { PageHeader } from '@/components/shared'
@@ -13,14 +14,14 @@ export default function NotesLibrary() {
     const title = typeof product === 'string' ? product : `${product.subject} notes`
     return waLink(
       ali.whatsapp,
-      `Assalam-o-Alaikum, I would like to purchase the ${title} available on CSS VISTA. Please share the current purchase details.`,
+      `Assalam-o-Alaikum, I would like to access the free ${title} on CSS VISTA. Please share which documents are currently available.`,
     )
   }
 
   return (
     <div>
-      <PageHeader title="CSS Notes by Sir Ali Hassan Sargana" description="Explore complete topic coverage and available samples for Current Affairs, Pakistan Affairs, Criminology, Political Science and European History. Contact directly on WhatsApp to purchase." />
-      <main className="mx-auto max-w-6xl px-4 py-8 sm:py-10">
+      <PageHeader title="CSS Notes by Sir Ali Hassan Sargana" description="Read the published notes for free. Browse Current Affairs, Pakistan Affairs, Criminology, Political Science and European History; ask the author about documents not yet published." />
+      <MainContent className="mx-auto max-w-6xl px-4 py-8 sm:py-10">
         <section className="grid gap-5 rounded-2xl bg-pine p-5 text-white shadow-lg sm:grid-cols-[112px_1fr] sm:items-center sm:p-7">
           <img src="/images/mentor-ali.jpg" alt="Ali Hassan Sargana" className="h-28 w-28 rounded-2xl border-2 border-white/25 object-cover object-top shadow-lg" />
           <div>
@@ -69,10 +70,10 @@ export default function NotesLibrary() {
                   </div>
                 </details>
               )}
-              <details className="group mt-3 overflow-hidden rounded-xl border bg-emerald-50/50">
+              <details open className="group mt-3 overflow-hidden rounded-xl border bg-emerald-50/50">
                 <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-3 text-sm font-bold text-pine marker:hidden">
                   <FileText className="h-4 w-4 shrink-0 text-emerald-700" />
-                  <span className="min-w-0 flex-1">Sample notes</span>
+                  <span className="min-w-0 flex-1">Read available notes · Free</span>
                   <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
                 </summary>
                 <div className="space-y-2 border-t bg-white p-3" aria-label={`${product.subject} sample notes`}>
@@ -97,7 +98,7 @@ export default function NotesLibrary() {
             <a href={contact('complete notes bundle')} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="inline-flex h-11 shrink-0 items-center gap-2 rounded-md bg-emerald-600 px-6 text-sm font-bold text-white hover:bg-emerald-700"><MessageCircle className="h-4 w-4" /> {notesPurchaseActionLabel} on WhatsApp</a>
           </div>
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

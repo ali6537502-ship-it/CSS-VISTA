@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import {
@@ -593,7 +594,7 @@ export default function BookSummaries() {
         description="Clear, exam-focused summaries of influential books for essays, current affairs, political thought, international relations, economics, society, Pakistan and literature."
       />
 
-      <main className="mx-auto max-w-7xl space-y-7 px-4 py-8">
+      <MainContent className="mx-auto max-w-7xl space-y-7 px-4 py-8">
         {error && !activeBook && (
           <div role="alert" className="rounded-xl border border-amber-200 bg-amber-50 p-6 text-center">
             <BookOpen className="mx-auto h-8 w-8 text-amber-700" />
@@ -759,7 +760,7 @@ export default function BookSummaries() {
             )}
           </>
         )}
-      </main>
+      </MainContent>
 
       {activeBook && (
         <BookReader

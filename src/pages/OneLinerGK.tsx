@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import {
@@ -154,7 +155,7 @@ export default function OneLinerGK() {
         description="Clear, subject-wise fact cards designed for fast reading and focused revision."
       />
 
-      <main className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
+      <MainContent className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
         {error && (
           <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
             {error}
@@ -304,7 +305,7 @@ export default function OneLinerGK() {
             </nav>
           )}
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

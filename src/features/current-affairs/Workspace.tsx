@@ -21,6 +21,7 @@ function AccountNavigation() {
   return <nav aria-label="Current Affairs navigation">{links.map(([to, label]) => <NavLink key={to} end to={to} onClick={(event) => event.currentTarget.closest("details")?.removeAttribute("open")}>{label} </NavLink>)}</nav>
 }
 function SignedInWorkspace() {
+  const { pathname } = useLocation()
   const { signOut, user } = useAccount()
   const navigate = useNavigate()
   const [error, setError] = useState('')
@@ -47,6 +48,7 @@ function SignedInWorkspace() {
       </div>
     </aside>
     <div className="ca-main">
+      {pathname !== '/account/settings' && <div className="vista-reading-nav"><AccountNavigation /></div>}
       <details className="ca-mobile-nav"><summary>Current Affairs · Menu</summary><AccountNavigation /><div className="ca-mobile-extras"><Link to="/account/settings" className="ca-mobile-profile">{user?.photo_complete ? <img src="/api/student/photo-view.php" alt="" /> : <UserRound size={18} aria-hidden="true" />}<span>{user?.display_name || 'My profile'}</span></Link></div><button className="ca-button ca-button-light" disabled={busy} onClick={() => void logout()}>Log out</button></details>
       {error && <p className="ca-error" role="alert">{error}</p>}
       <Routes>

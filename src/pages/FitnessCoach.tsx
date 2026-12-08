@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { ArrowLeft, ArrowRight, ChevronLeft, Dumbbell, HeartPulse, RotateCcw, Utensils, Activity } from 'lucide-react'
@@ -144,9 +145,9 @@ export default function FitnessCoach(){
     edit(r=>({...r,weights:[...r.weights.filter(x=>x.date!==today),{date:today,weight:value}].sort((a,b)=>a.date.localeCompare(b.date))}))
     setWeightInput('');setError('')
   }
-  return <main className="min-h-[70vh] bg-[#f7f9f6] px-4 py-7 text-slate-900 sm:py-10">
+  return <MainContent className="min-h-[70vh] bg-[#f7f9f6] px-4 py-7 text-slate-900 sm:py-10">
     <div className="mx-auto max-w-4xl">
-      <header className="mb-6 flex flex-wrap items-center justify-between gap-3">
+      <header className="course-workbench mb-6 flex flex-wrap items-center justify-between gap-3">
         <div><p className="text-[11px] font-bold uppercase tracking-[.18em] text-emerald-800">CSS VISTA · MY HEALTH</p><h1 className="mt-1 text-2xl font-bold text-emerald-950 sm:text-3xl">Personal Fitness Coach</h1><p className="mt-1 max-w-xl text-sm text-slate-600">Your meals. Your home workouts. Your personal target.</p></div>
         <Link to="/account/dashboard" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-emerald-900"><ArrowLeft size={17}/> My account</Link>
       </header>
@@ -232,5 +233,5 @@ export default function FitnessCoach(){
       </div>}
       <p className="mt-7 text-xs leading-5 text-slate-500">For adults 18–80. Estimates are educational and not medical advice. The simplified movement figures are coaching aids, not live posture correction. The app does not replace a registered dietitian, physician or qualified trainer.</p>
     </div>
-  </main>
+  </MainContent>
 }

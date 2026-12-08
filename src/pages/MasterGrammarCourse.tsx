@@ -1,3 +1,4 @@
+import MainContent from '@/components/MainContent'
 import { useEffect, useMemo, useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { Link } from 'react-router'
@@ -287,7 +288,7 @@ export default function MasterGrammarCourse() {
         description="One clear lesson a day: learn the rule, see examples, practise it, take a short test, and move on."
       />
 
-      <main className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
+      <MainContent className="mx-auto max-w-7xl px-4 py-7 sm:py-9">
         <section className="overflow-hidden rounded-2xl border border-emerald-900/10 bg-gradient-to-br from-emerald-950 via-emerald-900 to-emerald-800 text-white shadow-sm">
           <div className="grid gap-7 p-6 md:p-8 lg:grid-cols-[minmax(0,1fr)_300px]">
             <div>
@@ -706,7 +707,7 @@ export default function MasterGrammarCourse() {
             </div>
           </div>
         </section>
-      </main>
+      </MainContent>
     </div>
   )
 }

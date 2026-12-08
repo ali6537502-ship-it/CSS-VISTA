@@ -179,6 +179,12 @@ const routeRules = ROUTE_REGISTRY
     return `  RewriteRule ^${pattern}/?$ seo/routes/${staticRouteFile(route.path)} [L,NC]`
   })
   .join('\n')
+// Theme pages use the account gate. Only real roadmap slugs get a server route.
+const essayIndex = JSON.parse(await readFile(join(root, 'src/data/bundled/essay-themes-index.json'), 'utf8'))
+const essayRules = essayIndex.themes.map(({ slug }) => {
+  if (!/^[a-z0-9-]+$/.test(slug)) throw Error('Invalid essay roadmap slug')
+  return `  RewriteRule ^study-material/essay-themes/${slug}/?$ seo/routes/protected.html [L,NC]`
+}).join('\n')
 const htaccess = await readFile(htaccessPath, 'utf8')
 const withRedirects = htaccess.replace(
   /  # CSSV_GENERATED_REDIRECT_RULES_START[\s\S]*?  # CSSV_GENERATED_REDIRECT_RULES_END/,
@@ -186,7 +192,7 @@ const withRedirects = htaccess.replace(
 )
 await writeFile(htaccessPath, withRedirects.replace(
   /  # CSSV_GENERATED_ROUTE_RULES_START[\s\S]*?  # CSSV_GENERATED_ROUTE_RULES_END/,
-  `  # CSSV_GENERATED_ROUTE_RULES_START\n${routeRules}\n  # CSSV_GENERATED_ROUTE_RULES_END`,
+  `  # CSSV_GENERATED_ROUTE_RULES_START\n${routeRules}\n${essayRules}\n  # CSSV_GENERATED_ROUTE_RULES_END`,
 ))
 
 // Paper pages are indexable only when CSS Vista holds the paper's real

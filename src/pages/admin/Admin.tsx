@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router'
-import { ArrowLeft, Lock } from 'lucide-react'
+import { Lock } from 'lucide-react'
 import CurrentAffairsAdmin from '@/features/current-affairs/Admin'
 import AdminPanel from './AdminPanel'
 import AccountMailPanel from './AccountMailPanel'
@@ -39,22 +39,17 @@ export default function Admin() {
     )
   }
 
-  if (workspace === 'students') {
-    return <><div className="mx-auto max-w-7xl px-4 pt-5"><button type="button" onClick={() => setWorkspace('briefing')} className="min-h-11 rounded-md border bg-white px-4 text-sm font-semibold text-pine">Daily briefing publications</button><button type="button" onClick={() => setWorkspace('topics')} className="ml-2 min-h-11 rounded-md border bg-white px-4 text-sm font-semibold text-pine">Subject learning</button><button type="button" onClick={() => setWorkspace('mail')} className="ml-2 min-h-11 rounded-md border bg-white px-4 text-sm font-semibold text-pine">Account emails</button><button type="button" onClick={() => setWorkspace('mpt')} className="ml-2 min-h-11 rounded-md border bg-white px-4 text-sm font-semibold text-pine">MPT examinations</button><button type="button" onClick={() => setWorkspace('ai-usage')} className="ml-2 min-h-11 rounded-md border bg-white px-4 text-sm font-semibold text-pine">AI usage</button></div><div className="mx-auto max-w-7xl px-4 pt-4"><button type="button" onClick={() => setWorkspace('lucky-draw')} className="min-h-11 rounded-md border border-amber-300 bg-amber-50 px-4 text-sm font-bold text-pine">Lucky Draw Manager · Applications & Winners</button></div><StudentManagementPanelV2 onOpenWebsiteTools={() => setWorkspace('website')} /></>
-  }
-
-  return (
-    <div>
-      <div className="mx-auto max-w-7xl px-4 pt-5">
-        <button
-          type="button"
-          onClick={() => setWorkspace('students')}
-          className="inline-flex items-center gap-1.5 rounded-md border bg-white px-3 py-2 text-sm font-semibold text-pine hover:bg-secondary"
-        >
-          <ArrowLeft className="h-4 w-4" /> Student management
-        </button>
-      </div>
-      {workspace === 'topics' ? <TopicsPanel /> : workspace === 'briefing' ? <CurrentAffairsAdmin /> : workspace === 'mail' ? <AccountMailPanel /> : workspace === 'mpt' ? <MptAdminPanel /> : workspace === 'ai-usage' ? <AiUsagePanel /> : workspace === 'lucky-draw' ? <LuckyDrawPanel /> : <AdminPanel />}
-    </div>
-  )
+  const sections = [
+    ['students','Students'],['website','Website content'],['briefing','Daily briefing'],
+    ['topics','Subject learning'],['mail','Account emails'],['lucky-draw','Lucky draw'],
+    ['mpt','MPT records'],['ai-usage','Usage records'],
+  ] as const
+  return <div className="owner-workspace">
+    <nav className="vista-admin-tabs" aria-label="Administration sections">
+      {sections.map(([id,label])=><button key={id} type="button" aria-current={workspace===id?'page':undefined} onClick={()=>setWorkspace(id)}>{label}</button>)}
+    </nav>
+    <section aria-label={sections.find(([id])=>id===workspace)?.[1]}>
+      {workspace === 'students' ? <StudentManagementPanelV2 onOpenWebsiteTools={() => setWorkspace('website')} /> : workspace === 'topics' ? <TopicsPanel /> : workspace === 'briefing' ? <CurrentAffairsAdmin /> : workspace === 'mail' ? <AccountMailPanel /> : workspace === 'mpt' ? <MptAdminPanel /> : workspace === 'ai-usage' ? <AiUsagePanel /> : workspace === 'lucky-draw' ? <LuckyDrawPanel /> : <AdminPanel />}
+    </section>
+  </div>
 }

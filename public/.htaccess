@@ -179,6 +179,11 @@ ErrorDocument 404 /404.html
   RewriteRule ^past-papers/(css|pms|ppsc|mpt)/([0-9]{4})/?$ seo/past-paper-collections/$1/$2.html [L]
   RewriteRule ^(?:notes/view/[^/]+/[^/]+|mpt/bank/[^/]+|gk/cat/[^/]+)/?$ seo/routes/protected.html [L,NC]
 
+  RewriteRule ^daily-briefing/[A-Za-z0-9][A-Za-z0-9_-]{0,127}/?$ seo/routes/protected.html [L,NC]
+  # Retired account sections still resolve bookmarks to their free equivalents.
+  RewriteRule ^account/general-ability/.+$ /account/practice [R=302,L]
+  RewriteRule ^account/membership/.+$ /account/settings [R=302,L]
+  RewriteRule ^account/ai-usage/.+$ /account/progress [R=302,L]
   RewriteRule ^account/current-affairs/[A-Za-z0-9_-]+/?$ seo/routes/protected.html [L,NC]
   RewriteRule ^account/mpt/(?:apply|applications|entrance|exam|results|question-bank)/[A-Za-z0-9-]+/?$ seo/routes/protected.html [L,NC]
 

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import {
-  BadgeCheck, CalendarDays, Calculator, Check, ChevronRight, CircleAlert,
+  BadgeCheck, CalendarDays, Calculator, Check, ChevronRight,
   Clock3, Eye, FilePenLine, LockKeyhole, MessageCircle, Printer, Save, ShieldCheck,
   Shuffle, Sparkles, Trash2, X,
 } from 'lucide-react'
@@ -159,6 +159,23 @@ export default function TestSeries() {
     setShowCelebration(true)
   }
 
+  function openSavedPlan(request: (typeof history)[number]) {
+    const supported = (value: string): value is TestSeriesSubject => [...compulsoryTestSeriesSubjects, ...optionalTestSeriesSubjects].some(subject => subject === value)
+    const subjects = request.subjects.filter(supported)
+    const restored = request.schedule.flatMap(item => supported(item.subject) ? [{ ...item, subject: item.subject, syllabus: item.syllabus || '' }] : [])
+    if (subjects.length !== request.subjects.length || restored.length !== request.schedule.length || !subjects.length) {
+      setMessage('This earlier plan includes a subject that is no longer in the builder. The original record is preserved. Create a new plan using the available subjects.')
+      return
+    }
+    setStudentName(request.studentName); setPhone(request.phone || '')
+    setSelectedSubjects(subjects); setTestCount(request.testCount)
+    setMode(request.schedulingMode); setAlternatePapers(request.alternatePapers ?? true)
+    setStartDate(request.startDate); setDurationDays(request.durationDays); setGapDays(request.gapDays)
+    setSchedule(restored)
+    setMessage('Saved plan opened. Your earlier record is kept; save a new draft when you finish your changes.')
+    document.querySelector<HTMLInputElement>('input[placeholder="Your full name"]')?.focus()
+  }
+
   function sendRequest() {
     if (!studentName.trim()) {
       setMessage('Please enter the student name before requesting the series.')
@@ -168,9 +185,7 @@ export default function TestSeries() {
     markCustomTestSeriesRequestSent(request.id)
     setHistory(getState().customTestSeriesRequests ?? [])
 
-    const feeLine = request.totalFee !== null
-      ? `${money(request.unitPrice!)} per test; calculated total ${money(request.totalFee)}`
-      : 'Fee confirmation required for this number of tests'
+    const feeLine = 'Free — no payment required'
     const testList = request.schedule
       .map((test) => `${test.number}. ${test.subject} - ${test.date}\n   Syllabus: ${test.syllabus || 'To be finalized'}`)
       .join('\n')
@@ -188,7 +203,7 @@ export default function TestSeries() {
       'Proposed test plan:',
       testList,
       '',
-      'Please confirm availability, final schedule, questions, evaluation process and payment details.',
+      'Please confirm availability, final schedule, questions and the free evaluation process.',
     ].filter(Boolean).join('\n')
 
     window.open(waLink(sadia.whatsapp, whatsappMessage), '_blank', 'noopener,noreferrer')
@@ -419,18 +434,9 @@ export default function TestSeries() {
               </div>
               <div className="space-y-5 p-5">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Calculated fee</p>
-                  {price.totalFee !== null ? (
-                    <>
-                      <p className="mt-1 text-3xl font-bold text-pine">{money(price.totalFee)}</p>
-                      <p className="text-sm text-muted-foreground">{price.label}</p>
-                    </>
-                  ) : (
-                    <div className="mt-2 rounded-lg border border-amber-200 bg-amber-50 p-3">
-                      <p className="flex items-center gap-2 font-bold text-amber-900"><CircleAlert className="h-4 w-4" /> Fee confirmation required</p>
-                      <p className="mt-1 text-xs text-amber-800">No price was specified for {testCount} tests, so the website will not estimate one.</p>
-                    </div>
-                  )}
+                  <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Access</p>
+                  <p className="mt-1 text-3xl font-bold text-pine">Free</p>
+                  <p className="text-sm text-muted-foreground">Every test count. No payment required.</p>
                 </div>
 
                 <div className="rounded-lg bg-secondary/60 p-3 text-sm">
@@ -462,20 +468,15 @@ export default function TestSeries() {
                 </div>
                 {message && <p className="rounded-md bg-emerald-50 p-3 text-xs font-medium text-emerald-900" role="status">{message}</p>}
                 <p className="text-xs leading-relaxed text-muted-foreground">
-                  This builder covers the written test series and grand mocks conducted by Ms. Sadia Zahoor. It does not create or include MPT mocks. The series begins only after availability, dates, evaluation and payment are confirmed.
+                  This builder covers the written test series and grand mocks conducted by Ms. Sadia Zahoor. It does not create or include MPT mocks. The series begins only after mentor availability, dates and evaluation arrangements are confirmed.
                 </p>
                 {!user && configured && <Link to="/account" className="inline-flex items-center gap-1 text-xs font-bold text-emerald-800 hover:underline">Sign in to sync requests <ChevronRight className="h-3.5 w-3.5" /></Link>}
               </div>
             </div>
 
             <div className="rounded-xl border bg-secondary/45 p-4">
-              <h3 className="flex items-center gap-2 font-bold text-pine"><Clock3 className="h-4 w-4" /> Published fee rules</h3>
-              <ul className="mt-3 space-y-2 text-sm text-muted-foreground">
-                <li className="flex justify-between gap-3"><span>1–12 tests</span><strong className="text-pine">Rs. 1,200 each</strong></li>
-                <li className="flex justify-between gap-3"><span>Exactly 24 tests</span><strong className="text-pine">Rs. 1,000 each</strong></li>
-                <li className="flex justify-between gap-3"><span>More than 36 tests</span><strong className="text-pine">Rs. 800 each</strong></li>
-              </ul>
-              <p className="mt-3 text-xs text-muted-foreground">Other quantities require direct fee confirmation.</p>
+              <h3 className="flex items-center gap-2 font-bold text-pine"><Clock3 className="h-4 w-4" /> Your next step</h3>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Save and print your plan for free. If you would like mentor support, request a session and confirm availability before starting.</p>
             </div>
           </aside>
         </div>
@@ -491,7 +492,8 @@ export default function TestSeries() {
                     <div>
                       <Badge tone={request.status === 'request-sent' ? 'green' : 'gray'}>{request.status === 'request-sent' ? 'Request opened' : 'Draft'}</Badge>
                       <h3 className="mt-2 font-bold text-pine">{request.testCount} tests · {request.subjects.length} subjects</h3>
-                      <p className="mt-1 text-xs text-muted-foreground">Starts {request.startDate} · {request.totalFee === null ? 'Fee to be confirmed' : money(request.totalFee)}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">Starts {request.startDate} · {request.totalFee === 0 ? 'Free' : request.totalFee === null ? 'Earlier request' : 'Historical total: ' + money(request.totalFee)}</p>
+                      <button type="button" className="mt-3 inline-flex min-h-11 items-center rounded-md border px-4 text-sm font-semibold text-pine" onClick={() => openSavedPlan(request)}>Use this plan</button>
                     </div>
                     <button type="button" onClick={() => { deleteCustomTestSeriesRequest(request.id); setHistory(getState().customTestSeriesRequests ?? []) }} aria-label="Delete saved test-series plan" className="rounded-md p-2 text-muted-foreground hover:bg-red-50 hover:text-red-700"><Trash2 className="h-4 w-4" /></button>
                   </div>

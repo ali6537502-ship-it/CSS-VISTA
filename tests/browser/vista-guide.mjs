@@ -33,7 +33,7 @@ async function check(width,height,exam) {
   const response=await page.goto(origin+path,{waitUntil:'domcontentloaded'})
   assert.equal(response.status(),200,'planner route resolves')
   await page.locator('.vg-hero h2').waitFor({timeout:30000})
-  assert.equal((await page.locator('.vg-hero h2').textContent()).trim(),exam==='pms-punjab'?'PMS Vista':'CSS Vista')
+  await page.getByRole('heading',{level:1,name:exam==='pms-punjab'?'PMS Vista':'CSS Vista',exact:true}).waitFor()
   const initialOverflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1)
   assert.equal(initialOverflow,false,exam+' '+width+'px initial horizontal overflow')
   assert.equal(await page.getByRole('button',{name:'Subjects and routine'}).count(),1)
@@ -44,7 +44,7 @@ async function check(width,height,exam) {
   if(exam==='pms-punjab'){
     await page.goto(origin+'/study-planner?exam=pms-punjab&view=pms')
     await page.locator('.vg-hero h2').waitFor()
-    assert.equal((await page.locator('.vg-hero h2').textContent()).trim(),'PMS Vista','legacy PMS route lands in current guide')
+    await page.getByRole('heading',{level:1,name:'PMS Vista',exact:true}).waitFor()
     assert.equal(await page.getByText('Previous PMS planner').count(),0,'legacy label is retired')
     await page.goto(origin+path)
     await page.locator('.vg-hero h2').waitFor()

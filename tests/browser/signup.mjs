@@ -120,7 +120,7 @@ try {
   await page.locator('.ac-single form').evaluate(form => { form.requestSubmit(); form.requestSubmit() })
   await page.getByText(/TEST ONLY save unavailable. Retry your retained entries./).waitFor()
   assert.equal(registers, 1); assert.equal(saves, 1); assert.equal(uploads, 0)
-  assert.equal(failNewOwnerPresentation, false, 'Registration exercised the new-owner presentation check')
+  assert.equal(failNewOwnerPresentation, true, 'The redesigned account is independent of the former pilot presentation request')
   assert.equal(await field('City').inputValue(), 'TEST ONLY Draft')
   await page.getByAltText('Your profile photo preview', { exact: true }).waitFor()
   assert.equal((await context.request.get(base + '/api/student/progress.php')).status(), 403)
@@ -238,7 +238,7 @@ try {
   await page.waitForURL('**/account/settings')
   await step('Your profile, your learning space').waitFor()
   await page.goto(base + '/account/dashboard')
-  await page.getByRole('heading', { name: 'Today’s Study Plan', exact: true }).waitFor()
+  await page.getByRole('heading', { name: 'Today’s study plan', exact: true }).waitFor()
   checks.push('Completed profile sign-out/sign-in returns to existing workspace with saved record')
   await page.goto(base + '/account/settings'); await page.getByRole('button', { name: 'Sign out', exact: true }).click()
   await page.keyboard.press('Control+k')
@@ -265,8 +265,9 @@ try {
   await page.getByRole('link', { name: 'Back to sign in', exact: true }).click()
   assert.equal(new URL(page.url()).searchParams.get('returnTo'), destination)
   await page.getByRole('link', { name: 'Already have a reset code?', exact: true }).click()
+  await field('Six-digit reset code').waitFor()
   assert.equal(new URL(page.url()).searchParams.get('returnTo'), destination)
-  await page.goto(base + '/account?verify=1')
+  await page.goto(base + '/account?verify=1', { waitUntil: 'domcontentloaded' }).catch(error => { if (!error.message.includes('ERR_ABORTED')) throw error })
   await page.getByText('This verification link is incomplete.', { exact: false }).waitFor()
   checks.push('Mode/browser history, duplicate email recovery, reset confirmation/invalid code, legacy verification and return-to links')
   const uploadCount = uploads
@@ -313,7 +314,7 @@ try {
   try {
     assert.equal((await race.request.post(base + '/api/auth/login.php', { data: { email: happyEmail, password } })).status(), 200)
     await racing.evaluate(() => window.dispatchEvent(new Event('focus')))
-    await racing.getByRole('heading', { name: 'Today’s Study Plan', exact: true }).waitFor()
+    await racing.getByRole('heading', { name: 'Today’s study plan', exact: true }).waitFor()
   } finally { release() }
   await settledWrite; await racing.waitForTimeout(100)
   const unchanged = (await (await race.request.get(base + '/api/student/profile.php')).json()).profile
