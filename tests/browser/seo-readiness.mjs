@@ -4,13 +4,14 @@
  * No PHP, account login, saved progress or backend mutation is used.
  */
 import assert from 'node:assert/strict'
+import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { startArtifactPreview } from './artifact-preview.mjs'
 import journalTranscripts from '../../src/data/journalTranscripts.generated.json' with { type: 'json' }
 
-const root = new URL('../../', import.meta.url).pathname.replace(/\/$/, '')
+const root = fileURLToPath(new URL('../../', import.meta.url))
 const docRoot = resolve(root, process.env.CSSV_SEO_ARTIFACT || 'dist')
 const { server, origin } = await startArtifactPreview(docRoot)
 const browser = await chromium.launch({ executablePath: process.env.CSSV_BROWSER_EXECUTABLE || '/usr/bin/chromium', headless: true, args: ['--no-sandbox'] })
@@ -212,21 +213,23 @@ try {
     if (path === '/') {
       assert.deepEqual(studyMetadataRequests, [], 'Ordinary homepage does not fetch subject/topic metadata indexes')
       record.earlyStudyMetadataRequests = studyMetadataRequests
-      const track = page.locator('.vista-live-ticker-track')
-      assert.equal(await track.evaluate((element) => getComputedStyle(element).animationName), 'none', 'Reduced motion is respected after all stylesheets apply')
-      const streak = page.locator('.cssv-live-bar a').first()
-      const streakBox = await streak.boundingBox()
-      assert.ok(streakBox.height >= 44, 'Study streak has a usable mobile target')
-      assert.ok(await streak.evaluate((element) => {
+      const entry = page.getByRole('link', { name: 'All CSS Vista features', exact: true })
+      const target = await entry.boundingBox()
+      assert.ok(target.height >= 44, 'The mobile feature directory has a usable tap target')
+      assert.ok(await entry.evaluate(element => {
         const rect = element.getBoundingClientRect()
         return element.contains(document.elementFromPoint(rect.x + rect.width / 2, rect.y + rect.height / 2))
-      }), 'Moving notices cannot cover the streak target')
-      assert.equal(await page.locator('.cssv-countdown-card').count(), 0, 'The removed homepage countdown is not reintroduced')
+      }), 'Artwork and navigation leave the feature directory reachable')
+      assert.equal(await page.locator('.cssv-countdown-card').count(), 0)
+      const menu = page.locator('button.vista-menu-toggle')
+      const drawer = page.locator('dialog.vista-mobile-drawer')
+      await menu.click()
+      assert.equal(await drawer.evaluate(el => getComputedStyle(el).animationName), 'none')
+      await page.keyboard.press('Escape')
       await page.emulateMedia({ reducedMotion: 'no-preference' })
-      await page.getByRole('button', { name: 'Pause live updates', exact: true }).click()
-      assert.equal(await track.evaluate((element) => getComputedStyle(element).animationPlayState), 'paused')
-      await page.getByRole('button', { name: 'Resume live updates', exact: true }).click()
-      assert.equal(await track.evaluate((element) => getComputedStyle(element).animationPlayState), 'running')
+      await menu.click()
+      assert.equal(await drawer.evaluate(el => getComputedStyle(el).animationName), 'vista-drawer-in')
+      await page.keyboard.press('Escape')
       await page.emulateMedia({ reducedMotion: 'reduce' })
     }
     if (path === '/grammar-course') {

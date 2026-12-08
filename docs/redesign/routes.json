@@ -120,6 +120,20 @@
     "restricted": false
   },
   {
+    "route": "/css-past-paper-mcqs",
+    "component": "PastPaperPractice",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
+    "route": "/css-mcqs/past-papers",
+    "component": "PastPaperPractice",
+    "file": "src/App.tsx",
+    "access": "Public",
+    "restricted": false
+  },
+  {
     "route": "/css-mcqs",
     "component": "CssSubjectMcqs",
     "file": "src/App.tsx",

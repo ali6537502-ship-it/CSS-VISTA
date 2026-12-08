@@ -1,0 +1,86 @@
+{
+  "before": [
+    {
+      "mobile": false,
+      "samples": [
+        {
+          "opened": 346,
+          "first": 851,
+          "second": 326
+        },
+        {
+          "opened": 378,
+          "first": 337,
+          "second": 334
+        },
+        {
+          "opened": 348,
+          "first": 830,
+          "second": 327
+        }
+      ]
+    },
+    {
+      "mobile": true,
+      "samples": [
+        {
+          "opened": 358,
+          "first": 830,
+          "second": 328
+        },
+        {
+          "opened": 348,
+          "first": 819,
+          "second": 326
+        },
+        {
+          "opened": 341,
+          "first": 332,
+          "second": 327
+        }
+      ]
+    }
+  ],
+  "after": [
+    {
+      "mobile": false,
+      "samples": [
+        {
+          "opened": 69,
+          "first": 105,
+          "second": 125
+        },
+        {
+          "opened": 71,
+          "first": 109,
+          "second": 224
+        },
+        {
+          "opened": 54,
+          "first": 102,
+          "second": 238
+        }
+      ]
+    },
+    {
+      "mobile": true,
+      "samples": [
+        {
+          "opened": 60,
+          "first": 99,
+          "second": 98
+        },
+        {
+          "opened": 46,
+          "first": 98,
+          "second": 256
+        },
+        {
+          "opened": 48,
+          "first": 93,
+          "second": 221
+        }
+      ]
+    }
+  ]
+}

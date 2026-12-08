@@ -1,0 +1,32 @@
+[
+  {
+    "view": "catalogue",
+    "variant": "desktop",
+    "issues": []
+  },
+  {
+    "view": "practice",
+    "variant": "desktop",
+    "issues": []
+  },
+  {
+    "view": "review",
+    "variant": "desktop",
+    "issues": []
+  },
+  {
+    "view": "catalogue",
+    "variant": "mobile",
+    "issues": []
+  },
+  {
+    "view": "practice",
+    "variant": "mobile",
+    "issues": []
+  },
+  {
+    "view": "review",
+    "variant": "mobile",
+    "issues": []
+  }
+]

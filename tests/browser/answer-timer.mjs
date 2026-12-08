@@ -2,12 +2,13 @@
  * Never touches a student account, production site or real provider APIs.
  */
 import assert from 'node:assert/strict'
+import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
 import { resolve } from 'node:path'
 import { mkdirSync } from 'node:fs'
 import { startArtifactPreview } from './artifact-preview.mjs'
 
-const root = new URL('../../', import.meta.url).pathname.replace(/\/$/, '')
+const root = fileURLToPath(new URL('../../', import.meta.url))
 const { server, origin } = await startArtifactPreview(resolve(root, 'dist'))
 const browser = await chromium.launch({
   executablePath: process.env.CSSV_BROWSER_EXECUTABLE || '/usr/bin/chromium',

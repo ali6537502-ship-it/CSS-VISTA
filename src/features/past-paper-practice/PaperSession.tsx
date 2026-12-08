@@ -81,7 +81,7 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
       <aside aria-label="Question navigator" className="rounded-xl border bg-white p-4">
         <h3 className="font-semibold text-pine">{repeatedNumbers ? 'Quiz question numbers' : 'Paper question numbers'}</h3>
         <p role="status" className="my-2 text-sm text-slate-600">{answered.length} of {questions.length} answered</p>
-        <progress className="mb-3 h-2 w-full accent-emerald-700" max={questions.length} value={answered.length}/>
+        <progress aria-label="Questions answered" className="mb-3 h-2 w-full accent-emerald-700" max={questions.length} value={answered.length}/>
         <div className="grid grid-cols-5 gap-1.5">{questions.map((q,i) => <button key={q.id} onClick={() => move(i)} aria-label={`${repeatedNumbers ? 'Quiz question ' + (i + 1) : 'Paper question ' + q.number}, ${answers[q.id] === undefined ? 'unanswered' : 'answered'}`} aria-current={i === position ? 'step' : undefined} className={`min-h-9 rounded border text-xs font-semibold ${i === position ? 'ring-2 ring-emerald-700' : ''} ${answers[q.id] === undefined ? 'bg-white' : 'bg-emerald-100'}`}>{repeatedNumbers ? i + 1 : q.number}{answers[q.id] !== undefined && <Check size={10} className="inline"/>}</button>)}</div>
         <p className="mt-3 text-xs text-slate-600">Choices stay in this browser tab.</p>
       </aside>

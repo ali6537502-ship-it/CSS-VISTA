@@ -2,7 +2,7 @@
 
 One Vite/React application serves public pages, the native PHP/MySQL learner account, and the owner workspace. Both browser and static builds use the application router. The tree initiative keeps its own layout. The nested Current Affairs router handles the account reading desk.
 
-The original inventory contained 143 declarations. The final router adds the revision hub and retains the previous library URL as a redirect. Routes below come directly from src/App.tsx and the nested workspace. A wildcard in each router has its own row.
+The original inventory contained 143 declarations. The current router contains 146, including the revision hub and both past-paper MCQ addresses. The previous library URL redirects to revision. The sweep exercised 158 examples in 316 desktop and mobile views. Routes below come from src/App.tsx and the nested workspace. Each router wildcard has its own row.
 
 The public entry restores the original feature catalogue, mentor services, Vistagram stories, campaign, syllabus, learner panels and tutorial. Visitors can open a named feature directly or use the past paper finder, three-question sampler and books below. The generic subject-notes shortcut was removed from menus, account and discovery. Direct lesson links still support the native resume and revision journeys.
 
@@ -14,7 +14,7 @@ The [route sweep](checks/route-sweep.json) opens short and long canonical exampl
 
 | Existing URL | Purpose / shared template | Access | Destination | Implemented behavior | Browser evidence |
 |---|---|---|---|---|---|
-| `/` | Home | Public | Original URL | Public homepage | `/` → Everything you need to prepare. One platform. Completely free. (1440/390)<br/>Responsive study index, book spotlight, timed challenge, 45 visible feature links, grouped quick-open selector, owner card overrides, Vistagram previews, mentor links, paper finder, quiz, search and mobile menu tested on the local native app |
+| `/` | Home | Public | Original URL | Public homepage | `/` → Everything you need to prepare. One platform. Completely free. (1440/390)<br/>Responsive study index, book spotlight, timed challenge, the complete visible feature directory, grouped quick-open selector, owner card overrides, Vistagram previews, mentor links, paper finder, quiz, search and mobile menu tested on the local native app |
 | `/100-million-trees` | PunjabTrees | Public | Original URL | Standalone initiative | `/100-million-trees` → 100 million trees.One greener Punjab. (1440/390) |
 | `/start-css` | StartCSS | Public | Original URL | Section navigation and interior page template | `/start-css` → Start CSS (1440/390) |
 | `/pms-vista` | PmsVista | Public | Original URL | PMS syllabus guide and subject directory | `/pms-vista` → Free PMS preparation in Punjab - PMS Vista (1440/390) |
@@ -31,6 +31,8 @@ The [route sweep](checks/route-sweep.json) opens short and long canonical exampl
 | `/notes/view/:productId/:documentId` | NoteViewer | Public | Original URL | Section navigation and interior page template | `/notes/view/european-history/french-revolution` → Events of the French Revolution (1789–1799) (1440/390) |
 | `/past-papers` | PastPapers | Public | Original URL | Searchable paper archive with exam selectors and filter panel | `/past-papers` → Past Papers (1440/390) |
 | `/past-papers/:exam/:year` | PastPapers | Public | Original URL | Exam and year collection using the archive template | `/past-papers/css/2016` → CSS 2016 Past Papers (1440/390)<br/>`/past-papers/view/ppsc-2023-21-code-72-deputy-secretary-controller-of-examinations-assistant-secretary-assistant-controller-of-examinations-boards-of-intermediate-and-secondary-education` → PPSC 2023 Code-72 Deputy Secretary Controller of Examinations Assistant Secretary Assistant Controller of Examinations Boards of Intermediate and Secondary Education Past Paper (1440/390) |
+| `/css-past-paper-mcqs` | PastPaperPractice | Public | Original URL | Section navigation and interior page template | `/css-past-paper-mcqs` → CSS Past Paper MCQs (1440/390)<br/>Past-paper catalogue, subject/year filters and sourced answer review. Mobile and desktop entry points exercised in Chromium. |
+| `/css-mcqs/past-papers` | PastPaperPractice | Public | Original URL | Section navigation and interior page template | `/css-mcqs/past-papers` → CSS Past Paper MCQs (1440/390)<br/>Alternative entrance opens the same paper and retains its subject and paper query. |
 | `/css-mcqs` | CssSubjectMcqs | Public | Original URL | Subject directory, question-bank totals, topic filters and practice | `/css-mcqs` → All CSS Subject MCQs (1440/390) |
 | `/essay` | EssayModule | Public | Original URL | Section navigation and interior page template | `/essay` → Learn English Essay with Miss Sadia Zahoor, PAS (1440/390) |
 | `/study-material` | StudyMaterial | Public | Original URL | Section navigation and interior page template | `/study-material` → Islamic Studies references and essay themes (1440/390) |
@@ -75,7 +77,7 @@ The [route sweep](checks/route-sweep.json) opens short and long canonical exampl
 | `/live-theme-demos` | LiveThemeDemos | Public | Original URL | Section navigation and interior page template | `/live-theme-demos` → Choose the motion, not a new logo (1440/390) |
 | `/fpsc-syllabus` | FpscSyllabus | Public | Original URL | Section navigation and interior page template | `/fpsc-syllabus` → FPSC Syllabus & Study Planner (1440/390) |
 | `/css-past-paper-analysis` | CssPastPaperAnalysis | Public | Original URL | Section navigation and interior page template | `/css-past-paper-analysis` → CSS Past Paper Analysis (1440/390) |
-| `/gk/cat/:slug` | GKCategory | Public | Original URL | Section navigation and interior page template | `/gk/cat/flags` → Flags (1440/390)<br/>`/gk/cat/international-organisations` → International Organisations (1440/390) |
+| `/gk/cat/:slug` | GKCategory | Public | Original URL | Section navigation and interior page template | `/gk/cat/flags` → flags (1440/390)<br/>`/gk/cat/international-organisations` → International Organisations (1440/390) |
 | `/gk/quiz` | GKQuiz | Public | Original URL | Responsive question counter, timing and quiz progress | `/gk/quiz` → Random GK Quiz (1440/390)<br/>Heading size, contrast and viewport fit checked at 1440/390 px |
 | `/five-minute` | GKQuiz | Public | Original URL | Compact mobile challenge header and answer progress | `/five-minute` → Daily Five-Minute Challenge (1440/390)<br/>Heading size, contrast and viewport fit checked at 1440/390 px |
 | `/mistakes` | Mistakes | Public | Original URL | Section navigation and interior page template | `/mistakes` → Mistake Notebook (1440/390) |

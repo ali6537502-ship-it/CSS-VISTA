@@ -1,6 +1,6 @@
 # Run and review the redesign
 
-Worktree: `CSS-VISTA`, branch `codex/css-vista-redesign`. No deployment or push is part of this task.
+Worktree: `CSS-VISTA`, branch `codex/css-vista-redesign`. The December release uses the repository’s existing GitHub main-to-Hostinger deployment.
 
 ## Frontend
 
@@ -68,7 +68,7 @@ node tests/browser/precis-book.mjs
 node tests/browser/redesign-admin.mjs
 ```
 
-The disposable recovery suite needs the PHP server started with CI=true, CSSV_MAIL_TRANSPORT=php-test, and PHP sendmail_path pointing to the CLI interpreter and tests/account-native/mail-capture.php. This fixture accepts only example.invalid recipients. Registration/recovery tests capture mail locally. They do not send real email. The admin test requires a fresh synthetic owner session from the native setup; it does not bypass application authorization. No production mailbox delivery, WhatsApp message, external evaluation, publishing, or deployment is performed.
+The disposable recovery suite needs the PHP server started with CI=true, CSSV_MAIL_TRANSPORT=php-test, and PHP sendmail_path pointing to the CLI interpreter and tests/account-native/mail-capture.php. This fixture accepts only example.invalid recipients. Registration/recovery tests capture mail locally. They do not send real email. The admin test requires a fresh synthetic owner session from the native setup; it does not bypass application authorization. These local fixtures exercise account flows without contacting a production mailbox, mentor or external evaluator.
 
 See [coverage](coverage.md) for exact verification scope and remaining external dependencies, and [the illustrated proposal](PROPOSAL.md) for design and implemented screenshots.
 
@@ -85,3 +85,20 @@ node tests/redesign/inventory.mjs
 The first check opens the public archive, subject bank, books, syllabus, science studio, answer editor, account access, planner and partner pages. It exercises archive filtering, keyboard section navigation, modal search and saving a written answer. The route sweep supplies representative desktop and mobile captures for the full router inventory. The native suites above cover persisted learner data and owner permissions.
 
 Run `node tests/browser/redesign-headings.mjs` against the local HTTPS test origin to verify desktop and mobile mastheads, keyboard language selection and the device motion preference. This check uses the same disposable native credentials and database configuration as the reader suite.
+
+## December release checks
+
+Run the build before the generated-file tests. Set `CSSV_BROWSER_EXECUTABLE` to Chrome or Chromium. The search test uses the same loopback origin as the redesign checks. Set `CSSV_PRACTICE_ORIGIN` to that origin for the exam practice suite.
+
+```sh
+npm run build
+npm run test:all
+npm run typecheck
+npm run lint
+npm run audit:hostinger
+npm run audit:browser:seo
+node tests/browser/past-paper-practice.mjs
+node tests/browser/search-progressive.mjs
+```
+
+After pushing through the release branch to main, compare the full Git commit with the production `deployment-fingerprint.json`. Check the public homepage, paper practice, sign-in entry, PMS guide and health endpoint from a fresh browser.

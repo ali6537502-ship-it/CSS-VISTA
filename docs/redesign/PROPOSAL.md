@@ -207,3 +207,26 @@ The seven native automated accessibility scans across the public home, mobile re
 The [interior browser checks](checks/interiors.json) cover eleven public, learner and partner destinations at both widths, plus twelve accessibility scans of the archive, books, question bank, writing desk, sign-in and learner home. The mobile layout was corrected after saving an answer exposed a long title in attempt history. Archive query updates now allow the global search and navigation menus to stay open. The standalone science studio passed its three responsive lesson journeys and account isolation checks.
 
 The [header audit](checks/headings.json) checked 20 page headers at both widths with a local learner session. It found no violations in the selected contrast, label and heading rules and exercised keyboard language selection and reduced-motion preferences. The native reader also reopened a published briefing through its public URL after refresh. The build now checks every essay roadmap deep link and the destinations for retired account sections.
+
+
+## December 8 release verification
+
+The homepage paper finder and the MCQs & writing menu now open CSS Past Paper MCQs. Learners can filter 225 papers across 37 subjects, answer 3,777 published questions, and review the source of each answer. The catalogue marks partial papers. Choices survive refresh in the same browser tab. Account-backed CSS and PMS study routines continue to sync separately.
+
+![Implemented desktop paper catalogue with subject, year and paper-type filters](images/paper-catalogue-desktop.png)
+
+![Implemented mobile Sociology answer review with score and answer source](images/paper-review-mobile.png)
+
+The release sweep covered 146 route declarations, 25 major interaction families and 158 representative URLs at 1440 and 390 pixels. All 316 views fit the viewport without uncaught page errors. The practice browser suite answered every question in Sociology 2001, English 2026 and Pakistan Affairs 2024 and checked sources, scoring, refresh and restart. Six targeted accessibility scans covered the catalogue, question and answer review on both widths. [Coverage](coverage.md) · [Accessibility results](checks/paper-accessibility.json)
+
+### Global search responsiveness
+
+Three fresh unthrottled Chrome sessions per version and viewport used the same loopback production preview and synthetic API fixture. The first query was “grammar”. Timings include input and waiting for a visible result.
+
+| Median elapsed | Desktop before | Desktop after | Mobile before | Mobile after |
+| --- | ---: | ---: | ---: | ---: |
+| Open search | 348 ms | 69 ms | 348 ms | 48 ms |
+| Type to first visible match | 830 ms | 105 ms | 819 ms | 98 ms |
+| Second search, “science” | 327 ms | 224 ms | 327 ms | 221 ms |
+
+The dialog now displays local matches while the full library loads. A browser regression test holds one remote bank open, changes the search, then verifies the final results and keyboard dismissal. These lab measurements describe search interactions. Production timing varies by device and network. [Timing samples](checks/search-timings.json) · [Regression test](../../tests/browser/search-progressive.mjs)

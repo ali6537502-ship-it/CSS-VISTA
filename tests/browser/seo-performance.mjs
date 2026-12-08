@@ -1,4 +1,5 @@
 /** Bounded artifact lab sample; no field CWV, no INP claim, no backend writes. */
+import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
@@ -6,7 +7,7 @@ import { startArtifactPreview } from './artifact-preview.mjs'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 
-const root = new URL('../../', import.meta.url).pathname.replace(/\/$/, '')
+const root = fileURLToPath(new URL('../../', import.meta.url))
 const { server, origin } = await startArtifactPreview(resolve(root, 'dist'), { isolateNetwork: true })
 const output = process.env.CSSV_PERFORMANCE_OUTPUT || `${root}/test-artifacts/seo-performance.json`
 const browser = await chromium.launch({ executablePath: process.env.CSSV_BROWSER_EXECUTABLE || '/usr/bin/chromium', args: ['--no-sandbox'], headless: true })

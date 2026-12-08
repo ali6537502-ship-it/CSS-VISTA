@@ -1,10 +1,11 @@
 /** Stub Google consent API only; no ads, third-party traffic or account writes. */
 import assert from 'node:assert/strict'
+import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright-core'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { startArtifactPreview } from './artifact-preview.mjs'
-const root = new URL('../../', import.meta.url).pathname.replace(/\/$/, '')
+const root = fileURLToPath(new URL('../../', import.meta.url))
 const { server, origin } = await startArtifactPreview(resolve(root, process.env.CSSV_SEO_ARTIFACT || 'dist'))
 const browser = await chromium.launch({ executablePath: process.env.CSSV_BROWSER_EXECUTABLE || '/usr/bin/chromium', headless: true, args: ['--no-sandbox'] })
 const report = []
