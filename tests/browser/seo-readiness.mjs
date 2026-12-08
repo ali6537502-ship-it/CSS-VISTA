@@ -231,6 +231,27 @@ try {
       assert.equal(await drawer.evaluate(el => getComputedStyle(el).animationName), 'vista-drawer-in')
       await page.keyboard.press('Escape')
       await page.emulateMedia({ reducedMotion: 'reduce' })
+
+      const shortcut = page.getByRole('button', { name: 'Vista Shortcut', exact: true })
+      const shortcutMenu = page.getByRole('region', { name: 'VISTA SHORTCUT menu' })
+      const whatsApp = page.getByRole('link', { name: 'Join the CSS Vista WhatsApp Group', exact: true })
+      for (const width of [390, 1440]) {
+        await page.setViewportSize({ width, height: 844 })
+        await shortcut.click()
+        assert.equal(await shortcut.getAttribute('aria-expanded'), 'true')
+        await shortcutMenu.getByRole('button', { name: 'My Tasks', exact: true }).click()
+        const tasks = page.getByRole('region', { name: 'My Tasks shortcut tool' })
+        await tasks.getByRole('button', { name: 'Open full My Tasks', exact: true }).waitFor()
+        await page.keyboard.press('Escape')
+        await tasks.waitFor({ state: 'hidden' })
+        assert.equal(await shortcut.getAttribute('aria-expanded'), 'false')
+        await whatsApp.click({ trial: true })
+        const invite = new URL(await whatsApp.getAttribute('href'))
+        assert.equal(invite.origin, 'https://chat.whatsapp.com', 'The group link points to a WhatsApp invite')
+        assert.equal(invite.pathname, '/KkmMs8KS4wZ7Z39grDLZwT', 'The published CSS Vista invite is preserved')
+        assert.equal(await whatsApp.getAttribute('target'), '_blank')
+      }
+      record.vistaShortcutAndWhatsApp = 'Passed at 390px and 1440px'
     }
     if (path === '/grammar-course') {
       assert.ok(rawHTML.includes('Grammar describes the patterns by which words and larger units combine and change form.'), 'Raw grammar page includes actual authored lesson explanation')

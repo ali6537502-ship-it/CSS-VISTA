@@ -33,8 +33,10 @@ try{
   await page.waitForURL(url=>url.pathname==='/account/'+destination)
  }
  await page.goto(base+'/account/library')
- await page.getByRole('heading',{name:'My Library',exact:true}).waitFor()
- for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Free library overflow at '+width)}
+ await page.waitForURL(url=>url.pathname==='/account/revision')
+ await page.getByRole('heading',{name:'Revision',exact:true}).waitFor()
+ await page.getByRole('heading',{name:'Your existing notebooks',exact:true}).waitFor()
+ for(const width of [320,390,768,1440]){await page.setViewportSize({width,height:1000});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Revision overflow at '+width)}
  assert.deepEqual(errors,[])
  assert.deepEqual(billing,[],'Learning still depends on subscription/launch checks')
  assert.deepEqual(external,[],'Free learning dispatches paid/external actions')
