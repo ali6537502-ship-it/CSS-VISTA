@@ -154,8 +154,6 @@ export default function VistaShortcut() {
     [activeTasks],
   )
 
-  if (!settings.enabled) return null
-
   function closeEverything() {
     setMenuOpen(false)
     setActiveId(null)
@@ -200,7 +198,7 @@ export default function VistaShortcut() {
 
   return (
     <>
-      {dailyPopupOpen && (
+      {settings.enabled && dailyPopupOpen && (
         <div className="no-print fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/45 p-3 backdrop-blur-[2px]" role="dialog" aria-modal="true" aria-label="Today's CSS Vista tasks">
           <section className="w-full max-w-xl overflow-hidden rounded-2xl border bg-white shadow-2xl">
             <div className="flex items-start justify-between gap-3 border-b bg-emerald-50/80 p-4 sm:p-5">
@@ -243,8 +241,36 @@ export default function VistaShortcut() {
         </div>
       )}
 
-      <div className="no-print fixed bottom-[calc(78px+env(safe-area-inset-bottom))] right-3 z-50 md:bottom-6 md:right-5">
-        {menuOpen && (
+      <div className="no-print fixed bottom-[calc(1rem+env(safe-area-inset-bottom))] right-3 z-50 flex flex-col-reverse items-end md:bottom-6 md:right-5">
+        <div className="flex flex-col items-end gap-2">
+          <a
+            href={site.cssGroupLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-google-vignette="false"
+            className="cssv-tap inline-flex min-h-11 items-center gap-2 rounded-xl bg-emerald-700 px-3 text-sm font-semibold text-white shadow-lg hover:bg-emerald-800"
+            aria-label={site.cssGroupLabel}
+          >
+            <WhatsAppIcon className="h-5 w-5" aria-hidden="true" />
+            WhatsApp group
+          </a>
+          {settings.enabled && (
+            <button
+              type="button"
+              onClick={() => {
+                if (menuOpen || activeId) closeEverything()
+                else setMenuOpen(true)
+              }}
+              className="cssv-vista-shortcut inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-900 shadow-lg"
+              aria-expanded={menuOpen || Boolean(activeId)}
+            >
+              <Grid2X2 className="h-5 w-5" aria-hidden="true" />
+              Vista Shortcut
+            </button>
+          )}
+        </div>
+
+        {settings.enabled && menuOpen && (
           <section className="cssv-vista-shortcut-panel mb-3 w-[min(22rem,calc(100vw-1.5rem))] overflow-hidden rounded-[1.35rem] border border-white/90 bg-white/95 p-3 shadow-2xl backdrop-blur-xl" aria-label="VISTA SHORTCUT menu">
             <div className="flex items-center justify-between gap-3 border-b px-1 pb-3">
               <div className="flex items-center gap-2">
@@ -269,7 +295,7 @@ export default function VistaShortcut() {
           </section>
         )}
 
-        {activeTool && (
+        {settings.enabled && activeTool && (
           <section key={activeTool.id} className="cssv-vista-shortcut-tool-panel mb-3 w-[min(22rem,calc(100vw-1.5rem))] overflow-hidden rounded-[1.35rem] border border-white/90 bg-white/95 p-3 shadow-2xl backdrop-blur-xl" aria-label={`${activeTool.label} shortcut tool`}>
             <div className="flex items-center gap-2 border-b px-1 pb-3">
               <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-emerald-50 text-emerald-800"><activeTool.icon className="h-4 w-4" /></span>
@@ -324,11 +350,6 @@ export default function VistaShortcut() {
             )}
           </section>
         )}
-
-        <div className="flex flex-col items-end gap-2">
-          <a href={site.cssGroupLink} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="cssv-tap grid h-12 w-12 place-items-center rounded-2xl border border-emerald-500/30 bg-emerald-600 text-white shadow-lg" aria-label="Join the CSS Vista WhatsApp group" title="Join the CSS Vista WhatsApp group"><WhatsAppIcon className="h-6 w-6" aria-hidden="true" /></a>
-          <button type="button" onClick={() => { if (menuOpen || activeId) closeEverything(); else setMenuOpen(true) }} className={`cssv-vista-shortcut grid h-[58px] w-[58px] place-items-center rounded-[1.15rem] border border-white/95 bg-white/90 shadow-xl backdrop-blur-lg ${menuOpen || activeId ? 'is-open' : ''}`} aria-label={menuOpen || activeId ? 'Close VISTA SHORTCUT' : 'Open VISTA SHORTCUT'} aria-expanded={menuOpen || Boolean(activeId)}><img src="/images/logo.webp?v=20260909" alt="" width="480" height="157" loading="lazy" decoding="async" className="h-8 w-12 object-contain" /></button>
-        </div>
       </div>
     </>
   )

@@ -1,12 +1,24 @@
 import MainContent from '@/components/MainContent'
-import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { ArrowRight, ArrowUpRight, BookOpen, ChevronDown, ChevronRight, ClipboardList, Compass, LibraryBig, Menu, Search, X } from 'lucide-react'
 import { useAccount } from '@/lib/accountContext'
+import { lazyWithRecovery } from '@/lib/chunkRecovery'
+import { scheduleIdleWork } from '@/lib/idle'
 import { publicNavigation } from './navigation'
 import './publicNavigation.css'
 
 import SiteSearch from './SiteSearch'
+
+const VistaShortcut = lazyWithRecovery(() => import('@/components/VistaShortcut'))
+
+function DeferredVistaShortcut() {
+  const [ready, setReady] = useState(false)
+  useEffect(() => scheduleIdleWork(() => setReady(true), { timeout: 1_200, fallbackDelay: 500 }), [])
+  if (!ready) return null
+  return <Suspense fallback={null}><VistaShortcut /></Suspense>
+}
+
 type Group = typeof publicNavigation[number]
 const icons = { 'Subjects & courses': BookOpen, 'MCQs & writing': ClipboardList, 'Papers & books': LibraryBig, 'Exam guidance': Compass }
 
@@ -158,6 +170,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
         <p className="vista-muted">All learning is free.</p>
       </dialog>
       {search && <SiteSearch close={closeSearch}/>}
+      {location.pathname.replace(/\/+$/, '') !== '/grammar-course' && <DeferredVistaShortcut/>}
     </div>
   )
 }
