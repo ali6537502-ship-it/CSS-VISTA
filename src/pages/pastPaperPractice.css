@@ -1,0 +1,13 @@
+.paper-practice { color: #17263c; }
+.paper-session .paper-session-heading { padding: clamp(18px, 3vw, 32px); border-radius: 14px; background: #342f80; color: white; }
+.paper-session .paper-session-heading h1 { color: white; font-family: inherit; letter-spacing: -.035em; }
+.paper-session .paper-session-heading p { color: #efedff; }
+.paper-practice .paper-results a { border-inline-start: 4px solid #6359bc; border-radius: 12px; }
+.paper-practice .paper-results a:hover { background: #f5f5ff; border-color: #554a9c; }
+.paper-practice :is(.paper-results a, article, h2, fieldset label) { overflow-wrap: anywhere; }
+.paper-practice .font-serif { font-family: inherit; }
+.paper-practice :is(a.text-emerald-800, .text-emerald-800) { color: #3e397d; }
+.paper-practice button.bg-pine { background: #39347e; }
+.paper-practice fieldset label:has(input:checked) { color: #27235a; background: #eeedff; border-color: #5e51b1; }
+.paper-practice input, .paper-practice progress { accent-color: #5146a0; }
+.paper-practice :is(a, button, select, input):focus-visible { outline: 3px solid #5947a5; outline-offset: 3px; }

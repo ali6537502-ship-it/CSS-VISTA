@@ -1,0 +1,24 @@
+[
+  {
+    "id": "5163f98bb0efb8da17",
+    "answer": "0.8",
+    "explanation": "With the hypothesis assumed false, rejection and acceptance are complementary outcomes in this question. Subtracting 0.2 from 1 gives 0.8.",
+    "references": [
+      {
+        "label": "OpenStax · Complement of an event",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+      }
+    ]
+  },
+  {
+    "id": "5fa4afa7cb496cfd62",
+    "answer": "0×4",
+    "explanation": "A normal distribution is symmetric about its mean. Positive and negative cubed deviations cancel, so its third central moment is zero.",
+    "references": [
+      {
+        "label": "NIST · Normal distribution",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm"
+      }
+    ]
+  }
+]

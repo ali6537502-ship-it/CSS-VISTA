@@ -1,0 +1,123 @@
+[
+  {
+    "id": "52a54cf87b5bd252cd",
+    "answer": "Present everywhere",
+    "explanation": "Ubiquitous describes something found or seen everywhere.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · ubiquitous",
+        "url": "https://dictionary.cambridge.org/dictionary/english/ubiquitous"
+      }
+    ]
+  },
+  {
+    "id": "dce228e013555a53b1",
+    "answer": "Harmful",
+    "explanation": "A pernicious influence causes harm, often gradually.",
+    "references": [
+      {
+        "label": "Oxford Learner’s Dictionaries · pernicious",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/pernicious"
+      }
+    ]
+  },
+  {
+    "id": "fb80e040da0c64b7c7",
+    "answer": "Smooth and sweet-sounding",
+    "explanation": "A mellifluous voice has a smooth, pleasing sound.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · mellifluous",
+        "url": "https://dictionary.cambridge.org/dictionary/english/mellifluous"
+      }
+    ]
+  },
+  {
+    "id": "7fc5d50754c59eb151",
+    "answer": "Short-lived",
+    "explanation": "An ephemeral event or object lasts only a short time.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · ephemeral",
+        "url": "https://dictionary.cambridge.org/dictionary/english/ephemeral"
+      }
+    ]
+  },
+  {
+    "id": "934e35298eba8b35bf",
+    "answer": "Insightful",
+    "explanation": "An astute person quickly understands a situation. Insightful is the closest printed choice.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · astute",
+        "url": "https://dictionary.cambridge.org/dictionary/english/astute"
+      }
+    ]
+  },
+  {
+    "id": "73baf89f835b49da05",
+    "answer": "Flatterer",
+    "explanation": "A sycophant flatters someone influential to gain favour.",
+    "references": [
+      {
+        "label": "Oxford Learner’s Dictionaries · sycophant",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/sycophant"
+      }
+    ]
+  },
+  {
+    "id": "c0be3e5e95340ae746",
+    "answer": "Reserved",
+    "explanation": "A reticent person is reluctant to speak freely. Reserved captures that quality.",
+    "references": [
+      {
+        "label": "Oxford Learner’s Dictionaries · reticent",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/reticent"
+      }
+    ]
+  },
+  {
+    "id": "67f3281e1b61749b73",
+    "answer": "Persistent",
+    "explanation": "Incessant describes something that continues without a break. Persistent is the closest choice.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · incessant",
+        "url": "https://dictionary.cambridge.org/dictionary/english/incessant"
+      }
+    ]
+  },
+  {
+    "id": "f0ee47e9767690e6a8",
+    "answer": "Clean",
+    "explanation": "A squalid place is filthy or badly kept. Clean gives the opposite condition.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · squalid",
+        "url": "https://dictionary.cambridge.org/dictionary/english/squalid"
+      }
+    ]
+  },
+  {
+    "id": "47ed1247a232c5ff47",
+    "answer": "Amicability",
+    "explanation": "Rancor is lasting bitterness or hostility. Amicability describes a friendly relationship.",
+    "references": [
+      {
+        "label": "Oxford Learner’s Dictionaries · rancor",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/rancour"
+      }
+    ]
+  },
+  {
+    "id": "95a721bccfc010882b",
+    "answer": "Resist",
+    "explanation": "To acquiesce is to accept something without protest. To resist is to oppose it.",
+    "references": [
+      {
+        "label": "Cambridge Dictionary · acquiesce",
+        "url": "https://dictionary.cambridge.org/dictionary/english/acquiesce"
+      }
+    ]
+  }
+]

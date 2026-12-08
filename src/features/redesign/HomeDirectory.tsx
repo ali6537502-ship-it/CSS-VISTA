@@ -6,7 +6,7 @@ import type { HomeCard } from '@/lib/admin'
 
 const groups = [
   { id: 'exam', title: 'Syllabi and exam guidance', cards: ['start-css', 'css-vista', 'pms-vista', 'css-eligibility-calculator', 'fpsc-syllabus', 'subject-selector', 'checklists', 'dates', 'fpsc', 'psych-viva'] },
-  { id: 'written', title: 'Written papers and MCQs', cards: ['css-subject-mcqs', 'past-papers', 'css-past-paper-analysis', 'test-series', 'answer-writing', 'answer-evaluation', 'essay', 'essay-themes', 'five-minute', 'games', 'answer-timer', 'gk', 'one-liner-gk', 'mpt', 'mpt-grand-mock'] },
+  { id: 'written', title: 'Written papers and MCQs', cards: ['css-past-paper-mcqs', 'css-subject-mcqs', 'past-papers', 'css-past-paper-analysis', 'test-series', 'answer-writing', 'answer-evaluation', 'essay', 'essay-themes', 'five-minute', 'games', 'answer-timer', 'gk', 'one-liner-gk', 'mpt', 'mpt-grand-mock'] },
   { id: 'reading', title: 'Courses and reading', cards: ['notes', 'handwritten-notes', 'grammar-course', 'language-grammar', 'vocab', 'gsa-tutor', 'lectures', 'books', 'current-affairs', 'islamic-references', 'research-resources', 'opinions'] },
   { id: 'tools', title: 'Planning, mentors and community', cards: ['exam-intelligence', 'study-planner', 'factbook', 'study-tools', 'dashboard', 'mistakes', 'photo-compressor', 'consultation', 'mentors', '100-million-trees'] },
 ]

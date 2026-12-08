@@ -72,8 +72,10 @@ if (!process.argv.includes('--routes-only')) {
     if (!samples.length) throw Error('Missing representative route: ' + r.route)
     if(native.has(r.route)) evidence.push('Native account render')
     const nativeNotes = {
-      '/': 'Responsive study index, book spotlight, timed challenge, 45 visible feature links, grouped quick-open selector, owner card overrides, Vistagram previews, mentor links, paper finder, quiz, search and mobile menu tested on the local native app',
+      '/': 'Responsive study index, book spotlight, timed challenge, the complete visible feature directory, grouped quick-open selector, owner card overrides, Vistagram previews, mentor links, paper finder, quiz, search and mobile menu tested on the local native app',
       '/account': 'Native signup, duplicate email, profile completion, sign-in and password reset tested',
+      '/css-past-paper-mcqs': 'Past-paper catalogue, subject/year filters and sourced answer review. Mobile and desktop entry points exercised in Chromium.',
+      '/css-mcqs/past-papers': 'Alternative entrance opens the same paper and retains its subject and paper query.',
       '/account/dashboard': 'Native start and resume verified across refresh and sign-out. Both named exam entrances open the correct personal guide from the dashboard, desktop sidebar and mobile drawer. See [exam journeys](checks/exam-entrances.json).',
       '/account/revision': 'Native save, reopen, removal, different accounts and flashcards verified',
       '/account/library': 'Legacy query and hash redirect verified',

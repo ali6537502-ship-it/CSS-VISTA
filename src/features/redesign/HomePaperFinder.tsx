@@ -28,6 +28,7 @@ export default function HomePaperFinder() {
         <span className="desk-paper-year">{collection.year}</span><strong>{title}</strong><ArrowUpRight size={16}/>
       </Link>)}
     </div>
+    <nav aria-label="Past-paper practice"><Link className="desk-more" to="/css-past-paper-mcqs">CSS Past Paper MCQs <ArrowRight size={15}/></Link></nav>
     <Link className="desk-more" to="/past-papers">Search the full paper archive <ArrowRight size={15}/></Link>
   </section>
 }

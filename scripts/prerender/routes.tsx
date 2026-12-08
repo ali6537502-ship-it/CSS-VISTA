@@ -21,6 +21,7 @@ import OptionalSubjects from '@/pages/OptionalSubjects'
 import NotesLibrary from '@/pages/NotesLibrary'
 import PastPapers from '@/pages/PastPapers'
 import CssSubjectMcqs from '@/pages/CssSubjectMcqs'
+import PastPaperPractice from '@/pages/PastPaperPractice'
 import EssayModule from '@/pages/EssayModule'
 import MPTPrep from '@/pages/MPTPrep'
 import { MPT_HIBERNATED } from '@/lib/featureHibernation'
@@ -166,6 +167,8 @@ export const PRERENDER_ROUTES: PrerenderRoute[] = [
   page('/notes', () => <NotesLibrary />),
   page('/past-papers', () => <PastPapers />),
   page('/css-mcqs', () => <CssSubjectMcqs />),
+  page('/css-past-paper-mcqs', () => <PastPaperPractice />),
+  page('/css-mcqs/past-papers', () => <PastPaperPractice />),
   page('/essay', () => <EssayModule />),
   page('/mpt', () => MPT_HIBERNATED
     ? <section><h1>MPT services temporarily unavailable</h1><p>The MPT mocks and preparation plan are paused.</p></section>

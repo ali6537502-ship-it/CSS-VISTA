@@ -321,6 +321,7 @@ async function fetchJson<T>(url: string): Promise<T | null> {
 }
 
 let remoteCorpusRequest: Promise<SearchDocument[]> | null = null
+let completeCorpus: SearchDocument[] | undefined
 
 function loadRemoteCorpus(): Promise<SearchDocument[]> {
   if (remoteCorpusRequest) return remoteCorpusRequest
@@ -505,12 +506,23 @@ function scoreDocuments(corpus: SearchDocument[], query: string) {
     .sort((left, right) => right.score - left.score || left.item.title.localeCompare(right.item.title))
 }
 
-export async function searchSite(query: string, limit = 12): Promise<SearchResult[]> {
+export async function searchSite(query: string, limit = 12, options: {
+  onLocalResults?: (items: SearchResult[]) => void
+  signal?: AbortSignal
+} = {}): Promise<SearchResult[]> {
   const normalizedQuery = query.trim()
-  if (normalizedQuery.length < 2) return []
+  if (normalizedQuery.length < 2 || options.signal?.aborted) return []
+  if (!completeCorpus) {
+    if (options.onLocalResults) options.onLocalResults(resultsFor(localCorpus, normalizedQuery, limit))
+    const remote = await loadRemoteCorpus()
+    completeCorpus ??= [...localCorpus, ...remote]
+  }
+  if (options.signal?.aborted) return []
+  return resultsFor(completeCorpus, normalizedQuery, limit)
+}
 
-  const remoteCorpus = await loadRemoteCorpus()
-  const scored = scoreDocuments([...localCorpus, ...remoteCorpus], normalizedQuery)
+function resultsFor(corpus: SearchDocument[], normalizedQuery: string, limit: number): SearchResult[] {
+  const scored = scoreDocuments(corpus, normalizedQuery)
   const seen = new Set<string>()
   const results: SearchResult[] = []
 

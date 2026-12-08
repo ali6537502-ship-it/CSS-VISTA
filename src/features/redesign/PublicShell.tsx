@@ -1,12 +1,12 @@
 import MainContent from '@/components/MainContent'
-import { lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { ArrowRight, ArrowUpRight, BookOpen, ChevronDown, ChevronRight, ClipboardList, Compass, LibraryBig, Menu, Search, X } from 'lucide-react'
 import { useAccount } from '@/lib/accountContext'
 import { publicNavigation } from './navigation'
 import './publicNavigation.css'
 
-const SiteSearch = lazy(() => import('./SiteSearch'))
+import SiteSearch from './SiteSearch'
 type Group = typeof publicNavigation[number]
 const icons = { 'Subjects & courses': BookOpen, 'MCQs & writing': ClipboardList, 'Papers & books': LibraryBig, 'Exam guidance': Compass }
 
@@ -157,7 +157,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
         </nav>}
         <p className="vista-muted">All learning is free.</p>
       </dialog>
-      {search && <Suspense fallback={<div role="status" className="vista-search-loading">Opening search…</div>}><SiteSearch close={closeSearch}/></Suspense>}
+      {search && <SiteSearch close={closeSearch}/>}
     </div>
   )
 }

@@ -6,6 +6,7 @@ import {
   ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, Layers3, Loader2,
   RotateCcw, Search, ShieldCheck,
 } from 'lucide-react'
+import { Link } from 'react-router'
 import { PageHeader } from '@/components/shared'
 import McqCard from '@/components/McqCard'
 import QuestionPagination from '@/components/QuestionPagination'
@@ -289,6 +290,7 @@ export default function CssSubjectMcqs() {
         <div className="bank-summary" aria-label="MCQ bank overview">
           <span><strong>{index?.subjects.length ?? '–'}</strong> active subjects</span>
           <span><strong>{index?.total.toLocaleString() ?? '–'}</strong> practice MCQs</span>
+          <Link to="/css-past-paper-mcqs" className="inline-flex min-h-11 items-center gap-2 font-semibold underline">Practise past-paper MCQs <ArrowRight size={15}/></Link>
         </div>
         <section className="mt-6" aria-labelledby="subject-bank-directory">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">

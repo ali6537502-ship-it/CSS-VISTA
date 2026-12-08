@@ -1,0 +1,24 @@
+[
+  {
+    "id": "9e46c434172ec2dfb1",
+    "answer": "Unique ritualistic behaviour",
+    "explanation": "In offender profiling, a signature is a distinctive pattern of behaviour that fulfils a personal or psychological need.",
+    "references": [
+      {
+        "label": "US Office of Justice Programs · Violent Crime Scene Analysis",
+        "url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/violent-crime-scene-analysis-modus-operandi-signature-and-staging"
+      }
+    ]
+  },
+  {
+    "id": "59336f799d4d3add85",
+    "answer": "Data analytics",
+    "explanation": "Predictive policing uses patterns in recorded data to estimate where or when incidents may occur.",
+    "references": [
+      {
+        "label": "National Institute of Justice · Predictive policing",
+        "url": "https://nij.ojp.gov/topics/articles/predictive-policing-future-law-enforcement"
+      }
+    ]
+  }
+]

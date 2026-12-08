@@ -23,6 +23,7 @@ export default function CssVista() {
         <Link to="/account/tasks?exam=css&view=syllabus" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-emerald-950 hover:bg-emerald-50">
           Open my CSS Vista preparation workspace <ArrowRight size={17} aria-hidden="true"/>
         </Link>
+        <Link to="/css-past-paper-mcqs" className="inline-flex min-h-11 items-center rounded-xl border border-white/50 px-5 py-3 text-sm font-bold hover:bg-white/10">Practise past-paper MCQs</Link>
         <a href="#css-optional-syllabus" className="inline-flex min-h-11 items-center rounded-xl border border-white/50 px-5 py-3 text-sm font-bold hover:bg-white/10">Browse optional papers</a>
       </div>
       <p className="mt-4 text-xs text-emerald-100">Free syllabus browsing. A student account is needed only to save schedules and completion records.</p>

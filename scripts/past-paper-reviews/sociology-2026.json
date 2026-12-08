@@ -1,0 +1,35 @@
+[
+  {
+    "id": "bd0d31988623b8e319",
+    "answer": "None of these",
+    "explanation": "Culture is learned and transmitted socially across generations. Each of the first three choices describes biological inheritance.",
+    "references": [
+      {
+        "label": "OpenStax · What is culture?",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/3-1-what-is-culture"
+      }
+    ]
+  },
+  {
+    "id": "e08e65b476c4918044",
+    "answer": "None of these",
+    "explanation": "Society involves enduring social relationships and shared culture. Physical proximity and temporary interaction alone do not establish those relationships.",
+    "references": [
+      {
+        "label": "OpenStax · Types of groups",
+        "url": "https://openstax.org/books/introduction-sociology-3e/pages/6-1-types-of-groups"
+      }
+    ]
+  },
+  {
+    "id": "4dbc2d652904b16a1d",
+    "answer": "None of these",
+    "explanation": "Societies can stratify their members by class, caste and gender. Each of the three named categories can structure social inequality.",
+    "references": [
+      {
+        "label": "Social stratification · Forms of stratification",
+        "url": "https://en.wikipedia.org/wiki/Social_stratification"
+      }
+    ]
+  }
+]

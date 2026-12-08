@@ -1,0 +1,13 @@
+[
+  {
+    "id": "8751224e0e7af0d9fa",
+    "answer": "Control Unit",
+    "explanation": "The control unit directs the instruction cycle and coordinates the operations required to execute an instruction.",
+    "references": [
+      {
+        "label": "IBM · Central processing unit",
+        "url": "https://www.ibm.com/think/topics/central-processing-unit"
+      }
+    ]
+  }
+]
