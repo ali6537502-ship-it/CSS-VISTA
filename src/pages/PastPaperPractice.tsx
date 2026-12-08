@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { ArrowLeft, ArrowRight } from 'lucide-react'
 import PaperSession from '@/features/past-paper-practice/PaperSession'
-import { subjects, loadPaper, button, type Paper, type Subject, type PaperContent } from '@/features/past-paper-practice/data'
+import { subjects, loadPaper, coverageLabel, button, type Paper, type Subject, type PaperContent } from '@/features/past-paper-practice/data'
 
-const path = '/css-mcqs/past-papers'
+const path = '/css-past-paper-mcqs'
 const papers = subjects.flatMap(subject => subject.papers.map(paper => ({ subject, paper })))
   .sort((a, b) => b.paper.year - a.paper.year || a.subject.name.localeCompare(b.subject.name) || a.paper.name.localeCompare(b.paper.name))
 const years = [...new Set(papers.map(({ paper }) => paper.year))]
@@ -53,18 +53,19 @@ export default function PastPaperPractice() {
     return <div className="mx-auto max-w-6xl px-4 pb-16 pt-6 sm:px-6">
       <Link to={path} className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-emerald-800"><ArrowLeft size={16}/>Browse papers</Link>
       <header className="mb-6 mt-2"><p className="text-sm font-semibold text-emerald-800">{paper.year} · {subject.kind}{paper.name && ' · ' + paper.name}</p>
-        <h1 className="mt-1 font-serif text-3xl font-semibold text-pine sm:text-4xl">{subject.name}</h1></header>
+        <h1 className="mt-1 font-serif text-3xl font-semibold text-pine sm:text-4xl">{subject.name}</h1>
+        <p className="mt-2 text-sm text-slate-600">{coverageLabel(paper)}</p></header>
       <Reader key={subject.id + '/' + paper.id} subject={subject} paper={paper}/>
     </div>
   }
   return <div className="mx-auto max-w-5xl px-4 pb-16 pt-6 sm:px-6">
     <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-sm text-slate-600">
-      <Link to="/css-mcqs" className="hover:underline">CSS subject MCQs</Link><span aria-hidden="true">/</span>
-      <span>Past-paper practice</span>
+      <Link to="/" className="hover:underline">Home</Link><span aria-hidden="true">/</span>
+      <span>CSS Past Paper MCQs</span>
     </nav>
     <header className="rounded-2xl bg-pine px-5 py-7 text-white sm:p-8">
-      <h1 className="font-serif text-3xl font-semibold sm:text-4xl">Past-paper MCQ practice</h1>
-      <p className="mt-3 max-w-xl text-sm leading-relaxed text-emerald-50">Practise questions from CSS written papers. Each answer links to a reference or a third-party key. Your score follows the answer shown in review.</p>
+      <h1 className="font-serif text-3xl font-semibold sm:text-4xl">CSS Past Paper MCQs</h1>
+      <p className="mt-3 max-w-xl text-sm leading-relaxed text-emerald-50">Practise free by subject and year, with no account required. Each question links to its paper and each answer to its source. Some papers have only part of their MCQ section available.</p>
     </header>
     {unavailable && <p role="status" className="mt-5 rounded-lg border bg-white p-4 text-sm">This selection has no published answer set. Choose an available paper below.</p>}
     <section aria-label="Find a paper" className="my-5 grid gap-3 rounded-xl border bg-white p-4 sm:grid-cols-[1fr_2fr_1fr]">
@@ -80,7 +81,7 @@ export default function PastPaperPractice() {
       <Link key={subject.id + paper.id} to={path + '?' + new URLSearchParams({ subject: subject.id, paper: paper.id })} className="flex flex-col rounded-xl border bg-white p-5 hover:border-emerald-700 focus-visible:outline-emerald-700">
         <span className="text-xs font-semibold text-emerald-800">{paper.year} · {subject.kind}{paper.name && ' · ' + paper.name}</span>
         <span className="my-2 font-serif text-xl font-semibold text-pine">{subject.name}</span>
-        <span className="mt-auto flex items-center justify-between text-sm text-slate-600">{paper.count} practice questions<ArrowRight size={16}/></span>
+        <span className="mt-auto flex items-center justify-between text-sm text-slate-600">{coverageLabel(paper)}<ArrowRight size={16}/></span>
       </Link>)}</div>
     {lastPage > 1 && <nav aria-label="Paper list pages" className="mt-5 flex items-center gap-3">
       <button className={button} disabled={page === 1} onClick={() => filter('page', String(page - 1))}>Previous</button>

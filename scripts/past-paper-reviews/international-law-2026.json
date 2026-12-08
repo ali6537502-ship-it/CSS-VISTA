@@ -1,0 +1,35 @@
+[
+  {
+    "id": "6c589da35e697d33d3",
+    "answer": "None of these",
+    "explanation": "Article 9 of the Vienna Convention on the Law of Treaties governs adoption of the text. The alternatives name Articles 6, 7 and 8.",
+    "references": [
+      {
+        "label": "UN Treaty Series · Vienna Convention, Article 9",
+        "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201155/volume-1155-I-18232-English.pdf"
+      }
+    ]
+  },
+  {
+    "id": "d70ae419310c2b546a",
+    "answer": "None of these",
+    "explanation": "Article 1 of the Covenant recognizes the right of all peoples to self-determination. None of the listed article numbers is 1.",
+    "references": [
+      {
+        "label": "ICCPR · Article 1",
+        "url": "https://en.wikisource.org/wiki/International_Covenant_on_Civil_and_Political_Rights"
+      }
+    ]
+  },
+  {
+    "id": "ff730d8f99c98eecc0",
+    "answer": "Armed conflicts for the right to self-determination",
+    "explanation": "Article 1(4) covers peoples fighting colonial domination, alien occupation or racist regimes in the exercise of self-determination.",
+    "references": [
+      {
+        "label": "UN Treaty Series · Additional Protocol I, Article 1(4)",
+        "url": "https://treaties.un.org/doc/publication/unts/volume%201125/volume-1125-i-17512-english.pdf"
+      }
+    ]
+  }
+]

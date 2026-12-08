@@ -30,6 +30,27 @@ def safe_url(value):
 
 def read_questions(row, context):
     lines = row['lines']
+    if row['year'] == 2026 and row['subject'] == 'Comparative Study of Major Religions' and row['source'] == 'FPSC':
+        # The printed Urdu translation follows each English question and its four options.
+        lines = [line for line in lines if not re.search(r'[\u0600-\u06ff]', line)]
+    if row['year'] == 2026 and row['subject'] == 'Philosophy' and row['source'] == 'FPSC':
+        # Q17 prints its first option marker as a bare A.
+        lines = [line.replace('A Kant (B) Descartes', '(A) Kant (B) Descartes', 1)
+                 if line.startswith('A Kant (B) Descartes') else line for line in lines]
+    if row['source'] == 'CSS Nexus' and row['subject'] == 'English (Precis and Composition)' and row['year'] in (1983, 1991):
+        # These exams number the vocabulary items in Roman numerals below a two-line direction.
+        if lines and re.match(r'^\d+\. ', lines[0]):
+            context = ' '.join(lines[:2])
+            lines = lines[2:]
+        lines = [line for line in lines if line != '.']
+        if row['year'] == 1983 and 'vi) Tentative:' in lines:
+            # The fourth option is preserved in the second archival transcription cited in its review.
+            pos = lines.index('vi) Tentative:')
+            if lines[pos + 1:pos + 5] == ['a) expedient', 'b) nominal', 'c) provisional', 'vii) Demographic: Relating the study of:']:
+                lines.insert(pos + 4, 'd) sensitive')
+    if row['year'] == 2026 and row['subject'] == 'Geography' and lines and lines[-1] == str(row['sourcepage']):
+        lines = lines[:-1]
+
     starts = [i for i, line in enumerate(lines) if START.match(line)]
     starts.append(len(lines))
     questions = []
@@ -155,7 +176,15 @@ def build(rows):
                 continue
             sources = {q['extract'] for q in questions}
             pack[paper_id] = {'questions': questions, 'extracts': [e for e in extracts if e['id'] in sources]}
-            entries.append({'id': paper_id, 'year': year, 'name': name, 'count': len(questions)})
+            entry = {'id': paper_id, 'year': year, 'name': name, 'count': len(questions)}
+            if year == 2026:
+                printed = {int(m[1]) for row in rows for line in row['lines']
+                           if (m := re.match(r'^(\d{1,2})[.)]\s+', line))}
+                if printed == set(range(1, 21)):
+                    entry['printedCount'] = len(printed)
+            elif subject == 'English (Precis and Composition)' and (year, name) in [(1983, 'Vocabulary'), (1991, 'Phrasal verbs')]:
+                entry['printedCount'] = 16 if year == 1983 else 5
+            entries.append(entry)
         if not entries:
             continue
         key = slug(subject)

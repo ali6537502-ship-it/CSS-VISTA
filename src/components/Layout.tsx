@@ -137,6 +137,7 @@ const nav = [
 const primaryNav = [
   { label: 'Home', to: '/', icon: HomeIcon },
   { label: 'Vistagram', to: '/vistagram', icon: Sparkles },
+  { label: 'CSS Past Paper MCQs', to: '/css-past-paper-mcqs', icon: FileText },
   { label: 'Subject MCQs', to: '/css-mcqs', icon: ClipboardList },
   { label: 'GK World', to: '/gk', icon: Globe2 },
   ...(!MPT_HIBERNATED ? [{ label: 'MPT Practice', to: '/mpt', icon: PenLine }] : []),
@@ -145,7 +146,7 @@ const primaryNav = [
 
 const mobileBottomNav = [
   { label: 'Home', to: '/', icon: HomeIcon, paths: ['/'] },
-  { label: 'Study', to: '/study-tools', icon: BookOpen, paths: ['/study-tools', '/css-eligibility-calculator', '/study-planner', '/factbook', '/exam-intelligence', '/start-css', '/subjects', '/css-mcqs', '/gk', '/fpsc-syllabus'] },
+  { label: 'Study', to: '/study-tools', icon: BookOpen, paths: ['/study-tools', '/css-eligibility-calculator', '/study-planner', '/factbook', '/exam-intelligence', '/start-css', '/subjects', '/css-mcqs', '/css-past-paper-mcqs', '/gk', '/fpsc-syllabus'] },
   { label: 'Tests', to: '/test-series', icon: ClipboardList, paths: ['/test-series', '/mpt', '/five-minute', '/answer-writing', '/answer-evaluation', '/answer-timer', '/mistakes'] },
   { label: 'Library', to: '/notes', icon: NotebookPen, paths: ['/notes', '/handwritten-notes', '/past-papers', '/css-past-paper-analysis', '/lectures', '/books', '/book-summaries', '/current-affairs', '/vistagram', '/resources'] },
   { label: 'Profile', to: '/account', icon: UserRound, paths: ['/account', '/dashboard', '/exam-intelligence'] },

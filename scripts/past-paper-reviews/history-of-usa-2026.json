@@ -1,0 +1,46 @@
+[
+  {
+    "id": "eecf60ef4139f02152",
+    "answer": "Jamestown, Virginia",
+    "explanation": "Jamestown was established in 1607 and became the first permanent English settlement in North America.",
+    "references": [
+      {
+        "label": "National Park Service · Jamestown",
+        "url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm"
+      }
+    ]
+  },
+  {
+    "id": "df71498576dfe519a3",
+    "answer": "US Housing Bubble",
+    "explanation": "Falling US housing prices and losses on mortgage-related assets helped precipitate the financial crisis.",
+    "references": [
+      {
+        "label": "Financial Crisis Inquiry Commission · Final report",
+        "url": "https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf"
+      }
+    ]
+  },
+  {
+    "id": "b89d7f0550752394c1",
+    "answer": "Life, Liberty and Pursuit of Happiness",
+    "explanation": "The Declaration identifies life, liberty and the pursuit of happiness among the unalienable rights.",
+    "references": [
+      {
+        "label": "National Archives · Declaration of Independence",
+        "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+      }
+    ]
+  },
+  {
+    "id": "2a1ef6bb35414588bf",
+    "answer": "None of these",
+    "explanation": "Article I establishes Congress as two chambers, the Senate and the House of Representatives. None of the named combinations gives both chambers.",
+    "references": [
+      {
+        "label": "National Archives · Constitution, Article I",
+        "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+      }
+    ]
+  }
+]

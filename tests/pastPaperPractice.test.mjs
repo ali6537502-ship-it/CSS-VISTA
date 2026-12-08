@@ -68,3 +68,31 @@ test('English keeps the original vocabulary directions and the reviewed answers'
   for (const q of qs) assert.match(q.instruction, Number(q.number) <= 10 ? /similar/ : /opposite/)
   assert.deepEqual(qs.map(q => q.choices[q.key.choice]), ['Conundrum','Clichéd','Elixir','Lure','Mysterious','Daydream','Luxurious','Dismay','Tailored','Evasiveness','Melancholy','Conscious','Impair','Malicious','Stillness','Vivacious'])
 })
+
+test('coverage refers to printed question numbers on the 2026 papers', () => {
+  for (const subject of subjects) {
+    const papers = pack(subject.id)
+    for (const paper of subject.papers.filter(p => p.year === 2026)) {
+      const numbers = papers[paper.id].questions.map(q => Number(q.number))
+      assert.equal(paper.printedCount, 20)
+      assert.equal(new Set(numbers).size, paper.count)
+      assert.ok(numbers.every(n => Number.isInteger(n) && n >= 1 && n <= paper.printedCount))
+    }
+  }
+  const religion = pack('comparative-study-of-major-religions')['2026'].questions
+  assert.equal(religion.length, 18)
+  assert.ok(religion.every(q => !['3','6'].includes(q.number)))
+  assert.ok(religion.every(q => q.choices.length === 4 && q.choices[3] === 'None of these'))
+  const geography = pack('geography')['2026'].questions
+  assert.equal(geography.length, 20)
+  assert.ok(geography.every(q => !/None of these \d+$/.test(q.choices.at(-1))))
+})
+
+test('the 1983 vocabulary section includes the fourth archived option for item vi', () => {
+  const qs = pack('english-precis-and-composition')['1983-vocabulary'].questions
+  assert.equal(qs.length, 16)
+  const item = qs.find(q => q.number === 'vi')
+  assert.deepEqual(item.choices, ['expedient', 'nominal', 'provisional', 'sensitive'])
+  assert.equal(item.choices[item.key.choice], 'provisional')
+  assert.ok(item.review.references.some(r => r.url.includes('english-css-paper-1983')))
+})

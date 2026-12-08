@@ -1,8 +1,14 @@
 import catalogue from './catalogue.json'
 
-export const subjects = catalogue
-export type Subject = typeof subjects[number]
-export type Paper = Subject['papers'][number]
+export interface Paper { id: string; year: number; name: string; count: number; printedCount?: number }
+export interface Subject { id: string; name: string; kind: string; papers: Paper[] }
+export const subjects: Subject[] = catalogue
+
+export function coverageLabel(paper: Paper) {
+  return paper.printedCount
+    ? `${paper.count} of ${paper.printedCount} questions available`
+    : `${paper.count} practice questions`
+}
 export interface Extract {
   id: number
   source: string

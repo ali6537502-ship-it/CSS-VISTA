@@ -176,6 +176,7 @@ export default function App() {
         <Route path="/notes/view/:productId/:documentId" element={<S><NoteViewer /></S>} />
         <Route path="/past-papers" element={<S><PastPapers /></S>} />
         <Route path="/past-papers/:exam/:year" element={<S><PastPapers /></S>} />
+        <Route path="/css-past-paper-mcqs" element={<S><PastPaperPractice /></S>} />
         <Route path="/css-mcqs/past-papers" element={<S><PastPaperPractice /></S>} />
         <Route path="/css-mcqs" element={<S><CssSubjectMcqs /></S>} />
         <Route path="/essay" element={<S><EssayModule /></S>} />

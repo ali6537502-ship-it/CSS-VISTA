@@ -167,6 +167,7 @@ export const PRERENDER_ROUTES: PrerenderRoute[] = [
   page('/notes', () => <NotesLibrary />),
   page('/past-papers', () => <PastPapers />),
   page('/css-mcqs', () => <CssSubjectMcqs />),
+  page('/css-past-paper-mcqs', () => <PastPaperPractice />),
   page('/css-mcqs/past-papers', () => <PastPaperPractice />),
   page('/essay', () => <EssayModule />),
   page('/mpt', () => MPT_HIBERNATED

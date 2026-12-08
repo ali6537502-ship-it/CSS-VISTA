@@ -410,6 +410,11 @@ export default function Home() {
             <span className="hidden rounded-md bg-slate-100 px-1.5 py-1 text-[9px] font-bold text-slate-500 sm:block">⌘ K</span>
           </button>
 
+          <nav aria-label="Past-paper practice" className="mt-3">
+            <Link to="/css-past-paper-mcqs" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-pine px-5 text-sm font-bold text-white hover:bg-emerald-900">
+              CSS Past Paper MCQs <ArrowRight size={16} aria-hidden="true" />
+            </Link>
+          </nav>
           <HomeHero />
         </div>
 
