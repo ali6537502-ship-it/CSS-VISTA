@@ -150,7 +150,7 @@ assert(indexHtml.includes('<title>CSS Vista | Free CSS, PMS &amp; One-Paper Prep
 assert(indexHtml.includes('name="application-name" content="CSS Vista"'), 'Homepage application-name brand signal is missing')
 assert(indexHtml.includes(`rel="canonical" href="${siteOrigin}/"`), 'Homepage canonical is missing or incorrect')
 assert(indexHtml.includes(`rel="home" href="${siteOrigin}/" title="CSS Vista"`), 'Homepage rel=home signal is missing')
-assert(/<h1\b[^>]*>[\s\S]*Everything you need to prepare\.[\s\S]*One platform\. Completely free\.[\s\S]*<\/h1>/.test(indexHtml), 'Homepage H1 does not contain the approved preparation message')
+assert(/<h1\b[^>]*>[\s\S]*Everything you need to prepare\.[\s\S]*Free study resources\. Expert guidance\.[\s\S]*<\/h1>/.test(indexHtml), 'Homepage H1 does not contain the approved preparation message')
 assert(indexHtml.includes('CSS Vista is a free CSS, PMS and one-paper competitive exam preparation platform in Pakistan'), 'Homepage meta description is not the reinforced production description')
 assert(!indexHtml.includes('css-vista-main-poster-480.webp'), 'Retired homepage poster is still fetched by the text-first hero')
 assert(indexHtml.includes('Create my free account'), 'Homepage first paint is missing the free student account action')
