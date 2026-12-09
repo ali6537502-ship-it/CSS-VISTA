@@ -22,7 +22,7 @@ assert(new Set(manifest.resources.map((item) => item.id)).size === manifest.reso
 assert(new Set(manifest.resources.map((item) => item.path)).size === manifest.resources.length, 'Resource paths must be unique')
 assert(!manifest.resources.some((item) => item.path.startsWith('/book-summaries/')), 'Retired book summaries must stay out of the resource manifest')
 assert(!notesSource.includes("price: 'PKR") && !notesSource.includes('price: "PKR'), 'Public notes data must not contain numeric prices')
-assert(notesSource.includes("notesPurchaseActionLabel = 'Contact to purchase'"), 'Exact public notes purchase label is missing')
+assert(notesSource.includes("notesPurchaseActionLabel = 'Inquire About the Notes'"), 'Exact public notes purchase label is missing')
 assert(notesPage.includes('{notesPurchaseActionLabel}'), 'Notes Library does not render the central purchase label')
 assert(paperPage.includes('View Paper') && paperPage.includes('Download PDF'), 'Past-paper cards require separate View Paper and Download PDF actions')
 

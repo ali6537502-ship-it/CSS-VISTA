@@ -2,7 +2,7 @@ import MainContent from '@/components/MainContent'
 import { ChevronDown, Eye, FileImage, FileText, ListChecks, MessageCircle, PlayCircle } from 'lucide-react'
 import { Link } from 'react-router'
 import { PageHeader } from '@/components/shared'
-import { bundle, getVisibleBundleIncludes, getVisibleNoteProducts, notesCoverageStatement, notesPurchaseActionLabel, type NoteProduct } from '@/data/notes'
+import { bundle, getVisibleBundleIncludes, getVisibleNoteProducts, notesCoverageStatement, notesPurchaseActionLabel, notesInquiryMessage, endOfYearCompletedTopics, endOfYearUpcomingTopics, type NoteProduct } from '@/data/notes'
 import { mentors, waLink } from '@/data/site'
 import { formatFileSize } from '@/lib/resourceFiles'
 
@@ -14,13 +14,13 @@ export default function NotesLibrary() {
     const title = typeof product === 'string' ? product : `${product.subject} notes`
     return waLink(
       ali.whatsapp,
-      `Assalam-o-Alaikum, I would like to access the free ${title} on CSS VISTA. Please share which documents are currently available.`,
+      notesInquiryMessage(title),
     )
   }
 
   return (
     <div>
-      <PageHeader title="CSS Notes by Sir Ali Hassan Sargana" description="Read the published notes for free. Browse Current Affairs, Pakistan Affairs, Criminology, Political Science and European History; ask the author about documents not yet published." />
+      <PageHeader title="CSS Notes by Sir Ali Hassan Sargana" description="Browse the topics and authorised samples for Current Affairs, Pakistan Affairs, Criminology, Political Science and European History. Inquire about the complete notes." />
       <MainContent className="mx-auto max-w-6xl px-4 py-8 sm:py-10">
         <section className="grid gap-5 rounded-2xl bg-pine p-5 text-white shadow-lg sm:grid-cols-[112px_1fr] sm:items-center sm:p-7">
           <img src="/images/mentor-ali.jpg" alt="Ali Hassan Sargana" className="h-28 w-28 rounded-2xl border-2 border-white/25 object-cover object-top shadow-lg" />
@@ -65,15 +65,38 @@ export default function NotesLibrary() {
                   </summary>
                   <div className="max-h-96 overflow-y-auto border-t bg-white p-4">
                     <ol className="grid list-decimal gap-x-7 gap-y-2 pl-5 text-xs leading-relaxed text-slate-700 sm:grid-cols-2">
-                      {product.topics.map((topic) => <li key={topic} className="pl-1">{topic}</li>)}
+                      {product.topics.map((topic, index) => <li key={`${index}-${topic}`} className="pl-1">{topic}</li>)}
                     </ol>
+                  </div>
+                </details>
+              )}
+              {product.id === 'ca-pa' && (
+                <details className="group mt-3 overflow-hidden rounded-xl border bg-emerald-50/50">
+                  <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-3 text-sm font-bold text-pine marker:hidden">
+                    <ListChecks className="h-4 w-4 shrink-0 text-emerald-700" />
+                    <span className="min-w-0 flex-1">End of the Year Current Affairs &amp; Pakistan Affairs Series</span>
+                    <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
+                  </summary>
+                  <div className="max-h-96 space-y-4 overflow-y-auto border-t bg-white p-4 text-xs leading-relaxed text-slate-700">
+                    <section>
+                      <h3 className="mb-2 text-sm font-bold text-pine">Topics already covered</h3>
+                      <ol className="list-decimal space-y-2 pl-5">
+                        {endOfYearCompletedTopics.map((topic) => <li key={topic.title}><span className="block font-semibold">{topic.title}</span><span className="text-muted-foreground">{topic.date}</span></li>)}
+                      </ol>
+                    </section>
+                    <section>
+                      <h3 className="mb-2 text-sm font-bold text-pine">Upcoming topics — 30-day series</h3>
+                      <ol className="grid list-decimal gap-x-7 gap-y-2 pl-5 sm:grid-cols-2">
+                        {endOfYearUpcomingTopics.map((topic) => <li key={topic} className="pl-1">{topic}</li>)}
+                      </ol>
+                    </section>
                   </div>
                 </details>
               )}
               <details open className="group mt-3 overflow-hidden rounded-xl border bg-emerald-50/50">
                 <summary className="flex cursor-pointer list-none items-center gap-2 px-3 py-3 text-sm font-bold text-pine marker:hidden">
                   <FileText className="h-4 w-4 shrink-0 text-emerald-700" />
-                  <span className="min-w-0 flex-1">Read available notes · Free</span>
+                  <span className="min-w-0 flex-1">Read complimentary samples</span>
                   <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
                 </summary>
                 <div className="space-y-2 border-t bg-white p-3" aria-label={`${product.subject} sample notes`}>
@@ -87,7 +110,7 @@ export default function NotesLibrary() {
                   ))}
                 </div>
               </details>
-              <a href={contact(product)} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="mt-4 inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-pine px-4 text-sm font-bold text-white hover:bg-emerald-900"><MessageCircle className="h-4 w-4" /> {notesPurchaseActionLabel} on WhatsApp</a>
+              <a href={contact(product)} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="mt-4 inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-pine px-4 text-sm font-bold text-white hover:bg-emerald-900"><MessageCircle className="h-4 w-4" /> {notesPurchaseActionLabel}</a>
             </article>
           ))}
         </div>
@@ -95,7 +118,7 @@ export default function NotesLibrary() {
         <section className="mt-6 overflow-hidden rounded-xl border-2 border-amber-300 bg-gradient-to-br from-amber-50 to-white">
           <div className="flex flex-col items-start justify-between gap-4 p-6 sm:flex-row sm:items-center">
             <div><span className="rounded-full bg-amber-300 px-3 py-1 text-xs font-bold text-amber-950">{bundle.badge}</span><h2 className="mt-2 font-display text-2xl font-bold text-pine">{bundle.title}</h2><p className="mt-1 text-sm text-muted-foreground">{visibleBundleIncludes}</p></div>
-            <a href={contact('complete notes bundle')} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="inline-flex h-11 shrink-0 items-center gap-2 rounded-md bg-emerald-600 px-6 text-sm font-bold text-white hover:bg-emerald-700"><MessageCircle className="h-4 w-4" /> {notesPurchaseActionLabel} on WhatsApp</a>
+            <a href={contact('complete notes bundle')} target="_blank" rel="noopener noreferrer" data-google-vignette="false" className="inline-flex h-11 shrink-0 items-center gap-2 rounded-md bg-emerald-600 px-6 text-sm font-bold text-white hover:bg-emerald-700"><MessageCircle className="h-4 w-4" /> {notesPurchaseActionLabel}</a>
           </div>
         </section>
       </MainContent>

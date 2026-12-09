@@ -8,7 +8,7 @@ import {
   RefreshCw,
 } from 'lucide-react'
 import { Badge, EmptyState, PageHeader } from '@/components/shared'
-import { findNoteDocument, notesPurchaseActionLabel } from '@/data/notes'
+import { findNoteDocument, notesPurchaseActionLabel, notesInquiryMessage } from '@/data/notes'
 import { mentors, waLink } from '@/data/site'
 import { formatFileSize } from '@/lib/resourceFiles'
 import '@/features/notes/readerPresentation.css'
@@ -131,7 +131,7 @@ export default function NoteViewer() {
   }
 
   const ali = mentors.find((mentor) => mentor.id === 'ali')!
-  const inquiry = waLink(ali.whatsapp, `Assalam-o-Alaikum, I would like to inquire about the ${product.subject} notes available on CSS VISTA. Please share which free documents are currently available.`)
+  const inquiry = waLink(ali.whatsapp, notesInquiryMessage(`${product.subject} notes`))
   const isCompleteDocument = noteDoc.kind !== 'image-pages'
   const fileTypeLabel = noteDoc.kind === 'pdf' ? 'PDF document' : noteDoc.kind === 'docx' ? 'Word document' : 'Page images'
   const officeEmbedUrl = noteDoc.kind === 'docx' && noteDoc.url
