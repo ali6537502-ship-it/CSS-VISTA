@@ -1,0 +1,116 @@
+[
+  {
+    "id": "d6d5d3f26018ae5c7e",
+    "answer": "Sillimanite",
+    "explanation": "Kyanite and sillimanite have the same chemical formula, Al₂SiO₅, but different crystal structures. They are polymorphs.",
+    "references": [
+      {
+        "label": "Kyanite - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kyanite"
+      }
+    ]
+  },
+  {
+    "id": "fd0c91f1a7ee8f2c1e",
+    "answer": "Normal",
+    "explanation": "The three principal stress directions are mutually perpendicular. The intermediate principal direction is therefore normal to the plane spanned by the other two.",
+    "references": [
+      {
+        "label": "Cauchy stress tensor - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Principal_stress"
+      }
+    ]
+  },
+  {
+    "id": "3466cd72b73014b8a5",
+    "answer": "Bottom",
+    "explanation": "A sole cast is preserved on the underside of a bed where sediment filled a depression in the underlying surface.",
+    "references": [
+      {
+        "label": "Sole markings - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sole_markings"
+      }
+    ]
+  },
+  {
+    "id": "f7c56b044b4317aa27",
+    "answer": "Up",
+    "explanation": "A thrust is a low-angle reverse fault. Its hanging wall rises relative to the footwall.",
+    "references": [
+      {
+        "label": "Thrust fault - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thrust_fault"
+      }
+    ]
+  },
+  {
+    "id": "270badc9412aa7c71e",
+    "answer": "Phacolith",
+    "explanation": "A phacolith is a concordant body of intrusive rock at the crest of an anticline or the trough of a syncline.",
+    "references": [
+      {
+        "label": "Phacolith - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Phacolith"
+      }
+    ]
+  },
+  {
+    "id": "7e734e608819a9079b",
+    "answer": "Sediment supply > accommodation",
+    "explanation": "Progradation occurs when sediment supply outpaces the creation of accommodation space and the depositional system advances basinward.",
+    "references": [
+      {
+        "label": "Progradation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Progradation"
+      },
+      {
+        "label": "Sequence stratigraphy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sequence_stratigraphy"
+      }
+    ]
+  },
+  {
+    "id": "f3641c6a92d1d47677",
+    "answer": "All of these",
+    "explanation": "Limestone and shells supply calcium carbonate. Iron-bearing materials such as hematite can supply iron oxide to adjust the raw mix.",
+    "references": [
+      {
+        "label": "How Cement Is Made - American Cement Association",
+        "url": "https://www.cement.org/cement-concrete/how-cement-is-made/"
+      }
+    ]
+  },
+  {
+    "id": "6390111dd3170da68b",
+    "answer": "Shrink–swell potential",
+    "explanation": "Expansive clays increase in volume when wet and contract as they dry. This movement can damage foundations.",
+    "references": [
+      {
+        "label": "Expansive clay - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Expansive_clay"
+      }
+    ]
+  },
+  {
+    "id": "feb871148cd359273a",
+    "answer": "200",
+    "explanation": "At the stated price and cost, revenue covers the $8,000 expenditure after the sale of 8,000/40 = 200 barrels.",
+    "references": [
+      {
+        "label": "3.2 Calculate a Break-Even Point in Units and Dollars - Principles of Accounting, Volume 2: Managerial Accounting | OpenStax",
+        "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars"
+      }
+    ]
+  },
+  {
+    "id": "7619f665ed0c2a7891",
+    "answer": "Index fossils",
+    "explanation": "Index fossils are recognizable, geographically widespread and restricted to a relatively short interval. Those traits make them useful for correlating strata.",
+    "references": [
+      {
+        "label": "Biostratigraphy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Index_fossil"
+      }
+    ]
+  }
+]

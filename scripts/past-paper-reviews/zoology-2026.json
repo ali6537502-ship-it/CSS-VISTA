@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cfe7adee6117e47397",
+    "answer": "Two cerebral hemispheres",
+    "explanation": "The corpus callosum carries fibers between the left and right cerebral hemispheres.",
+    "references": [
+      {
+        "label": "Corpus callosum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Corpus_callosum"
+      }
+    ]
+  },
+  {
+    "id": "987e3c8563d872d56b",
+    "answer": "Blood meets water with higher O₂ content continuously",
+    "explanation": "Water and blood flow in opposite directions along the gill surface. The water retains a higher oxygen concentration than the blood alongside it.",
+    "references": [
+      {
+        "label": "Fish gill - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fish_gill"
+      }
+    ]
+  },
+  {
+    "id": "8c67215558a58c75a1",
+    "answer": "Maintain structural support and deter predators",
+    "explanation": "Spicules support the sponge body and can help protect it against predators.",
+    "references": [
+      {
+        "label": "Sponge spicule - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sponge_spicule"
+      }
+    ]
+  },
+  {
+    "id": "add2be518170584acb",
+    "answer": "Primary succession",
+    "explanation": "Primary succession begins on a newly exposed substrate such as bare rock.",
+    "references": [
+      {
+        "label": "Primary succession - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Primary_succession"
+      }
+    ]
+  },
+  {
+    "id": "e3253b337326b5a997",
+    "answer": "None of these",
+    "explanation": "Meiotic crossing over takes place during prophase I. All three named choices specify metaphase.",
+    "references": [
+      {
+        "label": "Chromosomal crossover - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chromosomal_crossover"
+      }
+    ]
+  },
+  {
+    "id": "1212e813ba4b02ea5f",
+    "answer": "Hydrophobic interactions",
+    "explanation": "The hydrophobic effect drives nonpolar groups away from water and helps stabilize the folded protein.",
+    "references": [
+      {
+        "label": "Hydrophobic effect - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hydrophobic_effect"
+      }
+    ]
+  },
+  {
+    "id": "b79d80b2c79c9a17a9",
+    "answer": "Absorb and re-emit infrared radiation",
+    "explanation": "Greenhouse gases absorb outgoing infrared radiation and emit infrared radiation in all directions.",
+    "references": [
+      {
+        "label": "Greenhouse effect - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Greenhouse_effect"
+      }
+    ]
+  },
+  {
+    "id": "91bfbfb7e2b5d20044",
+    "answer": "Enterocoely",
+    "explanation": "In enterocoely the coelom develops from pouches of the embryonic gut, a pattern seen in echinoderms.",
+    "references": [
+      {
+        "label": "Superphylum Deuterostomia · OpenStax Biology 2e",
+        "url": "https://openstax.org/books/biology-2e/pages/28-7-superphylum-deuterostomia"
+      }
+    ]
+  },
+  {
+    "id": "685fb31b31ba19ddf4",
+    "answer": "Hypothalamus",
+    "explanation": "The hypothalamus integrates signals that regulate hunger and food intake.",
+    "references": [
+      {
+        "label": "Hypothalamus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hypothalamus"
+      }
+    ]
+  },
+  {
+    "id": "2d28601d309b658438",
+    "answer": "Maintain unidirectional airflow and enhance gas exchange efficiency",
+    "explanation": "Air sacs act as bellows that maintain airflow through the bird's lungs during both inhalation and exhalation.",
+    "references": [
+      {
+        "label": "Bird anatomy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bird_anatomy"
+      }
+    ]
+  }
+]

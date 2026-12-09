@@ -54,6 +54,11 @@ def read_inline_choices(row):
             if not parts:
                 raise ValueError(f'Incomplete printed choices: {line}')
             stem, *choices = parts.groups()
+        elif row['optionFormat'] == 'inline alternatives':
+            printed = row['choicePhrases'][number]
+            if body.count(printed) != 1:
+                raise ValueError(f'Cannot locate printed alternatives: {line}')
+            stem, choices = body, printed.split('/')
         else:
             raise ValueError(f'Unrecognized option format: {row["optionFormat"]}')
         if not 3 <= len(choices) <= 5 or any(not c.strip() for c in choices) or len(set(choices)) != len(choices):
@@ -190,6 +195,14 @@ def build(rows):
     for source in json.loads(supplements.read_text(encoding='utf8')):
         supplemented.add((source['subject'], source['year'], source['name']))
         group = subjects[source['subject']][source['year'], source['name']]
+        if source.get('replacesPage'):
+            matches = [i for i, row in enumerate(group)
+                       if (row['url'], row['sourcepage']) == (source['url'], source['sourcepage'])]
+            if len(matches) != 1:
+                raise ValueError(f'Expected one original page for {source["url"]} page {source["sourcepage"]}')
+            i = matches[0]
+            group[i] = {**group[i], **source, 'seq': group[i]['seq']}
+            continue
         seq = max((row['seq'] for row in group), default=0) + 1
         group.append({**source, 'seq': seq})
     reviews_dir = Path(__file__).parent / 'past-paper-reviews'

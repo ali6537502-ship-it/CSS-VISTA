@@ -1,0 +1,91 @@
+[
+  {
+    "id": "9106b7f99b56b7e9c2",
+    "answer": "Cutoff testing for revenue",
+    "explanation": "Compare the year-end invoices with dispatch evidence to establish whether the sales belong in the financial period under audit.",
+    "references": [
+      {
+        "label": "The audit of assertions | ACCA Global",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f8/technical-articles/assertions.html"
+      }
+    ]
+  },
+  {
+    "id": "fca462a093ce59f7ca",
+    "answer": "Unauthorized transactions",
+    "explanation": "Bypassing authorization controls removes a check on whether transactions have been properly approved.",
+    "references": [
+      {
+        "label": "Internal control - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_control"
+      }
+    ]
+  },
+  {
+    "id": "ef415d3e3c4657aa44",
+    "answer": "NPV reflects actual value creation",
+    "explanation": "For mutually exclusive projects, the higher net present value represents the larger increase in value at the applicable discount rate.",
+    "references": [
+      {
+        "label": "Net present value - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Net_present_value"
+      },
+      {
+        "label": "Capital budgeting - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capital_budgeting"
+      }
+    ]
+  },
+  {
+    "id": "409f4828ae22157dd6",
+    "answer": "Understatement of cost of goods sold",
+    "explanation": "Gross margin equals sales less cost of goods sold, divided by sales. Understating cost of goods sold directly inflates the margin.",
+    "references": [
+      {
+        "label": "Gross margin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gross_margin"
+      }
+    ]
+  },
+  {
+    "id": "fe3559f330f1b06469",
+    "answer": "Fraud risk from unauthorized access",
+    "explanation": "Inconsistent identities and unexplained overrides call the authorization of the adjustments into question.",
+    "references": [
+      {
+        "label": "Internal control - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_control"
+      },
+      {
+        "label": "SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations | CSRC",
+        "url": "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
+      }
+    ]
+  },
+  {
+    "id": "8f02278c4766a1272b",
+    "answer": "Understating risk-adjusted discount rate",
+    "explanation": "Reducing the discount rate increases the present value of distant cash flows. A rate below the one warranted by risk overstates that terminal value.",
+    "references": [
+      {
+        "label": "Present value - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Present_value"
+      },
+      {
+        "label": "Net present value - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Net_present_value"
+      }
+    ]
+  },
+  {
+    "id": "722cb148b129848fe2",
+    "answer": "Accuracy / valuation",
+    "explanation": "Unsupported changes to costing assumptions affect the amounts recorded for products and their margins. Accuracy and valuation address the measurement of those amounts.",
+    "references": [
+      {
+        "label": "The audit of assertions | ACCA Global",
+        "url": "https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f8/technical-articles/assertions.html"
+      }
+    ]
+  }
+]

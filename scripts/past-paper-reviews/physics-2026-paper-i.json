@@ -1,0 +1,215 @@
+[
+  {
+    "id": "e494f691a75cebc6ec",
+    "answer": "40",
+    "explanation": "The vector magnitude is √(6² + 8²) = 10. Multiplication by 4 gives a magnitude of 40.",
+    "references": [
+      {
+        "label": "Euclidean vector - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Euclidean_vector"
+      }
+    ]
+  },
+  {
+    "id": "4a93979ea484f47ee1",
+    "answer": "Work",
+    "explanation": "Work is the scalar product of force and displacement.",
+    "references": [
+      {
+        "label": "Work (physics) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Work_(physics)"
+      },
+      {
+        "label": "Dot product - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dot_product"
+      }
+    ]
+  },
+  {
+    "id": "93d3151686a395c1b0",
+    "answer": "-6",
+    "explanation": "Taking the componentwise dot product gives 2×1 + 6×0 − 2×4 = −6.",
+    "references": [
+      {
+        "label": "Dot product - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dot_product"
+      }
+    ]
+  },
+  {
+    "id": "28ca8e04537ac10cd9",
+    "answer": "zero",
+    "explanation": "Acceleration is the rate of change of velocity. A constant velocity has zero rate of change.",
+    "references": [
+      {
+        "label": "Acceleration - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Acceleration"
+      }
+    ]
+  },
+  {
+    "id": "6517f7d9072aaa2fee",
+    "answer": "Energy",
+    "explanation": "A propagating wave transfers energy from one location to another.",
+    "references": [
+      {
+        "label": "Wave - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Wave"
+      }
+    ]
+  },
+  {
+    "id": "d5d0cc4388c9f4f6c0",
+    "answer": "Force",
+    "explanation": "Newton's second law equates net force with the time derivative of momentum.",
+    "references": [
+      {
+        "label": "Force - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Force"
+      }
+    ]
+  },
+  {
+    "id": "701095c50f80df5a61",
+    "answer": "Longitudinal",
+    "explanation": "Longitudinal oscillations are parallel to the direction of propagation.",
+    "references": [
+      {
+        "label": "Longitudinal wave - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Longitudinal_wave"
+      }
+    ]
+  },
+  {
+    "id": "bc2396dc705d7b9c53",
+    "answer": "None of these",
+    "explanation": "Angular acceleration has the SI unit radian per second squared. The three named options omit this unit.",
+    "references": [
+      {
+        "label": "Angular acceleration - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Angular_acceleration"
+      }
+    ]
+  },
+  {
+    "id": "41871b0f5251c467db",
+    "answer": "Each quantum state can be occupied by at most one particle",
+    "explanation": "The Pauli exclusion principle limits each single-particle quantum state to one identical fermion.",
+    "references": [
+      {
+        "label": "Pauli exclusion principle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pauli_exclusion_principle"
+      }
+    ]
+  },
+  {
+    "id": "044068de67db8af796",
+    "answer": "Temperature",
+    "explanation": "Temperature stays constant during an isothermal process.",
+    "references": [
+      {
+        "label": "Isothermal process - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Isothermal_process"
+      }
+    ]
+  },
+  {
+    "id": "16f08604e35ce25cc8",
+    "answer": "Zero",
+    "explanation": "Gravity is conservative. Its work over a closed path is zero.",
+    "references": [
+      {
+        "label": "Conservative force - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Conservative_force"
+      }
+    ]
+  },
+  {
+    "id": "d3e504d0796fb8d78e",
+    "answer": "Damped",
+    "explanation": "Shock absorbers dissipate mechanical energy, damping suspension oscillations.",
+    "references": [
+      {
+        "label": "Damping - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Damping"
+      }
+    ]
+  },
+  {
+    "id": "3d371238eaa82674c4",
+    "answer": "Energy",
+    "explanation": "Bernoulli's relation balances pressure, kinetic and gravitational energy along a streamline under its flow assumptions.",
+    "references": [
+      {
+        "label": "Bernoulli's principle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bernoulli%27s_principle"
+      }
+    ]
+  },
+  {
+    "id": "560564930e122d205b",
+    "answer": "Isobaric",
+    "explanation": "An isobaric process maintains constant pressure.",
+    "references": [
+      {
+        "label": "Isobaric process - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Isobaric_process"
+      }
+    ]
+  },
+  {
+    "id": "f8ce5c2dbc7ccbf291",
+    "answer": "Increases",
+    "explanation": "At constant pressure a fixed amount of ideal gas occupies a larger volume as its absolute temperature rises.",
+    "references": [
+      {
+        "label": "Charles's law - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charles%27s_law"
+      }
+    ]
+  },
+  {
+    "id": "cc2ab5be8a81b091ba",
+    "answer": "Momentum",
+    "explanation": "The rate of change of total momentum equals the net external force. Zero net external force preserves momentum.",
+    "references": [
+      {
+        "label": "Momentum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Momentum"
+      }
+    ]
+  },
+  {
+    "id": "5b9b3eadf90b4bf6d6",
+    "answer": "2000W",
+    "explanation": "The motor does 3,000 × 20 joules of work in 30 seconds. Its average power is 2,000 watts.",
+    "references": [
+      {
+        "label": "Power (physics) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Power_(physics)"
+      }
+    ]
+  },
+  {
+    "id": "2df384a9eac8a23dd3",
+    "answer": "Scalar and vector",
+    "explanation": "In three dimensions divergence produces a scalar field and curl produces a vector field.",
+    "references": [
+      {
+        "label": "Vector calculus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vector_calculus"
+      }
+    ]
+  },
+  {
+    "id": "914603ce242c225695",
+    "answer": "None of these",
+    "explanation": "The gradient of a vector field collects its first partial derivatives into a matrix, a second-order tensor. None of the three named options gives that result.",
+    "references": [
+      {
+        "label": "Jacobian matrix and determinant - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant"
+      }
+    ]
+  }
+]

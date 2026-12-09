@@ -1,0 +1,178 @@
+[
+  {
+    "id": "c5b52f1574572d4a7e",
+    "answer": "1/L²",
+    "explanation": "The energy levels of the infinite square well scale as n²/L². Subtracting the first level from the second preserves the inverse-square dependence on width.",
+    "references": [
+      {
+        "label": "Particle in a box - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+      }
+    ]
+  },
+  {
+    "id": "9e5798a1bb1dba212b",
+    "answer": "Heisenberg's Uncertainty Principle",
+    "explanation": "The position and momentum uncertainty relation is Heisenberg's uncertainty principle.",
+    "references": [
+      {
+        "label": "Uncertainty principle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uncertainty_principle"
+      }
+    ]
+  },
+  {
+    "id": "1d5737be88367947d4",
+    "answer": "Concentration of electrolyte",
+    "explanation": "A concentration difference between otherwise equivalent half cells gives the concentration cell its potential.",
+    "references": [
+      {
+        "label": "Concentration cell - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Concentration_cell"
+      }
+    ]
+  },
+  {
+    "id": "57fbbf0b225ec142fd",
+    "answer": "Intermolecular forces and finite molecular volume",
+    "explanation": "The van der Waals corrections account for intermolecular attraction and the excluded volume of the gas molecules.",
+    "references": [
+      {
+        "label": "Van der Waals equation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Van_der_Waals_equation"
+      }
+    ]
+  },
+  {
+    "id": "8651aa0ea29ba5d10f",
+    "answer": "Lattice energy of an ionic solid from measurable quantities",
+    "explanation": "A Born–Haber cycle combines measured energy changes with Hess's law to determine lattice energy.",
+    "references": [
+      {
+        "label": "Born–Haber cycle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Born%E2%80%93Haber_cycle"
+      }
+    ]
+  },
+  {
+    "id": "88819b2bfc98d1388d",
+    "answer": "The fraction of collisions with energy ≥ activation energy increases with temperature",
+    "explanation": "Increasing temperature raises the fraction of collisions with enough energy to overcome the activation barrier.",
+    "references": [
+      {
+        "label": "Collision theory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Collision_theory"
+      }
+    ]
+  },
+  {
+    "id": "bbb2192aef28d3e8a3",
+    "answer": "Chemical bonds",
+    "explanation": "Chemisorption involves the formation of chemical bonds to a surface.",
+    "references": [
+      {
+        "label": "Chemisorption - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chemisorption"
+      }
+    ]
+  },
+  {
+    "id": "76c27fe19e4f421f7b",
+    "answer": "Ionic species that develop an electrical double layer",
+    "explanation": "Ions at a particle surface and in the surrounding fluid form a double layer. Repulsion between charged particles can stabilize a dispersion.",
+    "references": [
+      {
+        "label": "Double layer (surface science) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_layer_(surface_science)"
+      }
+    ]
+  },
+  {
+    "id": "cb8dfb8cefefbb0386",
+    "answer": "Compare means across more than two groups to test if at least one differs significantly",
+    "explanation": "A one-way analysis of variance tests equality of population means across groups.",
+    "references": [
+      {
+        "label": "Analysis of variance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Analysis_of_variance"
+      }
+    ]
+  },
+  {
+    "id": "d5629e0569c28c36c5",
+    "answer": "Standard deviation",
+    "explanation": "Standard deviation is the square root of the average squared deviation from the mean for a population.",
+    "references": [
+      {
+        "label": "Standard deviation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Standard_deviation"
+      }
+    ]
+  },
+  {
+    "id": "1988e71e84abfbbae5",
+    "answer": "Column chromatography",
+    "explanation": "A preparative column separates and collects fractions and can accommodate a larger sample than paper chromatography or analytical TLC.",
+    "references": [
+      {
+        "label": "Column chromatography - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Column_chromatography"
+      }
+    ]
+  },
+  {
+    "id": "1752c044df40c4059f",
+    "answer": "Multiple batch extraction",
+    "explanation": "Successive separate portions of immiscible solvent carry out repeated batch liquid–liquid extraction.",
+    "references": [
+      {
+        "label": "Liquid–liquid extraction - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Liquid%E2%80%93liquid_extraction"
+      }
+    ]
+  },
+  {
+    "id": "d10d0e0f4d1a2e05c7",
+    "answer": "2",
+    "explanation": "Molecular orbital occupancy gives ordinary O₂ two more pairs in bonding than in antibonding orbitals, for a bond order of two.",
+    "references": [
+      {
+        "label": "Molecular orbital diagram - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Molecular_orbital_diagram"
+      }
+    ]
+  },
+  {
+    "id": "62ad01fdb375abe1af",
+    "answer": "Tetrahedral electron geometry, trigonal pyramidal molecular shape",
+    "explanation": "Four electron domains give tetrahedral electron geometry. Three bonded atoms and one lone pair give a trigonal pyramidal molecular shape.",
+    "references": [
+      {
+        "label": "VSEPR theory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/VSEPR_theory"
+      }
+    ]
+  },
+  {
+    "id": "b81501a2064d458213",
+    "answer": "Hard base",
+    "explanation": "Hard acids preferentially associate with hard bases in the hard and soft acids and bases model.",
+    "references": [
+      {
+        "label": "HSAB theory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/HSAB_theory"
+      }
+    ]
+  },
+  {
+    "id": "b49cb11dabb9a0ace1",
+    "answer": "Primary and secondary valences (coordination number and ligands)",
+    "explanation": "Werner distinguished primary valence from secondary valence, which corresponds to coordination number.",
+    "references": [
+      {
+        "label": "Alfred Werner - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alfred_Werner"
+      }
+    ]
+  }
+]

@@ -100,10 +100,10 @@ export default function PaperSession({ content, storageKey }: { content: PaperCo
         }}>Start again</button>}
       </div>
       <ol className="divide-y">{questions.map((q,i) => <li key={q.id} className="py-3">
-        {q.instruction && <p className="mb-1 text-xs text-slate-600">{q.instruction}</p>}
-        <button onClick={() => move(i)} className="text-start font-semibold text-pine underline decoration-emerald-800/40 underline-offset-2"><span dir="auto">Q{q.number}. {q.stem}</span></button>
-        <p className="mt-1 text-sm text-slate-600">{answers[q.id] === undefined ? 'Skipped' : (answers[q.id] === q.key.choice ? 'Correct' : 'Incorrect') + ' · You chose ' + q.choices[answers[q.id]]}</p>
-        <p className="mt-2 text-sm font-semibold text-emerald-800">Answer · {String.fromCharCode(65 + q.key.choice)}. {q.choices[q.key.choice]}</p>
+        {q.instruction && <p dir="auto" className="mb-1 text-xs text-slate-600">{q.instruction}</p>}
+        <button onClick={() => move(i)} className="text-start font-semibold text-pine underline decoration-emerald-800/40 underline-offset-2">Q{q.number}. <bdi>{q.stem}</bdi></button>
+        <p className="mt-1 text-sm text-slate-600">{answers[q.id] === undefined ? 'Skipped' : <>{answers[q.id] === q.key.choice ? 'Correct' : 'Incorrect'} · You chose <bdi>{q.choices[answers[q.id]]}</bdi></>}</p>
+        <p className="mt-2 text-sm font-semibold text-emerald-800">Answer · {String.fromCharCode(65 + q.key.choice)}. <bdi>{q.choices[q.key.choice]}</bdi></p>
         <p className="mt-1 text-xs font-semibold text-slate-600">{q.review.publisher ? 'Third-party answer key' : 'Independently checked'}</p>
         {q.review.explanation && <p className="mt-1 text-sm leading-relaxed text-slate-700">{q.review.explanation}</p>}
         <div className="mt-1 flex flex-wrap gap-x-4 gap-y-1 text-sm">{q.review.references.map(ref => <a key={ref.url} href={ref.url} target="_blank" rel="noreferrer" className="text-emerald-800 underline">{ref.label}</a>)}</div>

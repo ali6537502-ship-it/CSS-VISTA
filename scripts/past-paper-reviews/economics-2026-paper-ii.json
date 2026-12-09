@@ -1,0 +1,124 @@
+[
+  {
+    "id": "96b5f99f3e3f3bb9c6",
+    "answer": "Increase in per capita income with better health and education",
+    "explanation": "Human development considers income alongside health and education. The second alternative combines all three dimensions.",
+    "references": [
+      {
+        "label": "Human Development Index | Human Development Reports",
+        "url": "https://hdr.undp.org/data-center/human-development-index"
+      }
+    ]
+  },
+  {
+    "id": "7d8ecfddb0a27c49c4",
+    "answer": "Human Development Index (HDI)",
+    "explanation": "UNDP uses the Human Development Index to summarize health, education and standard of living.",
+    "references": [
+      {
+        "label": "Human Development Index | Human Development Reports",
+        "url": "https://hdr.undp.org/data-center/human-development-index"
+      }
+    ]
+  },
+  {
+    "id": "cdbc6c8ae52f4c0bbc",
+    "answer": "Reduce large landholdings and protect tenants",
+    "explanation": "Pakistan’s land reforms placed ceilings on large holdings and sought to improve the position of tenants.",
+    "references": [
+      {
+        "label": "Land reform in Pakistan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Land_reform_in_Pakistan"
+      }
+    ]
+  },
+  {
+    "id": "e23a530ba0149dbbfc",
+    "answer": "Nationalisation of key industries and banks",
+    "explanation": "The government nationalised major industrial enterprises in the early 1970s and extended nationalisation to banks in 1974.",
+    "references": [
+      {
+        "label": "Nationalisation in Pakistan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalisation_in_Pakistan"
+      }
+    ]
+  },
+  {
+    "id": "325448f75c3018c629",
+    "answer": "Reducing inequalities through fair access to opportunities",
+    "explanation": "Distributive justice concerns how resources and opportunities are shared. Fair access to opportunity is the relevant development objective.",
+    "references": [
+      {
+        "label": "Distributive justice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Distributive_justice"
+      }
+    ]
+  },
+  {
+    "id": "d84ecc45ef94619fdc",
+    "answer": "Energy shortages and high production costs",
+    "explanation": "Pakistan’s industrial producers have faced power shortages and higher input costs. The State Bank documents how energy-price adjustments raised industrial costs.",
+    "references": [
+      {
+        "label": "State Bank of Pakistan · Annual Report FY2024",
+        "url": "https://www.sbp.org.pk/reports/annual/aarFY24/Complete.pdf#page=52"
+      },
+      {
+        "label": "Electricity sector in Pakistan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Electricity_sector_in_Pakistan"
+      }
+    ]
+  },
+  {
+    "id": "c3226aee1f977b346a",
+    "answer": "Heavy public sector involvement in banking and industry",
+    "explanation": "Nationalisation moved private industrial and banking assets into public ownership, expanding the state’s role in both sectors.",
+    "references": [
+      {
+        "label": "Nationalisation in Pakistan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nationalisation_in_Pakistan"
+      }
+    ]
+  },
+  {
+    "id": "2bf7b22a46274b14d1",
+    "answer": "Low diversification and reliance on textiles",
+    "explanation": "Textiles and clothing account for a large share of Pakistan's export earnings. Reliance on a narrow product range exposes exports to shocks in those markets.",
+    "references": [
+      {
+        "label": "Foreign trade of Pakistan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foreign_trade_of_Pakistan"
+      }
+    ]
+  },
+  {
+    "id": "6cd0a49e407117475b",
+    "answer": "Improve current account and support consumption",
+    "explanation": "Transfers from workers abroad bring income to recipient households and credit the current account. The State Bank links stronger remittances with a smaller current-account deficit in FY2024.",
+    "references": [
+      {
+        "label": "State Bank of Pakistan · Annual Report FY2024",
+        "url": "https://www.sbp.org.pk/reports/annual/aarFY24/Complete.pdf#page=32"
+      },
+      {
+        "label": "Remittance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Remittance"
+      }
+    ]
+  },
+  {
+    "id": "3f9e6d1cc823dedfe3",
+    "answer": "Currency depreciation, supply shocks and energy prices",
+    "explanation": "Exchange-rate depreciation can raise import costs, and energy-price increases or other supply disruptions can raise domestic prices. The State Bank documents these pressures in Pakistan.",
+    "references": [
+      {
+        "label": "State Bank of Pakistan · Annual Report FY2024",
+        "url": "https://www.sbp.org.pk/reports/annual/aarFY24/Complete.pdf#page=66"
+      },
+      {
+        "label": "State Bank of Pakistan · Annual Report FY2024",
+        "url": "https://www.sbp.org.pk/reports/annual/aarFY24/Complete.pdf#page=52"
+      }
+    ]
+  }
+]

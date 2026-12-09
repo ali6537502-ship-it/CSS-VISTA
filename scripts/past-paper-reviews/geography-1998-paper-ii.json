@@ -1,0 +1,123 @@
+[
+  {
+    "id": "aa1e2506c2393bb3c9",
+    "answer": "Ganga and Brahamputra",
+    "explanation": "The Ganges and Brahmaputra, together with the Meghna system, form the world’s largest delta.",
+    "references": [
+      {
+        "label": "Ganges Delta - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ganges_Delta"
+      }
+    ]
+  },
+  {
+    "id": "17f30f21ccf7c5eeb2",
+    "answer": "Jhelum River",
+    "explanation": "The Jhelum River bounds the Pothohar Plateau on the east.",
+    "references": [
+      {
+        "label": "Pothohar Plateau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pothohar_Plateau"
+      }
+    ]
+  },
+  {
+    "id": "d91c3cda04d90cc651",
+    "answer": "30 E",
+    "explanation": "Cairo lies at approximately 31 degrees east longitude, so 30 E is the closest printed answer.",
+    "references": [
+      {
+        "label": "Cairo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cairo"
+      }
+    ]
+  },
+  {
+    "id": "0350b8454c98cfb3e4",
+    "answer": "Gibraltar",
+    "explanation": "Gibraltar overlooks the strait connecting the Atlantic Ocean to the Mediterranean Sea.",
+    "references": [
+      {
+        "label": "Strait of Gibraltar - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
+      }
+    ]
+  },
+  {
+    "id": "9d434bd87f36805e81",
+    "answer": "1.61 KM",
+    "explanation": "One international mile is exactly 1.609344 kilometres, which rounds to 1.61 km.",
+    "references": [
+      {
+        "label": "Mile - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mile"
+      }
+    ]
+  },
+  {
+    "id": "5b1d7f0d16e517c73e",
+    "answer": "Italy",
+    "explanation": "Mount Etna is on Sicily in Italy.",
+    "references": [
+      {
+        "label": "Mount Etna - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mount_Etna"
+      }
+    ]
+  },
+  {
+    "id": "0f3b9561ccb9cdaf4d",
+    "answer": "Germany",
+    "explanation": "Kiel is a German city and the capital of Schleswig-Holstein.",
+    "references": [
+      {
+        "label": "Kiel - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kiel"
+      }
+    ]
+  },
+  {
+    "id": "a38391109964da4268",
+    "answer": "Haripur",
+    "explanation": "Khanpur Dam is in Haripur District, Pakistan.",
+    "references": [
+      {
+        "label": "Khanpur Dam - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khanpur_Dam"
+      }
+    ]
+  },
+  {
+    "id": "9086fd1f612f6a05d6",
+    "answer": "1869",
+    "explanation": "Construction culminated in the opening of the Suez Canal in 1869.",
+    "references": [
+      {
+        "label": "Suez Canal - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Suez_Canal"
+      }
+    ]
+  },
+  {
+    "id": "21aa6be7a611a73573",
+    "answer": "Steel industry",
+    "explanation": "Sheffield has long been associated with steel production and metalworking.",
+    "references": [
+      {
+        "label": "Sheffield - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sheffield"
+      }
+    ]
+  },
+  {
+    "id": "2c09195cd9821f0618",
+    "answer": "Uzbekistan",
+    "explanation": "Tashkent, rendered Tashkand in the paper, is the capital of Uzbekistan.",
+    "references": [
+      {
+        "label": "Tashkent - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tashkent"
+      }
+    ]
+  }
+]

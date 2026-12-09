@@ -1,0 +1,46 @@
+[
+  {
+    "id": "c09018f937d40479fa",
+    "answer": "reality coping",
+    "explanation": "In Freud’s account, the ego follows the reality principle, mediating between immediate desires and the external world.",
+    "references": [
+      {
+        "label": "11.2 Freud and the Psychodynamic Perspective - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-2-freud-and-the-psychodynamic-perspective"
+      }
+    ]
+  },
+  {
+    "id": "00bdfd39d2cc61c144",
+    "answer": "striving for superiority",
+    "explanation": "Alfred Adler described a striving for superiority or competence as a major source of human motivation.",
+    "references": [
+      {
+        "label": "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-3-neo-freudians-adler-erikson-jung-and-horney"
+      }
+    ]
+  },
+  {
+    "id": "27bab507514dae4b61",
+    "answer": "Jung",
+    "explanation": "Jung distinguished introversion and extraversion as contrasting orientations.",
+    "references": [
+      {
+        "label": "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-3-neo-freudians-adler-erikson-jung-and-horney"
+      }
+    ]
+  },
+  {
+    "id": "8086c666bb9a07e42b",
+    "answer": "self-actualization",
+    "explanation": "Maslow’s humanistic account emphasizes self-actualization, or developing one’s potential.",
+    "references": [
+      {
+        "label": "11.5 Humanistic Approaches - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-5-humanistic-approaches"
+      }
+    ]
+  }
+]

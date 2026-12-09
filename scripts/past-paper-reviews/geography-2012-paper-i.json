@@ -1,0 +1,123 @@
+[
+  {
+    "id": "0ec384de0943dfc8a4",
+    "answer": "Foliated",
+    "explanation": "A preferred alignment of minerals produces foliation in metamorphic rock.",
+    "references": [
+      {
+        "label": "Foliation (geology) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foliation_(geology)"
+      }
+    ]
+  },
+  {
+    "id": "b9473e3a68a41b75a2",
+    "answer": "Geomorphology",
+    "explanation": "Geomorphology studies the origin and evolution of landforms.",
+    "references": [
+      {
+        "label": "Geomorphology - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geomorphology"
+      }
+    ]
+  },
+  {
+    "id": "9c283d73930861680b",
+    "answer": "Orographic",
+    "explanation": "Terrain forces moist air upward. The resulting cooling and precipitation give orographic rainfall.",
+    "references": [
+      {
+        "label": "Orographic lift - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Orographic_lift"
+      }
+    ]
+  },
+  {
+    "id": "0c3ff198f1eee208b9",
+    "answer": "Ebb",
+    "explanation": "The falling stage between high and low water is the ebb tide.",
+    "references": [
+      {
+        "label": "Tide - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tide"
+      }
+    ]
+  },
+  {
+    "id": "4e69f03ee564b45344",
+    "answer": "Karst region",
+    "explanation": "Dolines, uvalas and poljes are depressions associated with karst landscapes.",
+    "references": [
+      {
+        "label": "Karst - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karst"
+      }
+    ]
+  },
+  {
+    "id": "84760f1eda22ee8e4b",
+    "answer": "Zenithal gnomic projection",
+    "explanation": "Projecting from the center of the globe onto a tangent plane gives a gnomonic projection.",
+    "references": [
+      {
+        "label": "Gnomonic projection - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gnomonic_projection"
+      }
+    ]
+  },
+  {
+    "id": "d9e164773ec0c7b359",
+    "answer": "Turkey",
+    "explanation": "The river that gave its name to meanders is the Büyük Menderes in present-day Turkey.",
+    "references": [
+      {
+        "label": "Büyük Menderes River - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/B%C3%BCy%C3%BCk_Menderes_River"
+      }
+    ]
+  },
+  {
+    "id": "0eeb5eb6c2bd524bef",
+    "answer": "Atmosphere",
+    "explanation": "Jet streams are narrow bands of strong winds high in the atmosphere.",
+    "references": [
+      {
+        "label": "Jet stream - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jet_stream"
+      }
+    ]
+  },
+  {
+    "id": "dd9187f91a992f6ce5",
+    "answer": "Chile & Peru",
+    "explanation": "The Humboldt Current flows northward off Chile and Peru.",
+    "references": [
+      {
+        "label": "Humboldt Current - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Humboldt_Current"
+      }
+    ]
+  },
+  {
+    "id": "e0cf3c97296fabf224",
+    "answer": "Rainfall",
+    "explanation": "An isohyet joins points with equal precipitation over a given period.",
+    "references": [
+      {
+        "label": "Contour line - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Contour_line"
+      }
+    ]
+  },
+  {
+    "id": "6e443d63bdaed09a75",
+    "answer": "Monsoon",
+    "explanation": "The monsoon is a wind system whose prevailing direction changes with the season.",
+    "references": [
+      {
+        "label": "Monsoon - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monsoon"
+      }
+    ]
+  }
+]

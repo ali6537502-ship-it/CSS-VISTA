@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ef32b541a7e6bb7cea",
+    "answer": "President of Indonesia",
+    "explanation": "B. J. Habibie became president of Indonesia in May 1998.",
+    "references": [
+      {
+        "label": "B. J. Habibie - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/B._J._Habibie"
+      }
+    ]
+  },
+  {
+    "id": "0c34aaac87b0ccaf12",
+    "answer": "Laurent Kabila",
+    "explanation": "Laurent-Désiré Kabila’s forces overthrew Mobutu in 1997.",
+    "references": [
+      {
+        "label": "Laurent-Désiré Kabila - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Laurent-D%C3%A9sir%C3%A9_Kabila"
+      }
+    ]
+  },
+  {
+    "id": "1fc54e69a64ff8a33d",
+    "answer": "August 1990",
+    "explanation": "Iraq invaded Kuwait on 2 August 1990.",
+    "references": [
+      {
+        "label": "The First Gulf War - Short History - Department History - Office of the Historian",
+        "url": "https://history.state.gov/departmenthistory/short-history/firstgulf"
+      }
+    ]
+  },
+  {
+    "id": "02d301d15afc83516d",
+    "answer": "Rabat",
+    "explanation": "Rabat in Morocco hosted the first Islamic summit in 1969.",
+    "references": [
+      {
+        "label": "Organisation of Islamic Cooperation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Organisation_of_Islamic_Cooperation"
+      }
+    ]
+  },
+  {
+    "id": "631f1bf8d956ebc43c",
+    "answer": "Paul Kennedy",
+    "explanation": "Paul Kennedy wrote Preparing for the Twenty-first Century.",
+    "references": [
+      {
+        "label": "Paul Kennedy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Paul_Kennedy"
+      }
+    ]
+  },
+  {
+    "id": "0ac3022f62106313aa",
+    "answer": "Uganda",
+    "explanation": "Kampala is the capital of Uganda.",
+    "references": [
+      {
+        "label": "Kampala - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kampala"
+      }
+    ]
+  }
+]

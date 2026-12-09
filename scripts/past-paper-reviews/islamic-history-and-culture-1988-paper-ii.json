@@ -1,0 +1,46 @@
+[
+  {
+    "id": "952db7c38c6f845b3b",
+    "answer": "Damascus",
+    "explanation": "Damascus was the principal seat of the Umayyad caliphate, the dynasty called Omayyad in this archival text.",
+    "references": [
+      {
+        "label": "Umayyad Caliphate - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Umayyad_Caliphate"
+      }
+    ]
+  },
+  {
+    "id": "5861e87f4341fa2f65",
+    "answer": "Sikander Mirza",
+    "explanation": "Iskander Mirza became Pakistan’s first president under the 1956 Constitution. The paper spells his name Sikander Mirza.",
+    "references": [
+      {
+        "label": "Iskander Mirza - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Iskandar_Ali_Mirza"
+      }
+    ]
+  },
+  {
+    "id": "b39394f0097d6f63f3",
+    "answer": "Hilaku Khan",
+    "explanation": "Hulagu Khan led the Mongol forces that sacked Baghdad in 1258. The option uses the spelling Hilaku Khan.",
+    "references": [
+      {
+        "label": "Hulegu Khan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hulagu_Khan"
+      }
+    ]
+  },
+  {
+    "id": "6fe3d8bea411334b74",
+    "answer": "627 AD",
+    "explanation": "The Battle of the Trench, also called the Battle of the Ditch, took place at Medina in 627 CE.",
+    "references": [
+      {
+        "label": "Battle of the Trench - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Battle_of_the_Trench"
+      }
+    ]
+  }
+]

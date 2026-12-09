@@ -1,0 +1,101 @@
+[
+  {
+    "id": "014b4f2373bd8b1f03",
+    "answer": "Russian Federation",
+    "explanation": "Russia occupies more territory than any other country.",
+    "references": [
+      {
+        "label": "Geography of Russia - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Geography_of_Russia"
+      }
+    ]
+  },
+  {
+    "id": "e7381ef8528b378420",
+    "answer": "Tajikistan",
+    "explanation": "Dushanbe is the capital of Tajikistan.",
+    "references": [
+      {
+        "label": "Dushanbe - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dushanbe"
+      }
+    ]
+  },
+  {
+    "id": "3d8d3b523df7a4d98d",
+    "answer": "Secretary General of the UN",
+    "explanation": "Kofi Annan took office as United Nations Secretary-General in January 1997.",
+    "references": [
+      {
+        "label": "Kofi Annan – Facts - NobelPrize.org",
+        "url": "https://www.nobelprize.org/prizes/peace/2001/annan/facts/"
+      }
+    ]
+  },
+  {
+    "id": "bda16a41cf9693bd69",
+    "answer": "Chris Patten",
+    "explanation": "Chris Patten served as Hong Kong’s last British governor before the 1997 handover.",
+    "references": [
+      {
+        "label": "Chris Patten - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chris_Patten"
+      }
+    ]
+  },
+  {
+    "id": "833244d8bed0d730e6",
+    "answer": "Freedom AT Mid Night",
+    "explanation": "Larry Collins and Dominique Lapierre co-authored Freedom at Midnight. The fourth choice reproduces the archive’s spacing and capitalization.",
+    "references": [
+      {
+        "label": "Freedom at Midnight - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Freedom_at_Midnight"
+      }
+    ]
+  },
+  {
+    "id": "4ad024dea005893b1a",
+    "answer": "New Prime Minister of Great Britain",
+    "explanation": "Tony Blair became prime minister of the United Kingdom in May 1997, the year of the exam.",
+    "references": [
+      {
+        "label": "History of The Rt Hon Sir Tony Blair KG - GOV.UK",
+        "url": "https://www.gov.uk/government/history/past-prime-ministers/tony-blair"
+      }
+    ]
+  },
+  {
+    "id": "92736a7b3dc336969f",
+    "answer": "Southern Africa",
+    "explanation": "Botswana is a landlocked country in southern Africa.",
+    "references": [
+      {
+        "label": "Botswana - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Botswana"
+      }
+    ]
+  },
+  {
+    "id": "0fc37290b7d26d434b",
+    "answer": "42th president of USA",
+    "explanation": "Bill Clinton was the 42nd president of the United States. The answer choice retains the printed ordinal spelling.",
+    "references": [
+      {
+        "label": "Bill Clinton - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bill_Clinton"
+      }
+    ]
+  },
+  {
+    "id": "152f3c404d960409f3",
+    "answer": "January 1959",
+    "explanation": "Batista fled Cuba on 1 January 1959 as the Cuban Revolution succeeded.",
+    "references": [
+      {
+        "label": "Cuban Revolution - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cuban_Revolution"
+      }
+    ]
+  }
+]

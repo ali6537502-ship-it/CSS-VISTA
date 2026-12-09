@@ -1,0 +1,46 @@
+[
+  {
+    "id": "204d9f8a81b2bde61a",
+    "answer": "Phenomenological approach",
+    "explanation": "The phenomenological approach begins with the individual’s subjective experience.",
+    "references": [
+      {
+        "label": "phenomenology – APA Dictionary of Psychology",
+        "url": "https://dictionary.apa.org/phenomenology"
+      }
+    ]
+  },
+  {
+    "id": "3e82cd344932f51d7a",
+    "answer": "Spinal cord",
+    "explanation": "The preganglionic neurons of the sympathetic division originate in the thoracic and upper lumbar spinal cord.",
+    "references": [
+      {
+        "label": "Sympathetic nervous system - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sympathetic_nervous_system"
+      }
+    ]
+  },
+  {
+    "id": "df8a61046e61c2edda",
+    "answer": "Jung",
+    "explanation": "Carl Jung proposed a collective unconscious shared by people, distinct from each individual’s personal unconscious.",
+    "references": [
+      {
+        "label": "11.3 Neo-Freudians: Adler, Erikson, Jung, and Horney - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-3-neo-freudians-adler-erikson-jung-and-horney"
+      }
+    ]
+  },
+  {
+    "id": "e3d714bb45d033205d",
+    "answer": "A twisted ladder",
+    "explanation": "The two backbones of the DNA double helix and their paired bases resemble a twisted ladder.",
+    "references": [
+      {
+        "label": "Double Helix",
+        "url": "https://www.genome.gov/genetics-glossary/Double-Helix"
+      }
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "b1b6aeb1b9edbb53c4",
+    "answer": "axons",
+    "explanation": "White matter consists chiefly of bundles of myelinated axons connecting regions of the central nervous system.",
+    "references": [
+      {
+        "label": "White matter - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_matter"
+      }
+    ]
+  },
+  {
+    "id": "ffaff48b8e35fcd1a2",
+    "answer": "Phenomenology",
+    "explanation": "Phenomenology concerns the description of experience as it is immediately lived or perceived by the subject.",
+    "references": [
+      {
+        "label": "phenomenology – APA Dictionary of Psychology",
+        "url": "https://dictionary.apa.org/phenomenology"
+      }
+    ]
+  },
+  {
+    "id": "77f4da403b9a00df08",
+    "answer": "induced movement",
+    "explanation": "The moving clouds provide a shifting visual frame, making the moon appear to move in the opposite direction. This is induced movement.",
+    "references": [
+      {
+        "label": "Induced movement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Induced_movement"
+      }
+    ]
+  },
+  {
+    "id": "bce4d628b5b937209e",
+    "answer": "Thorndike",
+    "explanation": "Edward Thorndike studied trial-and-error learning by observing cats escape from puzzle boxes.",
+    "references": [
+      {
+        "label": "6.3 Operant Conditioning - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+      }
+    ]
+  },
+  {
+    "id": "8d6555bf367360716e",
+    "answer": "superego",
+    "explanation": "In Freud’s structural theory, the superego includes the conscience and represents internalized moral standards.",
+    "references": [
+      {
+        "label": "11.2 Freud and the Psychodynamic Perspective - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-2-freud-and-the-psychodynamic-perspective"
+      }
+    ]
+  }
+]

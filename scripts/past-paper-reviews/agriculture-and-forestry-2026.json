@@ -1,0 +1,94 @@
+[
+  {
+    "id": "2142eafcf2e458190b",
+    "answer": "Silt",
+    "explanation": "Silt particles fall between sand and clay in size.",
+    "references": [
+      {
+        "label": "Silt - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Silt"
+      }
+    ]
+  },
+  {
+    "id": "adc82f7de4ba90f1b4",
+    "answer": "Both (A) & (B)",
+    "explanation": "Sorghum and sugarcane both use the C4 photosynthetic pathway.",
+    "references": [
+      {
+        "label": "C4 carbon fixation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/C4_carbon_fixation"
+      }
+    ]
+  },
+  {
+    "id": "7de64dc1d6fa0a5e9e",
+    "answer": "Hilum",
+    "explanation": "The hilum is the scar on the seed coat where the seed was attached.",
+    "references": [
+      {
+        "label": "Hilum (biology) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hilum_(biology)"
+      }
+    ]
+  },
+  {
+    "id": "47f53cda836ed766fd",
+    "answer": "Hemiptera",
+    "explanation": "Whiteflies and jassids, also called leafhoppers, belong to the order Hemiptera.",
+    "references": [
+      {
+        "label": "Whitefly - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Whitefly"
+      },
+      {
+        "label": "Leafhopper - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leafhopper"
+      }
+    ]
+  },
+  {
+    "id": "267f934a5623ffefbe",
+    "answer": "Olericulture",
+    "explanation": "Olericulture is the branch of horticulture concerned with vegetable crops.",
+    "references": [
+      {
+        "label": "Olericulture - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olericulture"
+      }
+    ]
+  },
+  {
+    "id": "ac89144dd2433fe530",
+    "answer": "None of these",
+    "explanation": "A test cross helps determine an individual's genotype from its offspring. None of the three named resistance traits states that purpose.",
+    "references": [
+      {
+        "label": "Test cross - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Test_cross"
+      }
+    ]
+  },
+  {
+    "id": "c27152f91c1fe7807a",
+    "answer": "Companion",
+    "explanation": "Pest control is one use of companion planting. One plant can protect a neighboring crop.",
+    "references": [
+      {
+        "label": "Companion planting - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Companion_planting"
+      }
+    ]
+  },
+  {
+    "id": "dc1870bf4c8e91fb4c",
+    "answer": "None of these",
+    "explanation": "Japanese botanist Akira Miyawaki developed the method in Japan. The listed US and German descriptions do not identify him.",
+    "references": [
+      {
+        "label": "Akira Miyawaki - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Akira_Miyawaki"
+      }
+    ]
+  }
+]
