@@ -48,7 +48,7 @@ const adminTabs = [
   { id: 'countdown', label: 'Countdown', icon: Timer },
   { id: 'cards', label: 'Homepage Cards', icon: LayoutGrid },
   { id: 'mentors', label: 'Mentors', icon: Users },
-  { id: 'prices', label: 'Free resource availability', icon: Banknote },
+  { id: 'prices', label: 'Notes and service availability', icon: Banknote },
   { id: 'ads', label: 'Ad Placements', icon: PanelTop },
   { id: 'data', label: 'Settings & Data', icon: KeyRound },
   { id: 'help', label: 'How to Use', icon: HelpCircle },
@@ -696,7 +696,7 @@ function CustomizedSeriesPanel() {
         <div className="flex flex-wrap items-center justify-between gap-3 border-b p-5">
           <div>
             <h2 className="font-bold text-pine">Customized test-series requests</h2>
-            <p className="mt-1 text-sm text-muted-foreground">Review each student’s subjects and dates, then update the free request status. Earlier fee records are retained for reference.</p>
+            <p className="mt-1 text-sm text-muted-foreground">Review each student’s subjects and dates, then update the request status. Earlier fee records are retained for reference.</p>
           </div>
           <button onClick={() => void load()} disabled={loading} className="inline-flex items-center gap-1.5 rounded-md border px-3 py-2 text-sm font-medium hover:bg-secondary disabled:opacity-60">
             <RefreshCw className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`} /> Refresh
@@ -725,7 +725,7 @@ function CustomizedSeriesPanel() {
                   <div className="rounded-md bg-secondary/60 p-3"><span className="block text-xs text-muted-foreground">Tests</span><strong>{request.test_count}</strong></div>
                   <div className="rounded-md bg-secondary/60 p-3"><span className="block text-xs text-muted-foreground">Starts</span><strong>{request.start_date}</strong></div>
                   <div className="rounded-md bg-secondary/60 p-3"><span className="block text-xs text-muted-foreground">Timing</span><strong>{request.scheduling_mode === 'automatic' ? `${request.duration_days} days` : `${request.gap_days}-day gap`}</strong></div>
-                  <div className="rounded-md bg-secondary/60 p-3"><span className="block text-xs text-muted-foreground">Recorded fee</span><strong>{!request.total_fee ? 'Free' : `Historical: Rs. ${new Intl.NumberFormat('en-PK').format(request.total_fee)}`}</strong></div>
+                  <div className="rounded-md bg-secondary/60 p-3"><span className="block text-xs text-muted-foreground">Recorded fee</span><strong>{request.total_fee === null ? 'To be confirmed' : `Recorded: Rs. ${new Intl.NumberFormat('en-PK').format(request.total_fee)}`}</strong></div>
                 </div>
                 <p className="mt-3 text-xs leading-relaxed text-muted-foreground"><strong className="text-pine">Subjects:</strong> {request.subjects.join(', ')}</p>
                 <details className="mt-3 rounded-md border px-3 py-2">

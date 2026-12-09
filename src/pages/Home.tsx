@@ -131,8 +131,8 @@ function HomeHero() {
         sizes="(max-width: 600px) 57vw, (max-width: 1000px) 54vw, 560px" width="960" height="640" alt="" fetchPriority="high" />
       <div className="catalogue-intro">
         <p className="catalogue-kicker">Pakistan’s CSS &amp; PMS exams</p>
-        <h1 id="css-vista-home-title">Everything you need to prepare. <span>One platform. Completely free.</span></h1>
-        <p>Work through past papers, test yourself with subject MCQs, or study grammar and essay writing with CSS Vista’s mentors.</p>
+        <h1 id="css-vista-home-title">Everything you need to prepare. <span>Free study resources. Expert guidance.</span></h1>
+        <p>Access free past papers, MCQs, grammar and essay study tools. Inquire separately about paid mentor notes and personalised services.</p>
         <div className="catalogue-actions">
           <Link to="#all-css-vista-features">All CSS Vista features <ArrowRight size={16}/></Link>
           <Link to={user ? '/account/dashboard' : '/start-css'}>{user ? 'My study home' : 'Beginner’s guide to CSS'} <ChevronRight size={15}/></Link>

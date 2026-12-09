@@ -185,7 +185,7 @@ export default function TestSeries() {
     markCustomTestSeriesRequestSent(request.id)
     setHistory(getState().customTestSeriesRequests ?? [])
 
-    const feeLine = 'Free — no payment required'
+    const feeLine = 'To be confirmed by mentor'
     const testList = request.schedule
       .map((test) => `${test.number}. ${test.subject} - ${test.date}\n   Syllabus: ${test.syllabus || 'To be finalized'}`)
       .join('\n')
@@ -203,7 +203,7 @@ export default function TestSeries() {
       'Proposed test plan:',
       testList,
       '',
-      'Please confirm availability, final schedule, questions and the free evaluation process.',
+      'Please confirm fees, availability, final schedule, questions and the evaluation process.',
     ].filter(Boolean).join('\n')
 
     window.open(waLink(sadia.whatsapp, whatsappMessage), '_blank', 'noopener,noreferrer')
@@ -434,9 +434,9 @@ export default function TestSeries() {
               </div>
               <div className="space-y-5 p-5">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Access</p>
-                  <p className="mt-1 text-3xl font-bold text-pine">Free</p>
-                  <p className="text-sm text-muted-foreground">Every test count. No payment required.</p>
+                  <p className="text-xs font-bold uppercase tracking-wide text-muted-foreground">Mentor-led test series fee</p>
+                  <p className="mt-1 text-2xl font-bold text-pine">Contact for fee</p>
+                  <p className="text-sm text-muted-foreground">Planning is free. Mentor-led tests and evaluation are paid; confirm the fee before booking.</p>
                 </div>
 
                 <div className="rounded-lg bg-secondary/60 p-3 text-sm">
@@ -476,7 +476,7 @@ export default function TestSeries() {
 
             <div className="rounded-xl border bg-secondary/45 p-4">
               <h3 className="flex items-center gap-2 font-bold text-pine"><Clock3 className="h-4 w-4" /> Your next step</h3>
-              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Save and print your plan for free. If you would like mentor support, request a session and confirm availability before starting.</p>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">Save and print your plan for free. If you would like mentor support, request a session and confirm fees and availability before starting.</p>
             </div>
           </aside>
         </div>
@@ -492,7 +492,7 @@ export default function TestSeries() {
                     <div>
                       <Badge tone={request.status === 'request-sent' ? 'green' : 'gray'}>{request.status === 'request-sent' ? 'Request opened' : 'Draft'}</Badge>
                       <h3 className="mt-2 font-bold text-pine">{request.testCount} tests · {request.subjects.length} subjects</h3>
-                      <p className="mt-1 text-xs text-muted-foreground">Starts {request.startDate} · {request.totalFee === 0 ? 'Free' : request.totalFee === null ? 'Earlier request' : 'Historical total: ' + money(request.totalFee)}</p>
+                      <p className="mt-1 text-xs text-muted-foreground">Starts {request.startDate} · {request.totalFee === 0 ? 'Earlier recorded fee: Rs. 0' : request.totalFee === null ? 'Fee to be confirmed' : 'Historical total: ' + money(request.totalFee)}</p>
                       <button type="button" className="mt-3 inline-flex min-h-11 items-center rounded-md border px-4 text-sm font-semibold text-pine" onClick={() => openSavedPlan(request)}>Use this plan</button>
                     </div>
                     <button type="button" onClick={() => { deleteCustomTestSeriesRequest(request.id); setHistory(getState().customTestSeriesRequests ?? []) }} aria-label="Delete saved test-series plan" className="rounded-md p-2 text-muted-foreground hover:bg-red-50 hover:text-red-700"><Trash2 className="h-4 w-4" /></button>

@@ -25,9 +25,9 @@ export function ConsultationBookingButton({ mentorId, className = '' }: { mentor
       rel="noopener noreferrer"
       data-google-vignette="false"
       className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-emerald-600 px-4 text-center text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700 ${className}`}
-      aria-label={`Book a 1-on-1 CSS consultation with ${mentor.name} on WhatsApp`}
+      aria-label={`Inquire about a 1-on-1 CSS consultation with ${mentor.name} on WhatsApp`}
     >
-      <WhatsAppIcon className="h-5 w-5 shrink-0" aria-hidden="true" /> Book consultation on WhatsApp
+      <WhatsAppIcon className="h-5 w-5 shrink-0" aria-hidden="true" /> Inquire about consultation
     </a>
   )
 }
@@ -52,7 +52,7 @@ export default function ConsultationCard({
         <div className="flex items-start gap-3">
           <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-pine text-white"><Video className="h-5 w-5" aria-hidden="true" /></span>
           <div className="min-w-0 flex-1">
-            <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-amber-700">Free 1-on-1 CSS consultation</p>
+            <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-amber-700">Paid 1-on-1 CSS consultation</p>
             <h2 id={`consultation-${mentorIds.join('-')}-heading`} className="mt-1 font-display text-xl font-bold text-pine sm:text-2xl">{heading}</h2>
             <p className="mt-2 max-w-3xl text-sm leading-6 text-muted-foreground">{description}</p>
           </div>
@@ -75,7 +75,7 @@ export default function ConsultationCard({
                 {!compact && <p className="mt-3 flex-1 text-sm leading-6 text-muted-foreground">{config.summary}</p>}
                 <div className="mt-3 flex flex-wrap gap-1.5 text-[11px] font-semibold text-slate-600">
                   <span className="rounded-full bg-emerald-50 px-2.5 py-1">Live on {consultationSettings.sessionPlatform}</span>
-                  <span className="rounded-full bg-amber-50 px-2.5 py-1">Free consultation</span>
+                  <span className="rounded-full bg-amber-50 px-2.5 py-1">Paid consultation</span>
                   <span className="rounded-full bg-slate-100 px-2.5 py-1">{consultationFeeLabel(config)}</span>
                   {duration && <span className="rounded-full bg-slate-100 px-2.5 py-1">{duration}</span>}
                 </div>

@@ -36,9 +36,9 @@ export interface TestSeriesPrice {
   label: string
 }
 
-/** New learning requests are free. Historical request totals remain untouched. */
+/** The schedule builder is free; mentor-led test series fees are confirmed directly. Historical request totals remain untouched. */
 export function getTestSeriesPrice(testCount: number): TestSeriesPrice {
-  return { unitPrice: 0, totalFee: 0, label: Number.isFinite(testCount) && testCount > 0 ? 'Free for every learner' : 'Choose your tests' }
+  return { unitPrice: null, totalFee: null, label: Number.isFinite(testCount) && testCount > 0 ? 'Contact for fee' : 'Choose your tests' }
 }
 
 function localDateParts(value: string) {

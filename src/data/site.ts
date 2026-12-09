@@ -93,7 +93,7 @@ export const featureAnnouncements: Notification[] = [
   {
     id: 'feature-consultation',
     kind: 'platform',
-    text: 'Request a free 1-on-1 CSS consultation with Sir Ali Hassan or Ms. Sadia Zahoor through CSS VISTA.',
+    text: 'Inquire about a paid 1-on-1 CSS consultation with Sir Ali Hassan or Ms. Sadia Zahoor through CSS VISTA.',
     link: '/consultation',
   },
   {

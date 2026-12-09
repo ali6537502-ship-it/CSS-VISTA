@@ -7,8 +7,8 @@ import { consultationSettings, consultationTopics } from '@/data/consultations'
 const bookingSteps = [
   'Choose Sir Ali Hassan or Ms. Sadia Zahoor.',
   'Open the mentor-specific WhatsApp booking message.',
-  'Ask for available time slots for a free session.',
-  'Confirm a preferred slot with your mentor.',
+  'Ask about the session fee and available time slots.',
+  'Confirm the fee and a preferred slot with your mentor.',
   'Receive Google Meet details after booking confirmation.',
   'Attend the scheduled live consultation.',
 ]
@@ -16,7 +16,7 @@ const bookingSteps = [
 export default function Consultation() {
   return (
     <div>
-      <PageHeader title="1-on-1 CSS Consultation" description="Free, personal preparation guidance with a CSS VISTA mentor, scheduled by prior appointment and conducted live on Google Meet." />
+      <PageHeader title="1-on-1 CSS Consultation" description="Paid, personal preparation guidance with a CSS VISTA mentor, scheduled by prior appointment and conducted live on Google Meet." />
       <MainContent className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:py-10">
         <ConsultationCard showDetailsLink={false} />
 
@@ -42,7 +42,7 @@ export default function Consultation() {
             <div className="flex items-start gap-3"><Clock3 className="mt-0.5 h-5 w-5 shrink-0 text-amber-300" /><div><h3 className="font-bold">Availability</h3><p className="mt-1 text-sm text-emerald-100">Prior appointment only</p></div></div>
             <div className="flex items-start gap-3"><MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-amber-300" /><div><h3 className="font-bold">Booking contact</h3><p className="mt-1 text-sm text-emerald-100">WhatsApp {consultationSettings.bookingNumberDisplay}</p></div></div>
           </div>
-          <p className="mt-4 border-t border-white/15 pt-4 text-xs leading-5 text-emerald-100">Sessions are free and subject to mentor availability. Confirm your slot and Google Meet details directly through CSS VISTA WhatsApp; opening a booking message does not reserve a session.</p>
+          <p className="mt-4 border-t border-white/15 pt-4 text-xs leading-5 text-emerald-100">Sessions are paid and subject to mentor availability. Confirm your fee, slot and Google Meet details directly through CSS VISTA WhatsApp; opening a booking message does not reserve a session.</p>
         </section>
       </MainContent>
     </div>
