@@ -1,0 +1,57 @@
+[
+  {
+    "id": "202fed323ca9b3a722",
+    "answer": "9 planets",
+    "explanation": "In 1992, Pluto still counted as the ninth planet. Its reclassification as a dwarf planet in 2006 changed the present-day count to eight.",
+    "references": [
+      {
+        "label": "Pluto",
+        "url": "https://science.nasa.gov/dwarf-planets/pluto/"
+      }
+    ]
+  },
+  {
+    "id": "2c7d001a35e50bbaf3",
+    "answer": "Gerontology",
+    "explanation": "Gerontology is the scientific study of aging and older people.",
+    "references": [
+      {
+        "label": "Gerontology - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gerontology"
+      }
+    ]
+  },
+  {
+    "id": "df547a1610d6f56612",
+    "answer": "Ornithology",
+    "explanation": "Ornithology is the branch of zoology concerned with birds.",
+    "references": [
+      {
+        "label": "Ornithology - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ornithology"
+      }
+    ]
+  },
+  {
+    "id": "2bc3ee05339aec6de2",
+    "answer": "To maintain the temperature",
+    "explanation": "A thermostat senses temperature and controls a cooling or heating system to maintain a set range.",
+    "references": [
+      {
+        "label": "Thermostat - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Thermostat"
+      }
+    ]
+  },
+  {
+    "id": "b4ac14f9bee79f4192",
+    "answer": "The action of capillary",
+    "explanation": "Capillary action draws liquid into the narrow spaces among the paper fibers.",
+    "references": [
+      {
+        "label": "Capillary action - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capillary_action"
+      }
+    ]
+  }
+]

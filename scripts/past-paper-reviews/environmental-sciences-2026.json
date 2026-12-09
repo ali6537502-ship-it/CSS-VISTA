@@ -1,0 +1,200 @@
+[
+  {
+    "id": "1846fc49ff27417fe5",
+    "answer": "Absorption and re-emission of infrared radiation by the atmosphere",
+    "explanation": "Greenhouse gases absorb some of the heat radiated by the surface and emit it again, warming the lower atmosphere.",
+    "references": [
+      {
+        "label": "What is the greenhouse effect? - NASA Science",
+        "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+      }
+    ]
+  },
+  {
+    "id": "e375144f61d7358ff5",
+    "answer": "Excess amount of SO2 and NO2",
+    "explanation": "Sulfur dioxide and nitrogen oxides react in the atmosphere to form acids that reach the surface in precipitation.",
+    "references": [
+      {
+        "label": "What is Acid Rain? | US EPA",
+        "url": "https://www.epa.gov/acidrain/what-acid-rain"
+      }
+    ]
+  },
+  {
+    "id": "4bc29f4376f3334441",
+    "answer": "None of these",
+    "explanation": "ISO 14040 and ISO 14044 describe the framework and requirements for life-cycle assessment. Neither appears among the named standards.",
+    "references": [
+      {
+        "label": "Life-cycle assessment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Life-cycle_assessment"
+      }
+    ]
+  },
+  {
+    "id": "1f358093d7618c0f50",
+    "answer": "LEED",
+    "explanation": "LEED is a green-building rating system used to assess buildings against sustainability criteria.",
+    "references": [
+      {
+        "label": "LEED rating system | U.S. Green Building Council",
+        "url": "https://www.usgbc.org/leed"
+      }
+    ]
+  },
+  {
+    "id": "e22d27b8b0f2c00a8d",
+    "answer": "Intense, localized convective storms",
+    "explanation": "Cloudbursts are intense, localized downpours associated with strong convection.",
+    "references": [
+      {
+        "label": "Cloudburst - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cloudburst"
+      }
+    ]
+  },
+  {
+    "id": "72bd42804d4ca90174",
+    "answer": "Urban runoff and wastewater effluents",
+    "explanation": "Runoff and wastewater carry plastic particles and synthetic fibres from urban areas into rivers.",
+    "references": [
+      {
+        "label": "Microplastics - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microplastics"
+      }
+    ]
+  },
+  {
+    "id": "3110e870db0baeaaee",
+    "answer": "Provide scientific assessments",
+    "explanation": "The IPCC assesses published scientific work on climate change to inform decision-makers.",
+    "references": [
+      {
+        "label": "Intergovernmental Panel on Climate Change - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change"
+      }
+    ]
+  },
+  {
+    "id": "650c16bef4595d377e",
+    "answer": "Lowering water table and restoring aeration",
+    "explanation": "Subsurface drainage removes excess water and lowers the water table, allowing air to return to the root zone.",
+    "references": [
+      {
+        "label": "CHAPTER 6 - DRAINAGE",
+        "url": "https://www.fao.org/4/r4082e/r4082e07.htm"
+      }
+    ]
+  },
+  {
+    "id": "387ae75dcb9a0e681a",
+    "answer": "Fair distribution of climate responsibilities",
+    "explanation": "Climate justice addresses how responsibilities for climate change and its effects are distributed across people and countries.",
+    "references": [
+      {
+        "label": "Climate justice - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Climate_justice"
+      }
+    ]
+  },
+  {
+    "id": "0ff159772ddc063ece",
+    "answer": "Imputed value of non-market goods or services",
+    "explanation": "A shadow price assigns a value to a resource or impact when an appropriate market price is unavailable.",
+    "references": [
+      {
+        "label": "Shadow price - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shadow_price"
+      }
+    ]
+  },
+  {
+    "id": "37f502148485f2e7c0",
+    "answer": "GHG emissions reduction",
+    "explanation": "The Kyoto Protocol established greenhouse-gas emission reduction commitments for industrialized countries.",
+    "references": [
+      {
+        "label": "Kyoto Protocol - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kyoto_Protocol"
+      }
+    ]
+  },
+  {
+    "id": "57fc57ae401399f486",
+    "answer": "CO₂ increase",
+    "explanation": "Clearing forests releases stored carbon and reduces the amount that trees can absorb.",
+    "references": [
+      {
+        "label": "Causes and Effects of Climate Change | United Nations",
+        "url": "https://www.un.org/en/climatechange/science/causes-effects-climate-change"
+      }
+    ]
+  },
+  {
+    "id": "bb4f8ac6de0d868c01",
+    "answer": "Flexible, learning-based strategies",
+    "explanation": "Adaptive management uses the results of monitoring to revise management decisions over time.",
+    "references": [
+      {
+        "label": "Adaptive management - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adaptive_management"
+      }
+    ]
+  },
+  {
+    "id": "d1878ff4100c51631f",
+    "answer": "None of these",
+    "explanation": "Ending hunger and achieving food security belong to SDG 2. The printed alternatives name Goals 14, 7 and 3.",
+    "references": [
+      {
+        "label": "Goal 2 | Department of Economic and Social Affairs",
+        "url": "https://sdgs.un.org/goals/goal2"
+      }
+    ]
+  },
+  {
+    "id": "2860c5e4e47dcaa2f1",
+    "answer": "Scientific assessments",
+    "explanation": "Producing assessments of climate science, impacts and responses is the IPCC’s principal function.",
+    "references": [
+      {
+        "label": "Intergovernmental Panel on Climate Change - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change"
+      }
+    ]
+  },
+  {
+    "id": "179e271e7982f30933",
+    "answer": "Heat trapping ability of a gas",
+    "explanation": "Global warming potential compares how much energy a gas traps with the effect of the same mass of carbon dioxide over a specified time.",
+    "references": [
+      {
+        "label": "Understanding Global Warming Potentials | US EPA",
+        "url": "https://www.epa.gov/ghgemissions/understanding-global-warming-potentials"
+      }
+    ]
+  },
+  {
+    "id": "5f4eb1f7756df56496",
+    "answer": "Flood-resistant crops",
+    "explanation": "Crop varieties suited to changed growing conditions are an agricultural adaptation. Flood resistance addresses the risk of crop damage from inundation.",
+    "references": [
+      {
+        "label": "Climate change adaptation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Climate_change_adaptation"
+      }
+    ]
+  },
+  {
+    "id": "a43ac8026574bfc678",
+    "answer": "Emission permits",
+    "explanation": "In an emissions trading system, regulated entities can trade allowances that cover a specified amount of emissions.",
+    "references": [
+      {
+        "label": "Carbon emission trading - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Carbon_emission_trading"
+      }
+    ]
+  }
+]

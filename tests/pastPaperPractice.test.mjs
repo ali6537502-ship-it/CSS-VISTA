@@ -96,3 +96,31 @@ test('the 1983 vocabulary section includes the fourth archived option for item v
   assert.equal(item.choices[item.key.choice], 'provisional')
   assert.ok(item.review.references.some(r => r.url.includes('english-css-paper-1983')))
 })
+
+test('the 1989 vocabulary section keeps its three printed choices and direction', () => {
+  const item = pack('english-precis-and-composition')['1989-vocabulary'].questions.find(q => q.number === 'i')
+  assert.deepEqual(item.choices, ['Witty retort', 'Petty lie', 'Personal weakness.'])
+  assert.equal(item.choices[item.key.choice], 'Personal weakness.')
+  assert.match(item.instruction, /nearest in meaning/)
+})
+
+test('Everyday Science preserves the lettered items and year-specific answers', () => {
+  const papers = pack('general-science-and-ability')
+  const early = papers['1981-everyday-science']
+  const item = early.questions.find(q => q.number === 'f')
+  assert.deepEqual(item.choices, ['Convex', 'Concave', 'Cylindrical'])
+  assert.equal(item.choices[item.key.choice], 'Concave')
+  assert.equal(item.instruction, 'Fill in the blanks:')
+  assert.deepEqual(early.extracts.map(e => e.url), ['https://vshyne.org/everyday-science-css-paper-1981/'])
+  const planets = papers['1992-everyday-science'].questions.find(q => q.number === 'a')
+  assert.match(planets.review.explanation, /1992.*Pluto.*2006/)
+})
+
+test('the separate Agriculture and Forestry papers retain their original sources', () => {
+  const papers = pack('agriculture-and-forestry')
+  for (const subject of ['agriculture', 'forestry']) {
+    const {extracts, questions} = papers['2004-' + subject]
+    assert.deepEqual(extracts.map(e => e.url), ['https://vshyne.org/' + subject + '-css-paper-2004/'])
+    assert.ok(questions.every(q => q.review.publisher))
+  }
+})

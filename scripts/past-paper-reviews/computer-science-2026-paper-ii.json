@@ -1,0 +1,167 @@
+[
+  {
+    "id": "75ad5acc95e0d74464",
+    "answer": "Can’t accessible outside class but through public methods of that class.",
+    "explanation": "Private members cannot be named directly by ordinary external code. Public member functions can provide controlled access.",
+    "references": [
+      {
+        "label": "Access specifiers - cppreference.com",
+        "url": "https://en.cppreference.com/w/cpp/language/access.html"
+      }
+    ]
+  },
+  {
+    "id": "9ec94528682ed0c5f3",
+    "answer": "Color distortions due to channel imbalance",
+    "explanation": "Equalizing the red, green and blue channels separately changes their relative intensities and can distort colors.",
+    "references": [
+      {
+        "label": "Histogram equalization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Histogram_equalization"
+      }
+    ]
+  },
+  {
+    "id": "3f4d2cfb91f0c4d7f5",
+    "answer": "To execute multiple instructions simultaneously",
+    "explanation": "A pipeline overlaps different stages of multiple instructions, increasing instruction throughput.",
+    "references": [
+      {
+        "label": "5.6 Processor Architectures - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/5-6-processor-architectures"
+      }
+    ]
+  },
+  {
+    "id": "b5d154af83592801b3",
+    "answer": "Phase modulation",
+    "explanation": "A spatial translation multiplies the Fourier transform by a phase factor. It preserves the magnitude spectrum.",
+    "references": [
+      {
+        "label": "Fourier transform - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fourier_transform#Translation"
+      }
+    ]
+  },
+  {
+    "id": "effe3857001f4e303d",
+    "answer": "Remove thin protrusions",
+    "explanation": "Morphological opening erodes and then dilates with the same structuring element. Thin protrusions can disappear.",
+    "references": [
+      {
+        "label": "Opening (morphology) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Opening_(morphology)"
+      }
+    ]
+  },
+  {
+    "id": "235da55f0f677cc492",
+    "answer": "Localize edges by combining smoothing and second-order derivatives",
+    "explanation": "The Laplacian of Gaussian smooths an image before applying a second-derivative operator to help locate edges.",
+    "references": [
+      {
+        "label": "Spatial Filters - Laplacian/Laplacian of Gaussian",
+        "url": "https://homepages.inf.ed.ac.uk/rbf/HIPR2/log.htm"
+      }
+    ]
+  },
+  {
+    "id": "8500b92241fa8362e5",
+    "answer": "How data are structured in the data base",
+    "explanation": "Data definition language declares database structures, including tables and their constraints.",
+    "references": [
+      {
+        "label": "PostgreSQL: Documentation: 19: Chapter 5. Data Definition",
+        "url": "https://www.postgresql.org/docs/current/ddl.html"
+      }
+    ]
+  },
+  {
+    "id": "4dcb7c6fb31362d72f",
+    "answer": "48",
+    "explanation": "DES selects 48 bits from the key schedule for each round subkey.",
+    "references": [
+      {
+        "label": "NIST · FIPS 46-3",
+        "url": "https://csrc.nist.gov/files/pubs/fips/46-3/final/docs/fips46-3.pdf"
+      }
+    ]
+  },
+  {
+    "id": "4e309265565075d40a",
+    "answer": "Shared",
+    "explanation": "Symmetric cryptography uses secret key material shared by the communicating parties.",
+    "references": [
+      {
+        "label": "symmetric key - Glossary | CSRC",
+        "url": "https://csrc.nist.gov/glossary/term/symmetric_key"
+      }
+    ]
+  },
+  {
+    "id": "7ccfb24789f4a1d5e8",
+    "answer": "Enhanced isolation and autonomous deployment pipelines",
+    "explanation": "Micro frontends can give teams ownership of separately deployable parts of an interface.",
+    "references": [
+      {
+        "label": "Micro Frontends",
+        "url": "https://martinfowler.com/articles/micro-frontends.html"
+      }
+    ]
+  },
+  {
+    "id": "3ea00c7c542a9dfab3",
+    "answer": "Operates over QUIC to avoid head-of-line blocking",
+    "explanation": "HTTP/3 uses QUIC streams. Packet loss on one stream need not block delivery on other streams as it can with HTTP/2 over a single TCP connection.",
+    "references": [
+      {
+        "label": "RFC 9114: HTTP/3",
+        "url": "https://www.rfc-editor.org/rfc/rfc9114.html"
+      }
+    ]
+  },
+  {
+    "id": "01b37ae4d176d6584f",
+    "answer": "Enables near-native execution speed in browsers",
+    "explanation": "WebAssembly provides a compact execution format designed for efficient, near-native-speed computation in browsers.",
+    "references": [
+      {
+        "label": "WebAssembly | MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/WebAssembly"
+      }
+    ]
+  },
+  {
+    "id": "f1a15260a5fb282ea0",
+    "answer": "Every computer is capable of playing the role of client, server or both at the same time",
+    "explanation": "Peers can both request resources and supply resources to other participants.",
+    "references": [
+      {
+        "label": "11.1 Modern Web Applications Architectures - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/11-1-modern-web-applications-architectures"
+      }
+    ]
+  },
+  {
+    "id": "8dfcf0d76a402f4c1c",
+    "answer": "Memory Manager",
+    "explanation": "The operating system’s memory manager handles the allocation and management of memory, including decisions when physical memory is constrained.",
+    "references": [
+      {
+        "label": "Memory management (operating systems) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Memory_management_(operating_systems)"
+      }
+    ]
+  },
+  {
+    "id": "9b4096e4bfe20fc561",
+    "answer": "Access Control",
+    "explanation": "Access controls specify which users or processes may perform operations such as reading or writing a file.",
+    "references": [
+      {
+        "label": "6.6 Reliability and Security - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/6-6-reliability-and-security"
+      }
+    ]
+  }
+]

@@ -1,0 +1,178 @@
+[
+  {
+    "id": "5b17338211d320e6a8",
+    "answer": "9",
+    "explanation": "Each heterozygous locus has three possible offspring genotypes after self-pollination. Two independently assorting loci therefore give nine genotype combinations.",
+    "references": [
+      {
+        "label": "12.3 Laws of Inheritance - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance"
+      }
+    ]
+  },
+  {
+    "id": "7df2e5ee163db3885c",
+    "answer": "40%",
+    "explanation": "In double-stranded DNA, adenine pairs with thymine. Their proportions are equal, so 40 percent adenine corresponds to 40 percent thymine.",
+    "references": [
+      {
+        "label": "14.2 DNA Structure and Sequencing - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing"
+      }
+    ]
+  },
+  {
+    "id": "96511104611ec70cde",
+    "answer": "60 S and 40 S",
+    "explanation": "A eukaryotic cytoplasmic 80S ribosome is made up of one 60S large subunit and one 40S small subunit.",
+    "references": [
+      {
+        "label": "Eukaryotic ribosome - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Eukaryotic_ribosome"
+      }
+    ]
+  },
+  {
+    "id": "47524141ece5641caa",
+    "answer": "Bryophytes",
+    "explanation": "The conspicuous, independent generation of a bryophyte is its haploid gametophyte. The sporophyte develops on it.",
+    "references": [
+      {
+        "label": "25.3 Bryophytes - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"
+      }
+    ]
+  },
+  {
+    "id": "1e73a775e589838e91",
+    "answer": "Triploid chromosome number",
+    "explanation": "In the usual flowering-plant life cycle, one sperm nucleus fuses with two polar nuclei to produce triploid endosperm.",
+    "references": [
+      {
+        "label": "32.2 Pollination and Fertilization - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
+  },
+  {
+    "id": "6af84035a49a23fcb4",
+    "answer": "Angiosperms",
+    "explanation": "In flowering plants, one sperm fertilizes the egg and another fuses with the central cell to initiate endosperm development.",
+    "references": [
+      {
+        "label": "32.2 Pollination and Fertilization - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"
+      }
+    ]
+  },
+  {
+    "id": "04d1eadffd84435123",
+    "answer": "Ethylene",
+    "explanation": "Ethylene is the gaseous plant hormone that promotes fruit ripening.",
+    "references": [
+      {
+        "label": "30.6 Plant Sensory Systems and Responses - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
+      }
+    ]
+  },
+  {
+    "id": "04b2288e2bfbc5993f",
+    "answer": "64",
+    "explanation": "Each of the three positions in a codon has four possible bases, giving 4 × 4 × 4, or 64 possible triplets.",
+    "references": [
+      {
+        "label": "15.1 The Genetic Code - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code"
+      }
+    ]
+  },
+  {
+    "id": "df16c041ecdf0f2ad5",
+    "answer": "Abscisic Acid",
+    "explanation": "Abscisic acid helps maintain seed dormancy and promotes dormancy in buds under adverse conditions.",
+    "references": [
+      {
+        "label": "30.6 Plant Sensory Systems and Responses - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"
+      }
+    ]
+  },
+  {
+    "id": "d83423033eac0bad38",
+    "answer": "Beans",
+    "explanation": "Beans are legumes. Symbiotic bacteria in their root nodules fix atmospheric nitrogen for the plant.",
+    "references": [
+      {
+        "label": "31.3 Nutritional Adaptations of Plants - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants"
+      }
+    ]
+  },
+  {
+    "id": "789f468011727b0cad",
+    "answer": "Maize",
+    "explanation": "Wind carries pollen from the tassels of maize to the silks, commonly pollinating neighboring plants.",
+    "references": [
+      {
+        "label": "Maize - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maize"
+      }
+    ]
+  },
+  {
+    "id": "0d78c72c243abc05ae",
+    "answer": "Angiosperms",
+    "explanation": "In flowering plants, companion cells support the sieve-tube elements of the phloem.",
+    "references": [
+      {
+        "label": "Phloem - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Companion_cell"
+      }
+    ]
+  },
+  {
+    "id": "4a5a8807615b239526",
+    "answer": "Brown Algae",
+    "explanation": "Almost all brown algae live in marine habitats. Kelp and rockweed are familiar examples.",
+    "references": [
+      {
+        "label": "Brown algae - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brown_algae"
+      }
+    ]
+  },
+  {
+    "id": "049823da5107bbeb3d",
+    "answer": "Spiral band shape",
+    "explanation": "Spirogyra takes its name from the spiral, ribbon-like chloroplasts inside its cells.",
+    "references": [
+      {
+        "label": "Spirogyra - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spirogyra"
+      }
+    ]
+  },
+  {
+    "id": "56c5f70d3a3f9905cf",
+    "answer": "Methionine",
+    "explanation": "The initiator transfer RNA in the eukaryotic cytoplasm brings methionine to the start codon.",
+    "references": [
+      {
+        "label": "15.5 Ribosomes and Protein Synthesis - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis"
+      }
+    ]
+  },
+  {
+    "id": "f6072d21e79ca524a8",
+    "answer": "Basidomycetes",
+    "explanation": "Basidiomycetes are called club fungi after their characteristic spore-bearing structures, the basidia.",
+    "references": [
+      {
+        "label": "24.2 Classifications of Fungi - Biology 2e | OpenStax",
+        "url": "https://openstax.org/books/biology-2e/pages/24-2-classifications-of-fungi"
+      }
+    ]
+  }
+]

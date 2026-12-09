@@ -1,0 +1,178 @@
+[
+  {
+    "id": "137ae514bcdeb25f06",
+    "answer": "Solid State Drive (SDD)",
+    "explanation": "Solid-state drives access stored data electronically, avoiding the mechanical seek time of a hard disk or an optical drive. The paper prints the abbreviation SDD.",
+    "references": [
+      {
+        "label": "Solid-state drive - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Solid-state_drive"
+      }
+    ]
+  },
+  {
+    "id": "aaba946bbc063cb8d4",
+    "answer": "Plagiarism",
+    "explanation": "Presenting someone else’s software or ideas as one’s own is plagiarism and is an ethical issue.",
+    "references": [
+      {
+        "label": "Plagiarism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Plagiarism"
+      }
+    ]
+  },
+  {
+    "id": "0a1c790a5fadaeed61",
+    "answer": "Polymorphism",
+    "explanation": "Polymorphism allows a common method interface to have different implementations for different object types.",
+    "references": [
+      {
+        "label": "7.3 Alternative Programming Models - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/7-3-alternative-programming-models"
+      }
+    ]
+  },
+  {
+    "id": "4d88ba0acfa7735691",
+    "answer": "To enable polymorphism",
+    "explanation": "A virtual call through a base-class pointer or reference can dispatch to the derived implementation.",
+    "references": [
+      {
+        "label": "virtual function specifier - cppreference.com",
+        "url": "https://en.cppreference.com/w/cpp/language/virtual.html"
+      }
+    ]
+  },
+  {
+    "id": "b499859a9a06bc58f2",
+    "answer": "Templates",
+    "explanation": "A class template defines a family of classes parameterized by types, allowing methods to operate with different types.",
+    "references": [
+      {
+        "label": "Templates - cppreference.com",
+        "url": "https://en.cppreference.com/w/cpp/language/templates.html"
+      }
+    ]
+  },
+  {
+    "id": "9d1ed113fe3d77a502",
+    "answer": "<<",
+    "explanation": "C++ streams use the left-shift operator for insertion. User-defined types can overload that operation.",
+    "references": [
+      {
+        "label": "Operator overloading - cppreference.com",
+        "url": "https://en.cppreference.com/w/cpp/language/operators.html"
+      }
+    ]
+  },
+  {
+    "id": "ebf7be4595b753ae7d",
+    "answer": "Pre-defined containers and algorithms",
+    "explanation": "The standard library supplies reusable containers such as vectors and maps, alongside algorithms for processing their elements.",
+    "references": [
+      {
+        "label": "Containers library - cppreference.com",
+        "url": "https://en.cppreference.com/w/cpp/container.html"
+      }
+    ]
+  },
+  {
+    "id": "74d3ad05f2ff1bfc47",
+    "answer": "Time and space complexity",
+    "explanation": "Time complexity describes how running time grows with input size. Space complexity describes the memory requirement.",
+    "references": [
+      {
+        "label": "3.3 Formal Properties of Algorithms - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/3-3-formal-properties-of-algorithms"
+      }
+    ]
+  },
+  {
+    "id": "0dc91f40235163f2fd",
+    "answer": "Chaining",
+    "explanation": "Chaining keeps entries associated with the same hash location together, allowing several keys to share a bucket.",
+    "references": [
+      {
+        "label": "chaining",
+        "url": "https://www.nist.gov/dads/HTML/chaining.html"
+      }
+    ]
+  },
+  {
+    "id": "5545293fe2546892a4",
+    "answer": "Base case",
+    "explanation": "A recursive process needs a terminating case and recursive calls that make progress toward it.",
+    "references": [
+      {
+        "label": "recursion",
+        "url": "https://www.nist.gov/dads/HTML/recursion.html"
+      }
+    ]
+  },
+  {
+    "id": "ba0efe535615fbde63",
+    "answer": "Iterative development and customer feedback",
+    "explanation": "Agile principles call for frequent delivery and ongoing collaboration with customers.",
+    "references": [
+      {
+        "label": "Principles behind the Agile Manifesto",
+        "url": "https://agilemanifesto.org/principles.html"
+      }
+    ]
+  },
+  {
+    "id": "05fdb8167cfdedb622",
+    "answer": "Lexical Analysis",
+    "explanation": "Lexical analysis groups the characters in the input into tokens for the parser.",
+    "references": [
+      {
+        "label": "7.4 Programming Language Implementation - Introduction to Computer Science | OpenStax",
+        "url": "https://openstax.org/books/introduction-computer-science/pages/7-4-programming-language-implementation"
+      }
+    ]
+  },
+  {
+    "id": "8c32f45ac60a12aa66",
+    "answer": "Predictive parsing with less complexity",
+    "explanation": "An LL(1) predictive parser uses one lookahead token and a parsing table to select a production.",
+    "references": [
+      {
+        "label": "Top-down (LL) parsing",
+        "url": "https://www.cs.cornell.edu/courses/cs4120/2022sp/notes/topdown/"
+      }
+    ]
+  },
+  {
+    "id": "700092bbdb086c0b94",
+    "answer": "Regular expressions",
+    "explanation": "Lexical rules commonly express token patterns as regular expressions. A scanner matches the input against those patterns.",
+    "references": [
+      {
+        "label": "Automating Lexical Analysis",
+        "url": "https://www.cs.cornell.edu/courses/cs4120/2022sp/notes/leximpl/"
+      }
+    ]
+  },
+  {
+    "id": "96bcc1f8634c738057",
+    "answer": "Review scope and priorities with team",
+    "explanation": "During a sprint, the team and product owner may clarify and renegotiate scope while preserving the sprint goal.",
+    "references": [
+      {
+        "label": "Scrum Guide | Scrum Guides",
+        "url": "https://scrumguides.org/scrum-guide.html"
+      }
+    ]
+  },
+  {
+    "id": "62906a5aecb9f99165",
+    "answer": "Security breaches or compliance issues",
+    "explanation": "A vulnerable dependency can compromise an application. Maintaining an inventory and updating components helps manage this risk.",
+    "references": [
+      {
+        "label": "A06 Vulnerable and Outdated Components - OWASP Top 10:2021",
+        "url": "https://owasp.org/Top10/2021/A06_2021-Vulnerable_and_Outdated_Components/"
+      }
+    ]
+  }
+]

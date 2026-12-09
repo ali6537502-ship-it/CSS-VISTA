@@ -1,0 +1,57 @@
+[
+  {
+    "id": "4e814b5d7c889027c2",
+    "answer": "Plasmodium",
+    "explanation": "Plasmodium is the parasite that causes malaria. Mosquitoes transmit it.",
+    "references": [
+      {
+        "label": "Malaria",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/malaria"
+      }
+    ]
+  },
+  {
+    "id": "87033a224366782e51",
+    "answer": "Tuberculosis",
+    "explanation": "BCG vaccination protects young children against severe forms of tuberculosis.",
+    "references": [
+      {
+        "label": "Tuberculosis – Technical work",
+        "url": "https://www.who.int/teams/global-tuberculosis-programme/vaccines"
+      }
+    ]
+  },
+  {
+    "id": "b5ad2755b8aa45f2ee",
+    "answer": "Smallpox",
+    "explanation": "The World Health Assembly declared smallpox eradicated in 1980, the year before this exam.",
+    "references": [
+      {
+        "label": "Smallpox",
+        "url": "https://www.who.int/health-topics/smallpox"
+      }
+    ]
+  },
+  {
+    "id": "1a46e48876411e2ac5",
+    "answer": "Concave",
+    "explanation": "Nearsightedness blurs distant objects. A diverging, concave lens corrects the focus.",
+    "references": [
+      {
+        "label": "26.2 Vision Correction - College Physics 2e | OpenStax",
+        "url": "https://openstax.org/books/college-physics-2e/pages/26-2-vision-correction"
+      }
+    ]
+  },
+  {
+    "id": "10a07b76d9a5375f06",
+    "answer": "Copper",
+    "explanation": "Copper is a standard conductor used in electrical wiring.",
+    "references": [
+      {
+        "label": "Electrical wiring - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Electrical_wiring"
+      }
+    ]
+  }
+]
