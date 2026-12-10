@@ -21,7 +21,7 @@ try {
   await p.getByRole('heading', { name: 'CSS Notes by Sir Ali Hassan Sargana', exact: true }).waitFor()
   const notes = p.locator('details').filter({has: p.locator('a[href^="/notes/view/"]')}).first()
   const toggle = notes.locator('summary')
-  assert.match(await toggle.innerText(), /Read available notes/)
+  assert.match(await toggle.innerText(), /Read complimentary samples/)
   if (!await notes.evaluate(el => el.open)) await toggle.click()
   await p.locator('a[href^="/notes/view/"]').first().waitFor({ state: 'visible' })
   assert.ok(await p.locator('a[href^="/notes/view/"]').count(), 'Remaining note samples still load')

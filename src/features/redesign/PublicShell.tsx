@@ -167,7 +167,7 @@ export default function PublicShell({ children }: { children: ReactNode }) {
           {publicNavigation.map(group => <NavigationGroup key={group.title} group={group} mobile onNavigate={() => setMenuPath(null)}/>)}
           <Link className="vista-drawer-account" to={accountPath} onClick={() => setMenuPath(null)}>My learning account<ArrowRight size={16}/></Link>
         </nav>}
-        <p className="vista-muted">All learning is free.</p>
+        <p className="vista-muted">Free study resources. Paid mentor services are available.</p>
       </dialog>
       {search && <SiteSearch close={closeSearch}/>}
       {location.pathname.replace(/\/+$/, '') !== '/grammar-course' && <DeferredVistaShortcut/>}
