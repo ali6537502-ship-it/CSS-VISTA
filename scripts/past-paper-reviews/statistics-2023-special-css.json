@@ -1,0 +1,134 @@
+[
+  {
+    "id": "0c67dd7206973cf136",
+    "answer": "Pictures",
+    "explanation": "A pictogram uses pictures or pictorial symbols to convey information.",
+    "references": [
+      {
+        "label": "Pictogram - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pictogram"
+      }
+    ]
+  },
+  {
+    "id": "98631d1c01d1b0799a",
+    "answer": "Large values",
+    "explanation": "For positive observations the harmonic mean averages reciprocals. Small values therefore influence it more strongly than equally sized increases among large values.",
+    "references": [
+      {
+        "label": "Harmonic mean - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Harmonic_mean"
+      }
+    ]
+  },
+  {
+    "id": "736c40eb5f2944c671",
+    "answer": "Mean",
+    "explanation": "The arithmetic mean minimizes the sum of squared deviations from a common value.",
+    "references": [
+      {
+        "label": "Arithmetic mean - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arithmetic_mean"
+      }
+    ]
+  },
+  {
+    "id": "feca6dc22bfcc2d7ba",
+    "answer": "Zero",
+    "explanation": "Mutually exclusive events have an empty intersection. Its probability is zero.",
+    "references": [
+      {
+        "label": "3.1 Terminology - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+      }
+    ]
+  },
+  {
+    "id": "96de2d3668d5b26b11",
+    "answer": "An estimator",
+    "explanation": "An estimator is a function of sample observations used to estimate an unknown parameter.",
+    "references": [
+      {
+        "label": "Estimator - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Estimator"
+      }
+    ]
+  },
+  {
+    "id": "7ccaddf875f9757c99",
+    "answer": "None of these",
+    "explanation": "Finite-sample maximum likelihood estimators need not be unbiased, efficient or sufficient. Additional assumptions are needed for their commonly cited asymptotic properties.",
+    "references": [
+      {
+        "label": "Maximum likelihood estimation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maximum_likelihood_estimation"
+      }
+    ]
+  },
+  {
+    "id": "d5c7faa4ce35017db5",
+    "answer": "Explanatory variable",
+    "explanation": "The variable used to explain variation in the response is called the explanatory variable.",
+    "references": [
+      {
+        "label": "Dependent and independent variables - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dependent_and_independent_variables"
+      }
+    ]
+  },
+  {
+    "id": "e8bb3313e27e34e950",
+    "answer": "0 to 1",
+    "explanation": "The multiple correlation coefficient R is nonnegative and cannot exceed 1.",
+    "references": [
+      {
+        "label": "Coefficient of multiple correlation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Coefficient_of_multiple_correlation"
+      }
+    ]
+  },
+  {
+    "id": "cd1e0aa9a540a8c385",
+    "answer": "Serial correlation",
+    "explanation": "Autocorrelation, also called serial correlation, measures association between values of a series separated by a lag.",
+    "references": [
+      {
+        "label": "Autocorrelation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Autocorrelation"
+      }
+    ]
+  },
+  {
+    "id": "6eae928e21f71e19ec",
+    "answer": "Neonatal death",
+    "explanation": "A death during the first 28 days of life is classified as a neonatal death.",
+    "references": [
+      {
+        "label": "Newborn mortality",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/newborn-mortality"
+      }
+    ]
+  },
+  {
+    "id": "e3ce233a6ac61dbfd6",
+    "answer": "Homogeneity within blocks",
+    "explanation": "Blocking groups similar experimental units together. Local control seeks homogeneity within each block.",
+    "references": [
+      {
+        "label": "5.3.3.2. Randomized block designs",
+        "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm"
+      }
+    ]
+  },
+  {
+    "id": "b70d7a40f3dace1d62",
+    "answer": "Always equal",
+    "explanation": "In a Latin square of order n, n treatments appear once in each of the n rows and once in each of the n columns.",
+    "references": [
+      {
+        "label": "5.3.3.2.1. Latin square and related designs",
+        "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri3321.htm"
+      }
+    ]
+  }
+]

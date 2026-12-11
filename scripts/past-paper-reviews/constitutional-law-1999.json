@@ -1,0 +1,90 @@
+[
+  {
+    "id": "92dc6ae94c7be23a1f",
+    "answer": "1776",
+    "explanation": "The Continental Congress adopted the Declaration of Independence on 4 July 1776.",
+    "references": [
+      {
+        "label": "The Declaration of Independence | National Archives",
+        "url": "https://www.archives.gov/founding-docs/declaration"
+      }
+    ]
+  },
+  {
+    "id": "ed30e18e182240fd73",
+    "answer": "none",
+    "explanation": "By the 1999 examination, no US president had been convicted and removed from office by the Senate after impeachment.",
+    "references": [
+      {
+        "label": "U.S. Senate: About Impeachment | Impeachment Cases",
+        "url": "https://www.senate.gov/about/powers-procedures/impeachment/impeachment-list.htm"
+      }
+    ]
+  },
+  {
+    "id": "60d6e8f2b8c620031a",
+    "answer": "one",
+    "explanation": "Franklin D. Roosevelt was the only US president to serve more than eight years.",
+    "references": [
+      {
+        "label": "Twenty-second Amendment to the United States Constitution - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Twenty-second_Amendment_to_the_United_States_Constitution"
+      }
+    ]
+  },
+  {
+    "id": "833bce26ecc2d7dafa",
+    "answer": "Fifth Republic",
+    "explanation": "The French Constitution adopted in 1958 established the Fifth Republic.",
+    "references": [
+      {
+        "label": "French Fifth Republic - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/French_Fifth_Republic"
+      }
+    ]
+  },
+  {
+    "id": "7d11a1695c07b0dd84",
+    "answer": "1991",
+    "explanation": "The Soviet Union dissolved in December 1991.",
+    "references": [
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations - Office of the Historian",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      }
+    ]
+  },
+  {
+    "id": "e479d1d45325bef4c7",
+    "answer": "Last President",
+    "explanation": "Mikhail Gorbachev was the last president of the Soviet Union.",
+    "references": [
+      {
+        "label": "Mikhail Gorbachev - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+      }
+    ]
+  },
+  {
+    "id": "f9f69adc63ecd9cc61",
+    "answer": "Five years",
+    "explanation": "The Indian president’s normal term of office is five years.",
+    "references": [
+      {
+        "label": "President of India - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/President_of_India"
+      }
+    ]
+  },
+  {
+    "id": "e45eec043be28d7fc9",
+    "answer": "13th in order",
+    "explanation": "India’s 1999 general election chose the members of the thirteenth Lok Sabha.",
+    "references": [
+      {
+        "label": "13th Lok Sabha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/13th_Lok_Sabha"
+      }
+    ]
+  }
+]

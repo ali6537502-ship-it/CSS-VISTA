@@ -1,0 +1,167 @@
+[
+  {
+    "id": "0f64f59b8e352a9523",
+    "answer": "Internal consistency",
+    "explanation": "A split-half check compares results from two parts of the same test to assess internal consistency.",
+    "references": [
+      {
+        "label": "Internal consistency - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Internal_consistency"
+      }
+    ]
+  },
+  {
+    "id": "1c4f8cc2958243bfff",
+    "answer": "Wilhelm Wundt",
+    "explanation": "Wilhelm Wundt established the experimental psychology laboratory at Leipzig in 1879.",
+    "references": [
+      {
+        "label": "1.2 History of Psychology - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/1-2-history-of-psychology"
+      }
+    ]
+  },
+  {
+    "id": "0909ba85de961aba5a",
+    "answer": "Axon",
+    "explanation": "Myelin wraps around axons and helps nerve signals travel faster.",
+    "references": [
+      {
+        "label": "3.2 Cells of the Nervous System - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/3-2-cells-of-the-nervous-system"
+      }
+    ]
+  },
+  {
+    "id": "fdaa399830bf552af2",
+    "answer": "Retinal disparity",
+    "explanation": "Retinal disparity is the difference between the images reaching the two eyes. The brain uses it as a binocular depth cue.",
+    "references": [
+      {
+        "label": "5.3 Vision - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/5-3-vision"
+      }
+    ]
+  },
+  {
+    "id": "e8c06131adff7cc95d",
+    "answer": "Adrenal",
+    "explanation": "One adrenal gland sits above each kidney.",
+    "references": [
+      {
+        "label": "3.5 The Endocrine System - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/3-5-the-endocrine-system"
+      }
+    ]
+  },
+  {
+    "id": "75de158ac64c449798",
+    "answer": "Cerebellum",
+    "explanation": "The cerebellum contributes to balance and coordination. Impairment can make walking in a straight line difficult.",
+    "references": [
+      {
+        "label": "3.4 The Brain and Spinal Cord - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/3-4-the-brain-and-spinal-cord"
+      }
+    ]
+  },
+  {
+    "id": "681fc1715a7e070062",
+    "answer": "Develop a basic sense of trust",
+    "explanation": "Erikson’s first psychosocial stage is trust versus mistrust, in which infants develop trust through reliable care.",
+    "references": [
+      {
+        "label": "9.2 Lifespan Theories - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories"
+      }
+    ]
+  },
+  {
+    "id": "eabab9cd862633ed3e",
+    "answer": "Formal operational",
+    "explanation": "In Piaget’s theory, formal operational thinking emerges in adolescence and permits abstract reasoning.",
+    "references": [
+      {
+        "label": "9.2 Lifespan Theories - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories"
+      }
+    ]
+  },
+  {
+    "id": "6a3f4e741ee3fc5df7",
+    "answer": "-0.98",
+    "explanation": "Strength depends on the absolute value of a valid correlation coefficient. Of the valid choices, 0.98 exceeds 0.90 in magnitude. A correlation of 1.20 is impossible.",
+    "references": [
+      {
+        "label": "2.3 Analyzing Findings - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings"
+      }
+    ]
+  },
+  {
+    "id": "6bd46b0c10cb76a68d",
+    "answer": "Cure",
+    "explanation": "The Health Belief Model includes perceived threats, benefits and barriers. Cure is not a component of the model.",
+    "references": [
+      {
+        "label": "Health belief model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Health_belief_model"
+      }
+    ]
+  },
+  {
+    "id": "0f6f560a9468cf1b02",
+    "answer": "Hallucinations",
+    "explanation": "Hearing a voice without a corresponding external sound is an auditory hallucination.",
+    "references": [
+      {
+        "label": "15.8 Schizophrenia - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/15-8-schizophrenia"
+      }
+    ]
+  },
+  {
+    "id": "d26c710be19b35056a",
+    "answer": "Alternatives",
+    "explanation": "Groupthink suppresses consideration of alternatives as members strive to preserve agreement.",
+    "references": [
+      {
+        "label": "12.4 Conformity, Compliance, and Obedience - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+      }
+    ]
+  },
+  {
+    "id": "2f4db2d66d0c5045e4",
+    "answer": "External validity",
+    "explanation": "External validity is the extent to which a study’s findings generalize beyond the particular participants or setting.",
+    "references": [
+      {
+        "label": "External validity - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/External_validity"
+      }
+    ]
+  },
+  {
+    "id": "c37432c7a4cbe801ae",
+    "answer": "Motivation",
+    "explanation": "Motivation activates and helps sustain goal-directed behavior.",
+    "references": [
+      {
+        "label": "10.1 Motivation - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/10-1-motivation"
+      }
+    ]
+  },
+  {
+    "id": "0a7d15466504d56945",
+    "answer": "Personality and psychological disorders",
+    "explanation": "The Minnesota Multiphasic Personality Inventory assesses personality characteristics and symptoms of psychological disorders.",
+    "references": [
+      {
+        "label": "11.9 Personality Assessment - Psychology 2e | OpenStax",
+        "url": "https://openstax.org/books/psychology-2e/pages/11-9-personality-assessment"
+      }
+    ]
+  }
+]

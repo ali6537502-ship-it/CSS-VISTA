@@ -1,0 +1,35 @@
+[
+  {
+    "id": "add95c1b5535908d9b",
+    "answer": "Equilibrium",
+    "explanation": "Zero net force is the condition for translational equilibrium. The body's center of mass has no acceleration.",
+    "references": [
+      {
+        "label": "9.1 The First Condition for Equilibrium - College Physics 2e | OpenStax",
+        "url": "https://openstax.org/books/college-physics-2e/pages/9-1-the-first-condition-for-equilibrium"
+      }
+    ]
+  },
+  {
+    "id": "80b1a29c99e8675ba4",
+    "answer": "X Rays",
+    "explanation": "Gamma rays and X-rays are both forms of electromagnetic radiation.",
+    "references": [
+      {
+        "label": "The Electromagnetic Spectrum Video Series & Companion Book - NASA Science",
+        "url": "https://science.nasa.gov/ems/"
+      }
+    ]
+  },
+  {
+    "id": "88bd4b2a34a9220dbf",
+    "answer": "Dispersion",
+    "explanation": "Dispersion separates light into its component colors because the refractive index depends on wavelength.",
+    "references": [
+      {
+        "label": "25.5 Dispersion: The Rainbow and Prisms - College Physics 2e | OpenStax",
+        "url": "https://openstax.org/books/college-physics-2e/pages/25-5-dispersion-the-rainbow-and-prisms"
+      }
+    ]
+  }
+]

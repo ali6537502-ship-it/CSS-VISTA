@@ -1,0 +1,179 @@
+[
+  {
+    "id": "1ed9f0b984be99edf7",
+    "answer": "Rs.350 would show up on the income statement as a sale.",
+    "explanation": "The sale earns revenue when it occurs under accrual accounting. The income statement records Rs.350 and the balance sheet records a receivable.",
+    "references": [
+      {
+        "label": "Revenue recognition - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Revenue_recognition"
+      }
+    ]
+  },
+  {
+    "id": "cd4256154f3d85c5fc",
+    "answer": "Paying for refurbishment as part of upgrading a building",
+    "explanation": "Upgrading a building improves a long-lived asset. The qualifying improvement forms part of its capital cost.",
+    "references": [
+      {
+        "label": "Capital expenditure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Capital_expenditure"
+      },
+      {
+        "label": "IFRS - IAS 16 Property, Plant and Equipment",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      }
+    ]
+  },
+  {
+    "id": "3a8df6b1900e276f65",
+    "answer": "Assets and capital",
+    "explanation": "The contributed car increases business assets and increases the owner's capital by the same amount.",
+    "references": [
+      {
+        "label": "Accounting equation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Accounting_equation"
+      }
+    ]
+  },
+  {
+    "id": "b1bdeb56bb721e0f6f",
+    "answer": "Different figures have been entered for the debit and credit entries",
+    "explanation": "Unequal debit and credit amounts make the trial balance disagree. The other errors can leave equal totals.",
+    "references": [
+      {
+        "label": "Trial balance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trial_balance"
+      }
+    ]
+  },
+  {
+    "id": "cf7c5b96d16f4246ce",
+    "answer": "liquidity",
+    "explanation": "Working capital measures the current resources available after meeting current liabilities, an indicator of liquidity.",
+    "references": [
+      {
+        "label": "Working capital - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Working_capital"
+      }
+    ]
+  },
+  {
+    "id": "2c2c2e52b12714b4c2",
+    "answer": "Matching principle",
+    "explanation": "The matching principle charges the related expenses in the period in which the revenue is earned.",
+    "references": [
+      {
+        "label": "Matching principle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Matching_principle"
+      }
+    ]
+  },
+  {
+    "id": "6e0a6467d2cf43796b",
+    "answer": "Balance Sheet",
+    "explanation": "The balance sheet presents assets, liabilities and equity at a reporting date.",
+    "references": [
+      {
+        "label": "Accounting equation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Accounting_equation"
+      }
+    ]
+  },
+  {
+    "id": "7dc94260e0cb113b2e",
+    "answer": "392000",
+    "explanation": "Installed cost is Rs.2,000,000. Deducting Rs.40,000 residual value and dividing by five gives Rs.392,000 in each full year.",
+    "references": [
+      {
+        "label": "Depreciation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Depreciation"
+      },
+      {
+        "label": "IFRS - IAS 16 Property, Plant and Equipment",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      }
+    ]
+  },
+  {
+    "id": "862ea12fd685ba5b44",
+    "answer": "Provision",
+    "explanation": "The allowance for expected uncollectible debts is also called a provision for doubtful debts.",
+    "references": [
+      {
+        "label": "Bad debt - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bad_debt"
+      }
+    ]
+  },
+  {
+    "id": "92179d7c58bcf50ea4",
+    "answer": "Asset",
+    "explanation": "The employee owes the advance back to the business. The business therefore holds a receivable.",
+    "references": [
+      {
+        "label": "Loan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Loan"
+      }
+    ]
+  },
+  {
+    "id": "d4f1c71b4a930a05b5",
+    "answer": "Rs.28000",
+    "explanation": "Opening stock plus purchases less closing stock equals materials consumed. Purchases equal Rs.26,500 + Rs.4,500 − Rs.3,000.",
+    "references": [
+      {
+        "label": "Cost of goods sold - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cost_of_goods_sold"
+      }
+    ]
+  },
+  {
+    "id": "b4283b371a0acf5ecb",
+    "answer": "Rs.97,100",
+    "explanation": "Reverse the Rs.18,000 expense and charge one year's depreciation of Rs.4,500. Corrected profit is Rs.83,600 + Rs.18,000 − Rs.4,500 = Rs.97,100.",
+    "references": [
+      {
+        "label": "Depreciation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Depreciation"
+      },
+      {
+        "label": "IFRS - IAS 16 Property, Plant and Equipment",
+        "url": "https://www.ifrs.org/issued-standards/list-of-standards/ias-16-property-plant-and-equipment/"
+      }
+    ]
+  },
+  {
+    "id": "57b97579acee64ac7b",
+    "answer": "Rs.22,000",
+    "explanation": "After writing off Rs.37,000, receivables are Rs.480,000. The closing allowance is Rs.24,000. Expense equals Rs.37,000 + Rs.24,000 − Rs.39,000 = Rs.22,000.",
+    "references": [
+      {
+        "label": "Bad debt - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bad_debt"
+      }
+    ]
+  },
+  {
+    "id": "bdac2cc6aeec4470c2",
+    "answer": "50.",
+    "explanation": "The cash conversion cycle equals 60 inventory days plus 30 collection days less 40 payable days, or 50 days.",
+    "references": [
+      {
+        "label": "Cash conversion cycle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cash_conversion_cycle"
+      }
+    ]
+  },
+  {
+    "id": "53a271dde103e83ab4",
+    "answer": "Rs.1,500",
+    "explanation": "Quick assets are Rs.5,000 less Rs.2,000 inventory. Dividing those Rs.3,000 by the quick ratio of 2 gives Rs.1,500 current liabilities.",
+    "references": [
+      {
+        "label": "Quick ratio - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quick_ratio"
+      }
+    ]
+  }
+]

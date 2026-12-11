@@ -1,0 +1,57 @@
+[
+  {
+    "id": "597068f4a5a20a31eb",
+    "answer": "Neutron",
+    "explanation": "A neutron has zero electric charge. Protons and electrons carry positive and negative charge, respectively.",
+    "references": [
+      {
+        "label": "2.3 Atomic Structure and Symbolism - Chemistry 2e | OpenStax",
+        "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+      }
+    ]
+  },
+  {
+    "id": "90d593e5322ca248cc",
+    "answer": "Ultraviolet light",
+    "explanation": "Ultraviolet radiation from sunlight can cause sunburn and tanning.",
+    "references": [
+      {
+        "label": "Ultraviolet radiation",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/ultraviolet-radiation"
+      }
+    ]
+  },
+  {
+    "id": "cf2243ccfc0bcc8c28",
+    "answer": "Silver",
+    "explanation": "At ordinary temperatures, pure silver has the highest electrical conductivity of the listed metals.",
+    "references": [
+      {
+        "label": "Silver - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Silver"
+      }
+    ]
+  },
+  {
+    "id": "a5f2e4c65851832bfa",
+    "answer": "Rabies",
+    "explanation": "Hydrophobia is a characteristic symptom of the furious form of rabies.",
+    "references": [
+      {
+        "label": "Rabies",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+      }
+    ]
+  },
+  {
+    "id": "cb12999c1b85eac55f",
+    "answer": "Bone-marrow",
+    "explanation": "In healthy adults, blood cells form from stem cells in the red bone marrow.",
+    "references": [
+      {
+        "label": "Bone marrow - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bone_marrow"
+      }
+    ]
+  }
+]

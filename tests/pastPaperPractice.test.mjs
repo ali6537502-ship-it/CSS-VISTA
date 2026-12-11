@@ -96,3 +96,59 @@ test('the 1983 vocabulary section includes the fourth archived option for item v
   assert.equal(item.choices[item.key.choice], 'provisional')
   assert.ok(item.review.references.some(r => r.url.includes('english-css-paper-1983')))
 })
+
+test('the 1989 vocabulary section keeps its three printed choices and direction', () => {
+  const item = pack('english-precis-and-composition')['1989-vocabulary'].questions.find(q => q.number === 'i')
+  assert.deepEqual(item.choices, ['Witty retort', 'Petty lie', 'Personal weakness.'])
+  assert.equal(item.choices[item.key.choice], 'Personal weakness.')
+  assert.match(item.instruction, /nearest in meaning/)
+})
+
+test('Everyday Science preserves the lettered items and year-specific answers', () => {
+  const papers = pack('general-science-and-ability')
+  const early = papers['1981-everyday-science']
+  const item = early.questions.find(q => q.number === 'f')
+  assert.deepEqual(item.choices, ['Convex', 'Concave', 'Cylindrical'])
+  assert.equal(item.choices[item.key.choice], 'Concave')
+  assert.equal(item.instruction, 'Fill in the blanks:')
+  assert.deepEqual(early.extracts.map(e => e.url), ['https://vshyne.org/everyday-science-css-paper-1981/'])
+  const planets = papers['1992-everyday-science'].questions.find(q => q.number === 'a')
+  assert.match(planets.review.explanation, /1992.*Pluto.*2006/)
+})
+
+test('the separate Agriculture and Forestry papers retain their original sources', () => {
+  const papers = pack('agriculture-and-forestry')
+  for (const subject of ['agriculture', 'forestry']) {
+    const {extracts, questions} = papers['2004-' + subject]
+    assert.deepEqual(extracts.map(e => e.url), ['https://vshyne.org/' + subject + '-css-paper-2004/'])
+    assert.ok(questions.every(q => q.review.publisher))
+  }
+})
+
+test('the 2026 Statistics scan preserves mathematical choices and excludes ambiguous items', () => {
+  const section = pack('statistics')['2026']
+  const item = number => section.questions.find(q => q.number === number)
+  assert.deepEqual(item('6').choices, ['((n+1)(2n+1))/6', '(n(n+1)(2n+1))/6', '(2n+1)/3', '(2n+1)/6'])
+  assert.equal(item('6').key.choice, 2)
+  assert.match(item('9').stem, /D⁻¹/)
+  assert.match(item('10').stem, /e⁻²ˣ/)
+  assert.deepEqual(item('15').choices, ['No solution', 'Infinite solution', 'Unique solution', 'All of these'])
+  for (const n of ['5', '14', '19']) assert.equal(item(n), undefined)
+})
+
+test('regional papers preserve the exam numbering independently of the publisher', () => {
+  for (const [subject, number, publisherNumber] of [['pashto','19','11'], ['balochi','19','8'], ['sindhi','20','10']]) {
+    const section = pack(subject)['2026']
+    const q = section.questions.find(item => item.number === number)
+    assert.match(q.stem, /[\u0600-\u06ff]/u)
+    assert.equal(q.review.references[0].label, 'CSSPrep · Q' + publisherNumber)
+    assert.equal(section.extracts.find(e => e.id === q.extract).source, 'FPSC')
+  }
+})
+
+test('embedded alternatives in the 1988 paper are preserved verbatim', () => {
+  const item = pack('islamic-history-and-culture')['1988-paper-ii'].questions.find(q => q.number === 'a')
+  assert.ok(item.stem.includes(item.choices.join('/')))
+  assert.equal(item.choices[item.key.choice], 'Damascus')
+  assert.match(item.instruction, /write the correct answer/)
+})

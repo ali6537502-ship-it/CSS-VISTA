@@ -1,0 +1,200 @@
+[
+  {
+    "id": "ff973632bfc6eb3f7c",
+    "answer": "Physical evidence and cues",
+    "explanation": "Physical surroundings, equipment and other tangible cues help customers judge a service whose quality is otherwise hard to inspect before purchase.",
+    "references": [
+      {
+        "label": "11.3 The Gap Model of Service Quality - Principles of Marketing | OpenStax",
+        "url": "https://openstax.org/books/principles-marketing/pages/11-3-the-gap-model-of-service-quality"
+      }
+    ]
+  },
+  {
+    "id": "68c0f1a12ec1c4b446",
+    "answer": "Online prices undercut retailers",
+    "explanation": "Discounting through a direct channel can put the producer in competition with retailers selling the same product.",
+    "references": [
+      {
+        "label": "17.4 Managing the Distribution Channel - Principles of Marketing | OpenStax",
+        "url": "https://openstax.org/books/principles-marketing/pages/17-4-managing-the-distribution-channel"
+      }
+    ]
+  },
+  {
+    "id": "0dbe89ec46ff1b7932",
+    "answer": "None of these",
+    "explanation": "Integrated marketing communications coordinates messages across channels. Each of the named alternatives leaves out that coordination.",
+    "references": [
+      {
+        "label": "13.3 Integrated Marketing Communications - Principles of Marketing | OpenStax",
+        "url": "https://openstax.org/books/principles-marketing/pages/13-3-integrated-marketing-communications"
+      }
+    ]
+  },
+  {
+    "id": "e644c48095cf68dee9",
+    "answer": "Reject the project",
+    "explanation": "Under the NPV decision rule, a negative NPV indicates that the project reduces value at the chosen discount rate. Conflicting IRR signals can arise with nonconventional cash flows.",
+    "references": [
+      {
+        "label": "16.2 Net Present Value (NPV) Method - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/16-2-net-present-value-npv-method"
+      }
+    ]
+  },
+  {
+    "id": "f77fe73ad6300e9e32",
+    "answer": "Its maturity",
+    "explanation": "A zero-coupon bond makes a single payment at maturity. Its Macaulay duration therefore equals the time to maturity.",
+    "references": [
+      {
+        "label": "Duration (finance) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Macaulay_duration"
+      }
+    ]
+  },
+  {
+    "id": "ef4c4f765495685798",
+    "answer": "Maximize firm value",
+    "explanation": "Financial managers evaluate decisions by their contribution to the value of the firm.",
+    "references": [
+      {
+        "label": "1.1 What Is Finance? - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/1-1-what-is-finance"
+      }
+    ]
+  },
+  {
+    "id": "b00a5e1ef552064abe",
+    "answer": "Beta coefficient",
+    "explanation": "Beta measures how an asset’s return moves with the market and is the CAPM measure of systematic risk.",
+    "references": [
+      {
+        "label": "15.3 The Capital Asset Pricing Model (CAPM) - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/15-3-the-capital-asset-pricing-model-capm"
+      }
+    ]
+  },
+  {
+    "id": "754fe396e453fc7248",
+    "answer": "Sustainable growth rate falls",
+    "explanation": "A higher payout leaves a smaller share of earnings for reinvestment. Holding profitability and financing policy constant reduces sustainable growth.",
+    "references": [
+      {
+        "label": "Sustainable growth rate - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sustainable_growth_rate"
+      }
+    ]
+  },
+  {
+    "id": "9a65fc519ede95634c",
+    "answer": "Time value and cash flows after cutoff",
+    "explanation": "Simple payback counts the time until the initial outlay is recovered. It omits discounting and ignores cash flows after recovery.",
+    "references": [
+      {
+        "label": "16.1 Payback Period Method - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/16-1-payback-period-method"
+      }
+    ]
+  },
+  {
+    "id": "2eee756b9a90016b30",
+    "answer": "Internal rate of return",
+    "explanation": "The internal rate of return is the discount rate at which a project’s net present value equals zero.",
+    "references": [
+      {
+        "label": "16.3 Internal Rate of Return (IRR) Method - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/16-3-internal-rate-of-return-irr-method"
+      }
+    ]
+  },
+  {
+    "id": "eecc77bd17f88f81c5",
+    "answer": "None of these",
+    "explanation": "Mechanistic organizations rely on hierarchy, formal rules and centralized authority. The listed descriptions characterize more organic structures.",
+    "references": [
+      {
+        "label": "4.3 Organizational Designs and Structures - Principles of Management | OpenStax",
+        "url": "https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures"
+      }
+    ]
+  },
+  {
+    "id": "6f3e8de63e33f1ee35",
+    "answer": "Agents",
+    "explanation": "In the shareholder–manager agency relationship, managers act as agents for the owners.",
+    "references": [
+      {
+        "label": "2.4 Agency Issues: Shareholders and Corporate Boards - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/2-4-agency-issues-shareholders-and-corporate-boards"
+      }
+    ]
+  },
+  {
+    "id": "9a51162945e4f0ce02",
+    "answer": "Lowers WACC",
+    "explanation": "In the Modigliani–Miller model with corporate taxes, interest deductibility creates a tax shield. Under that model additional debt lowers WACC.",
+    "references": [
+      {
+        "label": "Modigliani–Miller theorem - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem"
+      }
+    ]
+  },
+  {
+    "id": "6a73c48e82c5bb6af5",
+    "answer": "Current assets minus current liabilities",
+    "explanation": "Net working capital is current assets less current liabilities.",
+    "references": [
+      {
+        "label": "19.1 What Is Working Capital? - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/19-1-what-is-working-capital"
+      }
+    ]
+  },
+  {
+    "id": "96014e212b37e0051b",
+    "answer": "None of these",
+    "explanation": "Weighting equity and after-tax debt costs gives 0.60 × 12% + 0.40 × 6% × (1 − 0.25) = 9%. The first three choices omit 9%.",
+    "references": [
+      {
+        "label": "17.1 The Concept of Capital Structure - Principles of Finance | OpenStax",
+        "url": "https://openstax.org/books/principles-finance/pages/17-1-the-concept-of-capital-structure"
+      }
+    ]
+  },
+  {
+    "id": "91139163cbbd3c5547",
+    "answer": "Transformational",
+    "explanation": "Transformational leaders articulate a vision and motivate followers to change.",
+    "references": [
+      {
+        "label": "13.8 Transformational, Visionary, and Charismatic Leadership - Principles of Management | OpenStax",
+        "url": "https://openstax.org/books/principles-management/pages/13-8-transformational-visionary-and-charismatic-leadership"
+      }
+    ]
+  },
+  {
+    "id": "6703e06fb28d811533",
+    "answer": "People",
+    "explanation": "The original four Ps are product, price, place and promotion. People is an additional element in the expanded services mix.",
+    "references": [
+      {
+        "label": "1.2 The Marketing Mix and the 4Ps of Marketing - Principles of Marketing | OpenStax",
+        "url": "https://openstax.org/books/principles-marketing/pages/1-2-the-marketing-mix-and-the-4ps-of-marketing"
+      }
+    ]
+  },
+  {
+    "id": "bba54db9a74cdcab7e",
+    "answer": "Price skimming",
+    "explanation": "Price skimming sets a high initial price before reducing it as the product reaches later customer segments.",
+    "references": [
+      {
+        "label": "12.4 Pricing Strategies for New Products - Principles of Marketing | OpenStax",
+        "url": "https://openstax.org/books/principles-marketing/pages/12-4-pricing-strategies-for-new-products"
+      }
+    ]
+  }
+]

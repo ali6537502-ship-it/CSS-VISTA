@@ -1,0 +1,35 @@
+[
+  {
+    "id": "9fc0d0e5dfdb13ac76",
+    "answer": "Orwell",
+    "explanation": "George Orwell wrote Nineteen Eighty-Four, first published in 1949.",
+    "references": [
+      {
+        "label": "Nineteen Eighty-Four | The Orwell Foundation",
+        "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/books-by-orwell/nineteen-eighty-four/"
+      }
+    ]
+  },
+  {
+    "id": "af66756660480662b2",
+    "answer": "Hassan Askari",
+    "explanation": "Hasan Askari Rizvi is the author of The Military and Politics in Pakistan, named in the question.",
+    "references": [
+      {
+        "label": "Hasan Askari Rizvi - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hasan_Askari_Rizvi"
+      }
+    ]
+  },
+  {
+    "id": "586e066135f39b5fa7",
+    "answer": "Political party",
+    "explanation": "Sinn Féin is an Irish political party.",
+    "references": [
+      {
+        "label": "Sinn Féin - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sinn_F%C3%A9in"
+      }
+    ]
+  }
+]

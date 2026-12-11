@@ -1,0 +1,189 @@
+[
+  {
+    "id": "6b7fc1150e8ac50706",
+    "answer": "Lowers marginal utility, but may raise total utility",
+    "explanation": "Diminishing marginal utility means each extra unit yields a smaller increment. Total utility still rises while that increment is positive.",
+    "references": [
+      {
+        "label": "6.1 Consumption Choices - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices"
+      }
+    ]
+  },
+  {
+    "id": "0d0b8bb220e99f727f",
+    "answer": "Determine the number of utils that can be derived from consuming all goods.",
+    "explanation": "Cardinal utility assigns numerical magnitudes to satisfaction, allowing it to be expressed in units called utils.",
+    "references": [
+      {
+        "label": "Cardinal utility - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardinal_utility"
+      }
+    ]
+  },
+  {
+    "id": "1c9c7211bde64ea0c8",
+    "answer": "Inferior",
+    "explanation": "An income elasticity below zero means demand falls as income rises, which defines an inferior good.",
+    "references": [
+      {
+        "label": "5.4 Elasticity in Areas Other Than Price - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/5-4-elasticity-in-areas-other-than-price"
+      }
+    ]
+  },
+  {
+    "id": "bf365f8e03a9dc68ba",
+    "answer": "Should continue producing",
+    "explanation": "At a price of $15, the firm covers its $12 average variable cost and contributes $3 per unit toward fixed costs. Continuing production can therefore reduce its short-run loss.",
+    "references": [
+      {
+        "label": "8.2 How Perfectly Competitive Firms Make Output Decisions - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions"
+      }
+    ]
+  },
+  {
+    "id": "08718edcd9eb60b8f9",
+    "answer": "There are externalities",
+    "explanation": "The model assumes numerous buyers and sellers, identical products, and free entry and exit. Externalities are a separate market issue.",
+    "references": [
+      {
+        "label": "8.1 Perfect Competition and Why It Matters - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters"
+      }
+    ]
+  },
+  {
+    "id": "05124a5f15df1515df",
+    "answer": "All of these",
+    "explanation": "Charging different groups different prices requires identifiable segments with different demand elasticities and barriers to resale between them.",
+    "references": [
+      {
+        "label": "Price discrimination - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Price_discrimination"
+      }
+    ]
+  },
+  {
+    "id": "d1caa7ee7375f8efa9",
+    "answer": "Th sole buyer of some type of input",
+    "explanation": "A monopsonist is the sole buyer in a market. An employer that is the only buyer of a particular input fits the definition.",
+    "references": [
+      {
+        "label": "Monopsony - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Monopsony"
+      }
+    ]
+  },
+  {
+    "id": "02882b3f8ac14f8624",
+    "answer": "A decrease in oil prices",
+    "explanation": "Lower oil prices reduce an input cost, allowing firms to supply more output at each price level.",
+    "references": [
+      {
+        "label": "24.3 Shifts in Aggregate Supply - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/24-3-shifts-in-aggregate-supply"
+      }
+    ]
+  },
+  {
+    "id": "aa456ed19e1aac581c",
+    "answer": "Payment with no goods exchanged",
+    "explanation": "A transfer is a payment made without receiving currently produced goods or services in return.",
+    "references": [
+      {
+        "label": "Personal current transfer receipts | U.S. Bureau of Economic Analysis (BEA)",
+        "url": "https://www.bea.gov/help/glossary/personal-current-transfer-receipts"
+      }
+    ]
+  },
+  {
+    "id": "54482f7e5f95c36251",
+    "answer": "Net exports are negative",
+    "explanation": "A trade deficit means imports exceed exports, so exports minus imports is negative.",
+    "references": [
+      {
+        "label": "23.1 Measuring Trade Balances - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/23-1-measuring-trade-balances"
+      }
+    ]
+  },
+  {
+    "id": "20c9aca93b82fefaab",
+    "answer": "The classical monetary neutrality effect",
+    "explanation": "The wealth, interest-rate and foreign-price or exchange-rate effects help explain the downward slope of aggregate demand. Classical monetary neutrality concerns the long-run effect of money on real variables.",
+    "references": [
+      {
+        "label": "24.2 Building a Model of Aggregate Demand and Aggregate Supply - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/24-2-building-a-model-of-aggregate-demand-and-aggregate-supply"
+      }
+    ]
+  },
+  {
+    "id": "6bf030d7b938c9594f",
+    "answer": "Rising prices and falling outputs",
+    "explanation": "An adverse supply shock can raise prices while reducing real output. That combination is called stagflation.",
+    "references": [
+      {
+        "label": "24.3 Shifts in Aggregate Supply - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/24-3-shifts-in-aggregate-supply"
+      }
+    ]
+  },
+  {
+    "id": "33a1c49864be426f71",
+    "answer": "IS curve left",
+    "explanation": "Higher taxes reduce disposable income and consumption. At each interest rate the goods market then clears at a lower level of income, shifting IS left.",
+    "references": [
+      {
+        "label": "IS–LM model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IS%E2%80%93LM_model"
+      }
+    ]
+  },
+  {
+    "id": "13be9e2837646db635",
+    "answer": "The money supply increases",
+    "explanation": "At a given price level, a larger money supply lowers the interest rate that clears the money market for each level of income. This shifts LM down.",
+    "references": [
+      {
+        "label": "IS–LM model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IS%E2%80%93LM_model"
+      }
+    ]
+  },
+  {
+    "id": "4f939b26479872aac6",
+    "answer": "The percentage of a nation’s imports and exports to its GDP",
+    "explanation": "Trade openness measures a country's combined exports and imports relative to GDP.",
+    "references": [
+      {
+        "label": "Glossary | DataBank",
+        "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NE.TRD.GNFS.ZS"
+      }
+    ]
+  },
+  {
+    "id": "031f7a3480193fd8af",
+    "answer": "Proportional",
+    "explanation": "A tax that takes the same share of income at each income level has a constant average rate and is proportional.",
+    "references": [
+      {
+        "label": "30.2 Taxation - Principles of Economics 3e | OpenStax",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/30-2-taxation"
+      }
+    ]
+  },
+  {
+    "id": "1ad9d9d48b70dc41a0",
+    "answer": "Enlarging people’s choices and capabilities",
+    "explanation": "The human development approach evaluates the capabilities and choices available to people across different aspects of life.",
+    "references": [
+      {
+        "label": "Human development | Human Development Reports",
+        "url": "https://hdr.undp.org/about/human-development"
+      }
+    ]
+  }
+]

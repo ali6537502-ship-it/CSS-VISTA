@@ -16,6 +16,9 @@ FOOTER = re.compile(r'^(?:Page\s+\d|PART\s*[-–]|Time allowed|COMPETITIVE EXAMI
 COMPULSORY = {'English (Precis and Composition)', 'Current Affairs', 'Pakistan Affairs', 'General Science and Ability', 'Islamic Studies', 'Comparative Study of Major Religions'}
 REFERENCE_PAIR = re.compile(r'\b(?:both|either|neither)\s*\([a-e]\)\s*(?:&|and|or|nor)\s*\([a-e]\)', re.I)
 PAGE_END = re.compile(r'(?:\*{3,}|\bpage\s+\d+\s+of\s+\d+|the available original ends|the surviving copy breaks off)', re.I)
+ROMAN_NUMBERS = 'i ii iii iv v vi vii viii ix x xi xii xiii xiv xv xvi xvii xviii xix xx'.split()
+PRINTED_ORDER = {label: i for i, label in enumerate(ROMAN_NUMBERS, 1)}
+PRINTED_ORDER.update({str(i): i for i in range(1, 100)})
 
 
 def slug(value):
@@ -28,8 +31,50 @@ def safe_url(value):
     return value
 
 
+def question(row, number, stem, options):
+    encoded = json.dumps([row['url'], row['sourcepage'], number, stem, options], ensure_ascii=False).encode()
+    ident = hashlib.sha256(encoded).hexdigest()[:18]
+    return {'id': ident, 'number': number, 'stem': stem, 'choices': options, 'extract': row['seq']}
+
+
+def read_inline_choices(row):
+    questions = []
+    for line in row['lines']:
+        label = re.fullmatch(r'\(([a-j]|i{1,3}|iv|v)\) (.+)', line)
+        if not label:
+            raise ValueError(f'Unrecognized printed item: {line}')
+        number, body = label.groups()
+        if row['optionFormat'] == 'parenthesized list':
+            match = re.fullmatch(r'(.+?)\s+\(([^()]*)\)', body)
+            if not match:
+                raise ValueError(f'Incomplete printed choices: {line}')
+            stem, choices = match[1], match[2].split(', ')
+        elif row['optionFormat'] == 'roman choices':
+            parts = re.fullmatch(r'(.+?) \(i\) (.+?) \(ii\) (.+?) \(iii\) (.+)', body)
+            if not parts:
+                raise ValueError(f'Incomplete printed choices: {line}')
+            stem, *choices = parts.groups()
+        elif row['optionFormat'] == 'inline alternatives':
+            printed = row['choicePhrases'][number]
+            if body.count(printed) != 1:
+                raise ValueError(f'Cannot locate printed alternatives: {line}')
+            stem, choices = body, printed.split('/')
+        else:
+            raise ValueError(f'Unrecognized option format: {row["optionFormat"]}')
+        if not 3 <= len(choices) <= 5 or any(not c.strip() for c in choices) or len(set(choices)) != len(choices):
+            raise ValueError(f'Invalid printed choices: {line}')
+        q = question(row, number, stem, choices)
+        if row.get('instruction'):
+            q['instruction'] = row['instruction']
+        questions.append(q)
+    return questions
+
+
 def read_questions(row, context):
+    if row.get('optionFormat') and not row['review']:
+        return read_inline_choices(row), context
     lines = row['lines']
+    context = row.get('instruction', context)
     if row['year'] == 2026 and row['subject'] == 'Comparative Study of Major Religions' and row['source'] == 'FPSC':
         # The printed Urdu translation follows each English question and its four options.
         lines = [line for line in lines if not re.search(r'[\u0600-\u06ff]', line)]
@@ -79,6 +124,8 @@ def read_questions(row, context):
             labels = list(PLAIN_OPTION.finditer(label_text))
         sequence = ''.join(label[1].lower() for label in labels)
         complete_three = sequence == 'abc' and re.fullmatch(r'None of (?:these|the above)[., ]*', body[labels[-1].end():], re.I)
+        if sequence == 'abc' and number in row.get('confirmedThreeChoices', []):
+            complete_three = True
         if not complete_three and sequence not in {'abcd', 'abcde'}:
             continue
         stem = body[:labels[0].start()].strip()
@@ -89,8 +136,7 @@ def read_questions(row, context):
             continue
         if row['subject'].startswith('English (Precis') and not context:
             continue
-        ident = hashlib.sha256(json.dumps([row['url'], row['sourcepage'], number, stem, options], ensure_ascii=False).encode()).hexdigest()[:18]
-        q = {'id': ident, 'number': number, 'stem': stem, 'choices': options, 'extract': row['seq']}
+        q = question(row, number, stem, options)
         if context and row['subject'].startswith('English (Precis'):
             q['instruction'] = context
         questions.append(q)
@@ -144,6 +190,21 @@ def build(rows):
     subjects = defaultdict(lambda: defaultdict(list))
     for row in rows:
         subjects[row['subject']][row['year'], row['name']].append(row)
+    supplements = Path(__file__).with_name('past-paper-transcriptions.json')
+    supplemented = set()
+    for source in json.loads(supplements.read_text(encoding='utf8')):
+        supplemented.add((source['subject'], source['year'], source['name']))
+        group = subjects[source['subject']][source['year'], source['name']]
+        if source.get('replacesPage'):
+            matches = [i for i, row in enumerate(group)
+                       if (row['url'], row['sourcepage']) == (source['url'], source['sourcepage'])]
+            if len(matches) != 1:
+                raise ValueError(f'Expected one original page for {source["url"]} page {source["sourcepage"]}')
+            i = matches[0]
+            group[i] = {**group[i], **source, 'seq': group[i]['seq']}
+            continue
+        seq = max((row['seq'] for row in group), default=0) + 1
+        group.append({**source, 'seq': seq})
     reviews_dir = Path(__file__).parent / 'past-paper-reviews'
     published = json.loads((reviews_dir / 'publisher-keys.json').read_text(encoding='utf8'))
     index = []
@@ -174,10 +235,18 @@ def build(rows):
             questions = [q for q in questions if 'key' in q]
             if not questions:
                 continue
+            if (subject, year, name) in supplemented:
+                if all(q['number'].lower() in PRINTED_ORDER for q in questions):
+                    questions.sort(key=lambda q: PRINTED_ORDER[q['number'].lower()])
             sources = {q['extract'] for q in questions}
             pack[paper_id] = {'questions': questions, 'extracts': [e for e in extracts if e['id'] in sources]}
             entry = {'id': paper_id, 'year': year, 'name': name, 'count': len(questions)}
-            if year == 2026:
+            reported_counts = {row['printedCount'] for row in rows if 'printedCount' in row}
+            if reported_counts:
+                if len(reported_counts) != 1 or len(questions) > min(reported_counts):
+                    raise ValueError(f'Inconsistent printed question count for {subject} {paper_id}')
+                entry['printedCount'] = reported_counts.pop()
+            elif year == 2026:
                 printed = {int(m[1]) for row in rows for line in row['lines']
                            if (m := re.match(r'^(\d{1,2})[.)]\s+', line))}
                 if printed == set(range(1, 21)):

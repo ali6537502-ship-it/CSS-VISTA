@@ -1,0 +1,149 @@
+[
+  {
+    "id": "8da4543a7b48441b85",
+    "answer": "Aggregative facts",
+    "explanation": "Statistics collects and summarizes observations to describe a group or distribution. Aggregative facts is the choice that describes that role.",
+    "references": [
+      {
+        "label": "1.1 Definitions of Statistics, Probability, and Key Terms - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-1-definitions-of-statistics-probability-and-key-terms"
+      }
+    ]
+  },
+  {
+    "id": "db9c9d1b9f8c7e7e15",
+    "answer": "Statistic",
+    "explanation": "A statistic is a numerical summary computed from a sample. The sample mean is one example.",
+    "references": [
+      {
+        "label": "1.1 Definitions of Statistics, Probability, and Key Terms - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-1-definitions-of-statistics-probability-and-key-terms"
+      }
+    ]
+  },
+  {
+    "id": "4a01feb9bc58fa2b92",
+    "answer": "(2n+1)/3",
+    "explanation": "Each value k has weight k, so the weighted mean is the sum of k² divided by the sum of k. Dividing n(n+1)(2n+1)/6 by n(n+1)/2 gives (2n+1)/3.",
+    "references": [
+      {
+        "label": "Weighted arithmetic mean - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean"
+      },
+      {
+        "label": "Square pyramidal number - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Square_pyramidal_number"
+      }
+    ]
+  },
+  {
+    "id": "34fd45e728ad79efaa",
+    "answer": "P(A∪B)",
+    "explanation": "Either event occurring means the outcome belongs to the union A∪B. Simply adding the two individual probabilities would double-count their overlap.",
+    "references": [
+      {
+        "label": "3.1 Terminology - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology"
+      }
+    ]
+  },
+  {
+    "id": "bbfb502d01679f073e",
+    "answer": "1/8",
+    "explanation": "The determinant of D is the product of its diagonal entries, 2 × 4 × 1 = 8. The inverse matrix has determinant 1/8.",
+    "references": [
+      {
+        "label": "Determinant - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Determinant"
+      }
+    ]
+  },
+  {
+    "id": "689c1c3c0ff1f3ca71",
+    "answer": "0.5",
+    "explanation": "The exponent −2x gives rate 2. An exponential random variable with this rate has mean 1/2.",
+    "references": [
+      {
+        "label": "1.3.6.6.7. Exponential Distribution",
+        "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3667.htm"
+      }
+    ]
+  },
+  {
+    "id": "7fe0c0bc1a3a5aa607",
+    "answer": "F-test",
+    "explanation": "A partial F-test compares the full regression model with one that jointly restricts the coefficients under test.",
+    "references": [
+      {
+        "label": "F-test - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/F-test"
+      }
+    ]
+  },
+  {
+    "id": "17f70d65e09f1685b4",
+    "answer": "Chebyshev’s inequality",
+    "explanation": "Chebyshev’s inequality bounds the probability of being at least k standard deviations from the mean by 1/k², given finite variance.",
+    "references": [
+      {
+        "label": "Chebyshev's inequality - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chebyshev%27s_inequality"
+      }
+    ]
+  },
+  {
+    "id": "fed558ce280b58b1fd",
+    "answer": "1.581139",
+    "explanation": "The values 1 through 5 have mean 3. Their squared deviations sum to 10. Dividing by 4 and taking the square root gives 1.581139 to six decimal places.",
+    "references": [
+      {
+        "label": "2.7 Measures of the Spread of the Data - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data"
+      }
+    ]
+  },
+  {
+    "id": "2dac24a90c04a51ca0",
+    "answer": "Unique solution",
+    "explanation": "The third equation gives x₂ = x₁ + 4. Substitution in the second gives x₃ = −5. The first then fixes x₁ = 8, so x₂ = 12. These values satisfy all three equations.",
+    "references": [
+      {
+        "label": "7.2 Systems of Linear Equations: Three Variables - College Algebra 2e | OpenStax",
+        "url": "https://openstax.org/books/college-algebra-2e/pages/7-2-systems-of-linear-equations-three-variables"
+      }
+    ]
+  },
+  {
+    "id": "288f7a6a43c891c875",
+    "answer": "β",
+    "explanation": "The probability of failing to reject a false null hypothesis, a Type II error, is denoted by beta.",
+    "references": [
+      {
+        "label": "9.2 Outcomes and the Type I and Type II Errors - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors"
+      }
+    ]
+  },
+  {
+    "id": "5fc7adf733f260498a",
+    "answer": "82.5",
+    "explanation": "In ascending order the middle pair of the ten scores is 82 and 83. Their average is 82.5.",
+    "references": [
+      {
+        "label": "2.5 Measures of the Center of the Data - Introductory Statistics 2e | OpenStax",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data"
+      }
+    ]
+  },
+  {
+    "id": "256973151e356c81a0",
+    "answer": "11,250",
+    "explanation": "Apply the stated rate to the number of live births. Multiplying 45 by 250,000/1,000 gives 11,250 infant deaths.",
+    "references": [
+      {
+        "label": "Infant mortality - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Infant_mortality"
+      }
+    ]
+  }
+]

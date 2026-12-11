@@ -1,0 +1,149 @@
+[
+  {
+    "id": "3f30d5d3aa64e80166",
+    "answer": "60°",
+    "explanation": "The dot product is 1 and each vector has magnitude √2. Thus cos θ = 1/2 and θ = 60°.",
+    "references": [
+      {
+        "label": "Dot product - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dot_product"
+      }
+    ]
+  },
+  {
+    "id": "982c3af26fe700ac33",
+    "answer": "Always true",
+    "explanation": "For a smooth scalar field, mixed partial derivatives commute and the curl of the gradient vanishes.",
+    "references": [
+      {
+        "label": "Vector calculus identities - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vector_calculus_identities"
+      }
+    ]
+  },
+  {
+    "id": "28945eb6e2469b351d",
+    "answer": "None of these",
+    "explanation": "The field of a uniformly charged infinite plane is independent of the distance to the plane. None of the reciprocal powers listed is constant.",
+    "references": [
+      {
+        "label": "Electric field - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Electric_field"
+      },
+      {
+        "label": "Gauss's law - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Gauss%27s_law"
+      }
+    ]
+  },
+  {
+    "id": "905cbe03f6fe7a956e",
+    "answer": "Silicon dioxide",
+    "explanation": "Quartz is crystalline silicon dioxide.",
+    "references": [
+      {
+        "label": "Quartz - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quartz"
+      }
+    ]
+  },
+  {
+    "id": "253b41eed68a437716",
+    "answer": "Both (B) & (C)",
+    "explanation": "Bohr used classical motion in circular orbits together with quantum restrictions on the allowed states and transitions.",
+    "references": [
+      {
+        "label": "Bohr model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bohr_model"
+      }
+    ]
+  },
+  {
+    "id": "412b41bf558a56d31c",
+    "answer": "Decreases",
+    "explanation": "In the hydrogenic level sequence, energies approach the ionization limit and the spacing between successive levels decreases.",
+    "references": [
+      {
+        "label": "Bohr model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bohr_model"
+      }
+    ]
+  },
+  {
+    "id": "919a85d2f1ef6b929e",
+    "answer": "Planck’s Quantum theory",
+    "explanation": "The Planck relation gives photon energy as its frequency multiplied by Planck's constant.",
+    "references": [
+      {
+        "label": "Planck relation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Planck_relation"
+      }
+    ]
+  },
+  {
+    "id": "999fa0ba7f5dab1c8e",
+    "answer": "It did not account for the stability of the atom",
+    "explanation": "A classical orbiting electron would radiate and lose energy. Rutherford's model could not explain stable atoms.",
+    "references": [
+      {
+        "label": "Bohr model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bohr_model"
+      }
+    ]
+  },
+  {
+    "id": "faf89ab284644a7341",
+    "answer": "1st orbit",
+    "explanation": "Lyman emission lines end at the hydrogen ground state, with principal quantum number 1.",
+    "references": [
+      {
+        "label": "Lyman series - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lyman_series"
+      }
+    ]
+  },
+  {
+    "id": "5e2b9f26a08eeb51e3",
+    "answer": "Linear attenuation coefficient",
+    "explanation": "The linear attenuation coefficient measures fractional attenuation per unit path length, with units such as inverse centimeters.",
+    "references": [
+      {
+        "label": "Attenuation coefficient - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Attenuation_coefficient"
+      }
+    ]
+  },
+  {
+    "id": "5b8b7e038074c7f3fe",
+    "answer": "Become four times",
+    "explanation": "Infinite-well energies scale as the inverse square of the width. Halving the width quadruples the ground-state energy.",
+    "references": [
+      {
+        "label": "Particle in a box - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Particle_in_a_box"
+      }
+    ]
+  },
+  {
+    "id": "c7b303883aadf4b689",
+    "answer": "Neutron → proton + electron + antineutrino",
+    "explanation": "In beta-minus decay a neutron converts to a proton and emits an electron and an electron antineutrino.",
+    "references": [
+      {
+        "label": "Beta decay - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Beta_decay"
+      }
+    ]
+  },
+  {
+    "id": "1b30ee2ad031c91fa7",
+    "answer": "Energy released when the nucleus is formed from nucleons",
+    "explanation": "Total nuclear binding energy is released when separated nucleons form the nucleus. Removing one nucleon instead gives its separation energy.",
+    "references": [
+      {
+        "label": "Nuclear binding energy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nuclear_binding_energy"
+      }
+    ]
+  }
+]
