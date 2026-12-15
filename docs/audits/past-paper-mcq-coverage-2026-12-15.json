@@ -1,0 +1,3877 @@
+{
+  "asOf": "2026-12-15",
+  "scope": "Owner-provided registered written CSS papers; Essay excluded. Combined archives provisionally counted as two paper slots. Subject aliases normalized. Not listed means no corresponding practice pack matched, not proof that the PDF contains an objective section; check the original before importing. Known printed counts are lower bounds, not an estimate of all missing questions.",
+  "summary": {
+    "archiveRecords": 467,
+    "archiveNonEssaySlots": 517,
+    "matched": 104,
+    "unmatched": 413,
+    "knownMissingQuestions": 379,
+    "knownPartialPapers": 56,
+    "practiceQuestions": 4704
+  },
+  "byYear": {
+    "2016": {
+      "archiveSlots": 58,
+      "listed": 1,
+      "notListed": 57
+    },
+    "2017": {
+      "archiveSlots": 58,
+      "listed": 1,
+      "notListed": 57
+    },
+    "2018": {
+      "archiveSlots": 56,
+      "listed": 1,
+      "notListed": 55
+    },
+    "2019": {
+      "archiveSlots": 58,
+      "listed": 0,
+      "notListed": 58
+    },
+    "2021": {
+      "archiveSlots": 58,
+      "listed": 0,
+      "notListed": 58
+    },
+    "2022": {
+      "archiveSlots": 49,
+      "listed": 1,
+      "notListed": 48
+    },
+    "2023": {
+      "archiveSlots": 33,
+      "listed": 0,
+      "notListed": 33
+    },
+    "2024": {
+      "archiveSlots": 43,
+      "listed": 24,
+      "notListed": 19
+    },
+    "2025": {
+      "archiveSlots": 58,
+      "listed": 38,
+      "notListed": 20
+    },
+    "2026": {
+      "archiveSlots": 46,
+      "listed": 38,
+      "notListed": 8
+    }
+  },
+  "unmatchedArchiveSlots": [
+    {
+      "subject": "Applied Mathematics",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-applied-mathematics",
+      "original": "/past-papers/2026/applied-mathematics-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-constitutional-law",
+      "original": "/past-papers/2026/constitutional-law-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-governance-public-policies",
+      "original": "/past-papers/2026/governance-public-policies-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-muslim-law-jurisprudence",
+      "original": "/past-papers/2026/muslim-law-jurisprudence-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-punjabi",
+      "original": "/past-papers/2026/punjabi-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-pure-mathematics",
+      "original": "/past-papers/2026/pure-mathematics-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-town-planning-urban-management",
+      "original": "/past-papers/2026/town-planning-urban-management-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2026,
+      "part": "",
+      "archiveId": "css-2026-urdu-literature",
+      "original": "/past-papers/2026/urdu-literature-2026.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-applied-mathematics",
+      "original": "/past-papers/2025/applied-mathematics-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-arabic",
+      "original": "/past-papers/2025/arabic-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-balochi",
+      "original": "/past-papers/2025/balochi-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-british-history",
+      "original": "/past-papers/2025/british-history-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-business-administration",
+      "original": "/past-papers/2025/business-administration-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-comparative-study-of-major-religions",
+      "original": "/past-papers/2025/comparative-study-of-major-religions-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-governance-public-policies",
+      "original": "/past-papers/2025/governance-and-public-policies-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2025,
+      "part": "Paper I",
+      "archiveId": "css-2025-international-relations",
+      "original": "/past-papers/2025/international-relations-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2025,
+      "part": "Paper II",
+      "archiveId": "css-2025-international-relations",
+      "original": "/past-papers/2025/international-relations-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-islamic-history-culture",
+      "original": "/past-papers/2025/islamic-history-and-culture-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-pashto",
+      "original": "/past-papers/2025/pashto-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-persian",
+      "original": "/past-papers/2025/persian-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2025,
+      "part": "Paper II",
+      "archiveId": "css-2025-political-science",
+      "original": "/past-papers/2025/political-science-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-public-administration",
+      "original": "/past-papers/2025/public-administration-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-punjabi",
+      "original": "/past-papers/2025/punjabi-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-pure-mathematics",
+      "original": "/past-papers/2025/pure-mathematics-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-sindhi",
+      "original": "/past-papers/2025/sindhi-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-sociology",
+      "original": "/past-papers/2025/sociology-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-town-planning-urban-management",
+      "original": "/past-papers/2025/town-planning-and-urban-management-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2025,
+      "part": "",
+      "archiveId": "css-2025-urdu-literature",
+      "original": "/past-papers/2025/urdu-literature-2025.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-arabic",
+      "original": "/past-papers/2024/arabic-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-balochi",
+      "original": "/past-papers/2024/balochi-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2024,
+      "part": "Paper I",
+      "archiveId": "css-2024-chemistry",
+      "original": "/past-papers/2024/chemistry-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-geology",
+      "original": "/past-papers/2024/geology-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-governance-public-policies",
+      "original": "/past-papers/2024/governance-and-public-policies-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2024,
+      "part": "Paper I",
+      "archiveId": "css-2024-international-relations",
+      "original": "/past-papers/2024/international-relations-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2024,
+      "part": "Paper II",
+      "archiveId": "css-2024-international-relations",
+      "original": "/past-papers/2024/international-relations-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-islamic-history-culture",
+      "original": "/past-papers/2024/islamic-history-and-culture-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-islamic-studies",
+      "original": "/past-papers/2024/islamic-studies-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-pashto",
+      "original": "/past-papers/2024/pashto-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-persian",
+      "original": "/past-papers/2024/persian-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2024,
+      "part": "Paper I",
+      "archiveId": "css-2024-physics",
+      "original": "/past-papers/2024/physics-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2024,
+      "part": "Paper I",
+      "archiveId": "css-2024-political-science",
+      "original": "/past-papers/2024/political-science-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2024,
+      "part": "Paper II",
+      "archiveId": "css-2024-political-science",
+      "original": "/past-papers/2024/political-science-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-punjabi",
+      "original": "/past-papers/2024/punjabi-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-pure-mathematics",
+      "original": "/past-papers/2024/pure-mathematics-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-sociology",
+      "original": "/past-papers/2024/sociology-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-statistics",
+      "original": "/past-papers/2024/statistics-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2024,
+      "part": "",
+      "archiveId": "css-2024-town-planning-urban-management",
+      "original": "/past-papers/2024/town-planning-and-urban-management-2024.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-accounting-auditing",
+      "original": "/past-papers/2023/Accountancy-Auditing-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-accounting-auditing",
+      "original": "/past-papers/2023/Accountancy-Auditing-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-comparative-study-of-major-religions",
+      "original": "/past-papers/2023/Comparative-Studies-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-computer-science",
+      "original": "/past-papers/2023/Computer-Science-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-computer-science",
+      "original": "/past-papers/2023/Computer-Science-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-constitutional-law",
+      "original": "/past-papers/2023/constitutional-law-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-criminology",
+      "original": "/past-papers/2023/criminology-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Current Affairs",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-current-affairs",
+      "original": "/past-papers/2023/Current-Affairs-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-economics",
+      "original": "/past-papers/2023/Economics-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-economics",
+      "original": "/past-papers/2023/Economics-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-general-science-ability",
+      "original": "/past-papers/2023/General-Science-Ability-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-governance-public-policies",
+      "original": "/past-papers/2023/governance-public-policies-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-history-of-pakistan-india",
+      "original": "/past-papers/2023/history-pakistan-india-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-history-of-usa",
+      "original": "/past-papers/2023/history-usa-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-international-relations",
+      "original": "/past-papers/2023/International-Relations-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-international-relations",
+      "original": "/past-papers/2023/International-Relations-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-islamic-history-culture",
+      "original": "/past-papers/2023/islamic-history-culture-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-islamic-studies",
+      "original": "/past-papers/2023/Islamic-Studies-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-journalism-mass-communication",
+      "original": "/past-papers/2023/journalism-mass-communication-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-pakistan-affairs",
+      "original": "/past-papers/2023/Pakistan-Affairs-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-pashto",
+      "original": "/past-papers/2023/pashto-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-physics",
+      "original": "/past-papers/2023/physics-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-physics",
+      "original": "/past-papers/2023/physics-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2023,
+      "part": "Paper I",
+      "archiveId": "css-2023-political-science",
+      "original": "/past-papers/2023/Political-Science-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2023,
+      "part": "Paper II",
+      "archiveId": "css-2023-political-science",
+      "original": "/past-papers/2023/Political-Science-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-precis-composition",
+      "original": "/past-papers/2022/English-PC-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-psychology",
+      "original": "/past-papers/2023/psychology-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-public-administration",
+      "original": "/past-papers/2023/public-administration-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-punjabi",
+      "original": "/past-papers/2023/punjabi-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-pure-mathematics",
+      "original": "/past-papers/2023/pure-mathematics-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-sociology",
+      "original": "/past-papers/2023/sociology-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-town-planning-urban-management",
+      "original": "/past-papers/2023/town-planning-urban-management-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2023,
+      "part": "",
+      "archiveId": "css-2023-urdu-literature",
+      "original": "/past-papers/2023/urdu-literature-2023.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-accounting-auditing",
+      "original": "/past-papers/2022/accountancy-and-auditing-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-accounting-auditing",
+      "original": "/past-papers/2022/accountancy-and-auditing-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-applied-mathematics",
+      "original": "/past-papers/2022/applied-mathematics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-balochi",
+      "original": "/past-papers/2022/balochi-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-botany",
+      "original": "/past-papers/2022/botany-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-british-history",
+      "original": "/past-papers/2022/british-history-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-business-administration",
+      "original": "/past-papers/2022/business-administration-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-chemistry",
+      "original": "/past-papers/2022/chemistry-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-chemistry",
+      "original": "/past-papers/2022/chemistry-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-computer-science",
+      "original": "/past-papers/2022/computer-science-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-computer-science",
+      "original": "/past-papers/2022/computer-science-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-criminology",
+      "original": "/past-papers/2022/criminology-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-economics",
+      "original": "/past-papers/2022/economics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-economics",
+      "original": "/past-papers/2022/economics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-english-literature",
+      "original": "/past-papers/2022/english-literature-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-environmental-sciences",
+      "original": "/past-papers/2022/environmental-sciences-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-european-history",
+      "original": "/past-papers/2022/european-history-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-gender-studies",
+      "original": "/past-papers/2022/gender-studies-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-geography",
+      "original": "/past-papers/2022/geography-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-geology",
+      "original": "/past-papers/2022/geology-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-governance-public-policies",
+      "original": "/past-papers/2022/governance-and-public-policies-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-history-of-pakistan-india",
+      "original": "/past-papers/2022/history-of-pakistan-and-india-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-history-of-usa",
+      "original": "/past-papers/2022/history-of-usa-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-international-relations",
+      "original": "/past-papers/2022/international-relations-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-international-relations",
+      "original": "/past-papers/2022/international-relations-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-islamic-history-culture",
+      "original": "/past-papers/2022/islamic-history-and-culture-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-islamic-studies",
+      "original": "/past-papers/2022/islamic-studies-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-journalism-mass-communication",
+      "original": "/past-papers/2022/journalism-and-mass-communication-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-law",
+      "original": "/past-papers/2022/law-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-mercantile-law",
+      "original": "/past-papers/2022/mercantile-law-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-muslim-law-jurisprudence",
+      "original": "/past-papers/2022/muslim-law-and-jurisprudence-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-pakistan-affairs",
+      "original": "/past-papers/2022/pakistan-affairs-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-pashto",
+      "original": "/past-papers/2022/pashto-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-persian",
+      "original": "/past-papers/2022/persian-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-physics",
+      "original": "/past-papers/2022/physics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-physics",
+      "original": "/past-papers/2022/physics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2022,
+      "part": "Paper I",
+      "archiveId": "css-2022-political-science",
+      "original": "/past-papers/2022/political-science-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2022,
+      "part": "Paper II",
+      "archiveId": "css-2022-political-science",
+      "original": "/past-papers/2022/political-science-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-psychology",
+      "original": "/past-papers/2022/psychology-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-public-administration",
+      "original": "/past-papers/2022/public-administration-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-punjabi",
+      "original": "/past-papers/2022/punjabi-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-pure-mathematics",
+      "original": "/past-papers/2022/pure-mathematics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-sindhi",
+      "original": "/past-papers/2022/sindhi-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-sociology",
+      "original": "/past-papers/2022/sociology-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-statistics",
+      "original": "/past-papers/2022/statistics-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-town-planning-urban-management",
+      "original": "/past-papers/2022/town-planning-and-urban-management-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-urdu-literature",
+      "original": "/past-papers/2022/urdu-literature-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2022,
+      "part": "",
+      "archiveId": "css-2022-zoology",
+      "original": "/past-papers/2022/zoology-2022.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-accounting-auditing",
+      "original": "/past-papers/2021/accountancy-and-auditing-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-accounting-auditing",
+      "original": "/past-papers/2021/accountancy-and-auditing-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Agriculture & Forestry",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-agriculture-forestry",
+      "original": "/past-papers/2021/agriculture-and-forestry-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Anthropology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-anthropology",
+      "original": "/past-papers/2021/anthropology-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-applied-mathematics",
+      "original": "/past-papers/2021/applied-mathematics-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-arabic",
+      "original": "/past-papers/2021/arabic-2021-restored.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-balochi",
+      "original": "/past-papers/2021/balochi-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-botany",
+      "original": "/past-papers/2021/botany-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-british-history",
+      "original": "/past-papers/2021/british-history-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-business-administration",
+      "original": "/past-papers/2021/business-administration-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-chemistry",
+      "original": "/past-papers/2021/chemistry-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-chemistry",
+      "original": "/past-papers/2021/chemistry-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-comparative-study-of-major-religions",
+      "original": "/past-papers/2021/comparative-study-of-major-religions-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-computer-science",
+      "original": "/past-papers/2021/computer-science-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-computer-science",
+      "original": "/past-papers/2021/computer-science-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-constitutional-law",
+      "original": "/past-papers/2021/constitutional-law-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-criminology",
+      "original": "/past-papers/2021/criminology-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Current Affairs",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-current-affairs",
+      "original": "/past-papers/2021/current-affairs-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-economics",
+      "original": "/past-papers/2021/economics-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-economics",
+      "original": "/past-papers/2021/economics-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-english-literature",
+      "original": "/past-papers/2021/english-literature-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-environmental-sciences",
+      "original": "/past-papers/2021/environmental-sciences-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-european-history",
+      "original": "/past-papers/2021/european-history-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-gender-studies",
+      "original": "/past-papers/2021/gender-studies-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-general-science-ability",
+      "original": "/past-papers/2021/general-science-and-ability-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-geography",
+      "original": "/past-papers/2021/geography-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-geology",
+      "original": "/past-papers/2021/geology-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-governance-public-policies",
+      "original": "/past-papers/2021/governance-and-public-policies-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-history-of-pakistan-india",
+      "original": "/past-papers/2021/history-of-pakistan-and-india-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-history-of-usa",
+      "original": "/past-papers/2021/history-of-usa-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Law",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-international-law",
+      "original": "/past-papers/2021/international-law-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-international-relations",
+      "original": "/past-papers/2021/international-relations-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-international-relations",
+      "original": "/past-papers/2021/international-relations-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-islamic-history-culture",
+      "original": "/past-papers/2021/islamic-history-and-culture-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-islamic-studies",
+      "original": "/past-papers/2021/islamic-studies-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-journalism-mass-communication",
+      "original": "/past-papers/2021/journalism-and-mass-communication-2021.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-law",
+      "original": "/past-papers/2021/law-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-mercantile-law",
+      "original": "/past-papers/2021/mercantile-law-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-muslim-law-jurisprudence",
+      "original": "/past-papers/2021/muslim-law-and-jurisprudence-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-pakistan-affairs",
+      "original": "/past-papers/2021/pakistan-affairs-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-pashto",
+      "original": "/past-papers/2021/pashto-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-persian",
+      "original": "/past-papers/2021/persian-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Philosophy",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-philosophy",
+      "original": "/past-papers/2021/philosophy-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-physics",
+      "original": "/past-papers/2021/physics-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-physics",
+      "original": "/past-papers/2021/physics-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2021,
+      "part": "Paper I",
+      "archiveId": "css-2021-political-science",
+      "original": "/past-papers/2021/political-science-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2021,
+      "part": "Paper II",
+      "archiveId": "css-2021-political-science",
+      "original": "/past-papers/2021/political-science-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-precis-composition",
+      "original": "/past-papers/2021/english-precis-and-composition-2021(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-psychology",
+      "original": "/past-papers/2021/psychology-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-public-administration",
+      "original": "/past-papers/2021/public-administration-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-punjabi",
+      "original": "/past-papers/2021/punjabi-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-pure-mathematics",
+      "original": "/past-papers/2021/pure-mathematics-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-sindhi",
+      "original": "/past-papers/2021/sindhi-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-sociology",
+      "original": "/past-papers/2021/sociology-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-statistics",
+      "original": "/past-papers/2021/statistics-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-town-planning-urban-management",
+      "original": "/past-papers/2021/town-planning-and-urban-management-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-urdu-literature",
+      "original": "/past-papers/2021/urdu-literature-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2021,
+      "part": "",
+      "archiveId": "css-2021-zoology",
+      "original": "/past-papers/2021/zoology-2021(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-accounting-auditing",
+      "original": "/past-papers/2019/accountancy-and-auditing-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-accounting-auditing",
+      "original": "/past-papers/2019/accountancy-and-auditing-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Agriculture & Forestry",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-agriculture-forestry",
+      "original": "/past-papers/2019/agriculture-and-forestry-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Anthropology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-anthropology",
+      "original": "/past-papers/2019/anthropology-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-applied-mathematics",
+      "original": "/past-papers/2019/applied-mathematics-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-arabic",
+      "original": "/past-papers/2019/arabic-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-balochi",
+      "original": "/past-papers/2019/balochi-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-botany",
+      "original": "/past-papers/2019/botany-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-british-history",
+      "original": "/past-papers/2019/british-history-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-business-administration",
+      "original": "/past-papers/2019/business-administration-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-chemistry",
+      "original": "/past-papers/2019/chemistry-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-chemistry",
+      "original": "/past-papers/2019/chemistry-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-comparative-study-of-major-religions",
+      "original": "/past-papers/2019/comparative-study-of-major-religions-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-computer-science",
+      "original": "/past-papers/2019/computer-science-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-computer-science",
+      "original": "/past-papers/2019/computer-science-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-constitutional-law",
+      "original": "/past-papers/2019/constitutional-law-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-criminology",
+      "original": "/past-papers/2019/criminology-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Current Affairs",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-current-affairs",
+      "original": "/past-papers/2019/current-affairs-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-economics",
+      "original": "/past-papers/2019/economics-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-economics",
+      "original": "/past-papers/2019/economics-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-english-literature",
+      "original": "/past-papers/2019/english-literature-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-environmental-sciences",
+      "original": "/past-papers/2019/environmental-sciences-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-european-history",
+      "original": "/past-papers/2019/european-history-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-gender-studies",
+      "original": "/past-papers/2019/gender-studies-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-general-science-ability",
+      "original": "/past-papers/2019/general-science-and-ability-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-geography",
+      "original": "/past-papers/2019/geography-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-geology",
+      "original": "/past-papers/2019/geology-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-governance-public-policies",
+      "original": "/past-papers/2019/governance-and-public-policies-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-history-of-pakistan-india",
+      "original": "/past-papers/2019/history-of-pakistan-and-india-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-history-of-usa",
+      "original": "/past-papers/2019/history-of-usa-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Law",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-international-law",
+      "original": "/past-papers/2019/international-law-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-international-relations",
+      "original": "/past-papers/2019/international-relations-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-international-relations",
+      "original": "/past-papers/2019/international-relations-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-islamic-history-culture",
+      "original": "/past-papers/2019/islamic-history-and-culture-2019-restored.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-islamic-studies",
+      "original": "/past-papers/2019/islamic-studies-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-journalism-mass-communication",
+      "original": "/past-papers/2019/journalism-and-mass-communication-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-law",
+      "original": "/past-papers/2019/law-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-mercantile-law",
+      "original": "/past-papers/2019/mercantile-law-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-muslim-law-jurisprudence",
+      "original": "/past-papers/2019/muslim-law-and-jurisprudence-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-pakistan-affairs",
+      "original": "/past-papers/2019/pakistan-affairs-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-pashto",
+      "original": "/past-papers/2019/pashto-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-persian",
+      "original": "/past-papers/2019/persian-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Philosophy",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-philosophy",
+      "original": "/past-papers/2019/philosophy-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-physics",
+      "original": "/past-papers/2019/physics-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-physics",
+      "original": "/past-papers/2019/physics-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2019,
+      "part": "Paper I",
+      "archiveId": "css-2019-political-science",
+      "original": "/past-papers/2019/political-science-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2019,
+      "part": "Paper II",
+      "archiveId": "css-2019-political-science",
+      "original": "/past-papers/2019/political-science-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-precis-composition",
+      "original": "/past-papers/2019/english-precis-and-composition-2019(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-psychology",
+      "original": "/past-papers/2019/psychology-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-public-administration",
+      "original": "/past-papers/2019/public-administration-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-punjabi",
+      "original": "/past-papers/2019/punjabi-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-pure-mathematics",
+      "original": "/past-papers/2019/pure-mathematics-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-sindhi",
+      "original": "/past-papers/2019/sindhi-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-sociology",
+      "original": "/past-papers/2019/sociology-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-statistics",
+      "original": "/past-papers/2019/statistics-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-town-planning-urban-management",
+      "original": "/past-papers/2019/town-planning-and-urban-management-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-urdu-literature",
+      "original": "/past-papers/2019/urdu-literature-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2019,
+      "part": "",
+      "archiveId": "css-2019-zoology",
+      "original": "/past-papers/2019/zoology-2019.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-accounting-auditing",
+      "original": "/past-papers/2018/accountancy-and-auditing-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-accounting-auditing",
+      "original": "/past-papers/2018/accountancy-and-auditing-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Agriculture & Forestry",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-agriculture-forestry",
+      "original": "/past-papers/2018/agriculture-and-forestry-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Anthropology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-anthropology",
+      "original": "/past-papers/2018/anthropology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-applied-mathematics",
+      "original": "/past-papers/2018/applied-mathematics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-arabic",
+      "original": "/past-papers/2018/arabic-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-balochi",
+      "original": "/past-papers/2018/balochi-2018-restored.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-botany",
+      "original": "/past-papers/2018/botany-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-british-history",
+      "original": "/past-papers/2018/british-history-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-business-administration",
+      "original": "/past-papers/2018/business-administration-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-chemistry",
+      "original": "/past-papers/2018/chemistry-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-chemistry",
+      "original": "/past-papers/2018/chemistry-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-comparative-study-of-major-religions",
+      "original": "/past-papers/2018/comparative-study-of-major-religions-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-computer-science",
+      "original": "/past-papers/2018/computer-science-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-computer-science",
+      "original": "/past-papers/2018/computer-science-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-constitutional-law",
+      "original": "/past-papers/2018/constitutional-law-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-criminology",
+      "original": "/past-papers/2018/criminology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-economics",
+      "original": "/past-papers/2018/economics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-economics",
+      "original": "/past-papers/2018/economics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-english-literature",
+      "original": "/past-papers/2018/english-literature-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-environmental-sciences",
+      "original": "/past-papers/2018/environmental-sciences-2018(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-european-history",
+      "original": "/past-papers/2018/european-history-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-gender-studies",
+      "original": "/past-papers/2018/gender-studies-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-general-science-ability",
+      "original": "/past-papers/2018/general-science-and-ability-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-geography",
+      "original": "/past-papers/2018/geography-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-geology",
+      "original": "/past-papers/2018/geology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-governance-public-policies",
+      "original": "/past-papers/2018/governance-and-public-policies-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-history-of-pakistan-india",
+      "original": "/past-papers/2018/history-of-pakistan-and-india-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-history-of-usa",
+      "original": "/past-papers/2018/history-of-usa-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Law",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-international-law",
+      "original": "/past-papers/2018/international-law-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-international-relations",
+      "original": "/past-papers/2018/international-relations-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-international-relations",
+      "original": "/past-papers/2018/international-relations-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-islamic-history-culture",
+      "original": "/past-papers/2018/islamic-history-and-culture-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-islamic-studies",
+      "original": "/past-papers/2018/islamic-studies-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-journalism-mass-communication",
+      "original": "/past-papers/2018/journalism-and-mass-communication-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-law",
+      "original": "/past-papers/2018/law-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-mercantile-law",
+      "original": "/past-papers/2018/mercantile-law-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-muslim-law-jurisprudence",
+      "original": "/past-papers/2018/muslim-law-and-jurisprudence-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-pakistan-affairs",
+      "original": "/past-papers/2018/pakistan-affairs-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-pashto",
+      "original": "/past-papers/2018/pashto-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-persian",
+      "original": "/past-papers/2018/persian-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-physics",
+      "original": "/past-papers/2018/physics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-physics",
+      "original": "/past-papers/2018/physics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2018,
+      "part": "Paper I",
+      "archiveId": "css-2018-political-science",
+      "original": "/past-papers/2018/political-science-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2018,
+      "part": "Paper II",
+      "archiveId": "css-2018-political-science",
+      "original": "/past-papers/2018/political-science-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-precis-composition",
+      "original": "/past-papers/2018/english-precis-and-composition-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-psychology",
+      "original": "/past-papers/2018/psychology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-public-administration",
+      "original": "/past-papers/2018/public-administration-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-pure-mathematics",
+      "original": "/past-papers/2018/pure-mathematics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-sindhi",
+      "original": "/past-papers/2018/sindhi-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-sociology",
+      "original": "/past-papers/2018/sociology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-statistics",
+      "original": "/past-papers/2018/statistics-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-town-planning-urban-management",
+      "original": "/past-papers/2018/town-planning-and-urban-management-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-urdu-literature",
+      "original": "/past-papers/2018/urdu-literature-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2018,
+      "part": "",
+      "archiveId": "css-2018-zoology",
+      "original": "/past-papers/2018/zoology-2018.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-accounting-auditing",
+      "original": "/past-papers/2017/accountancy-and-auditing-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-accounting-auditing",
+      "original": "/past-papers/2017/accountancy-and-auditing-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Agriculture & Forestry",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-agriculture-forestry",
+      "original": "/past-papers/2017/agriculture-and-forestry-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Anthropology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-anthropology",
+      "original": "/past-papers/2017/anthropology-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-applied-mathematics",
+      "original": "/past-papers/2017/applied-mathematics-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-arabic",
+      "original": "/past-papers/2017/arabic-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-balochi",
+      "original": "/past-papers/2017/balochi-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-botany",
+      "original": "/past-papers/2017/botany-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-british-history",
+      "original": "/past-papers/2017/british-history-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-business-administration",
+      "original": "/past-papers/2017/business-administration-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-chemistry",
+      "original": "/past-papers/2017/chemistry-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-chemistry",
+      "original": "/past-papers/2017/chemistry-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-comparative-study-of-major-religions",
+      "original": "/past-papers/2017/comparative-study-of-major-religions-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-computer-science",
+      "original": "/past-papers/2017/computer-science-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-computer-science",
+      "original": "/past-papers/2017/computer-science-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-constitutional-law",
+      "original": "/past-papers/2017/constitutional-law-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-criminology",
+      "original": "/past-papers/2017/criminology-2017(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-economics",
+      "original": "/past-papers/2017/economics-2017(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-economics",
+      "original": "/past-papers/2017/economics-2017(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-english-literature",
+      "original": "/past-papers/2017/english-literature-2017(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-environmental-sciences",
+      "original": "/past-papers/2017/environmental-sciences-2017(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-european-history",
+      "original": "/past-papers/2017/european-history-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-gender-studies",
+      "original": "/past-papers/2017/gender-studies-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-general-science-ability",
+      "original": "/past-papers/2017/general-science-and-ability-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-geography",
+      "original": "/past-papers/2017/geography-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-geology",
+      "original": "/past-papers/2017/geology-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-governance-public-policies",
+      "original": "/past-papers/2017/governance-and-public-policies-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-history-of-pakistan-india",
+      "original": "/past-papers/2017/history-of-pakistan-and-india-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-history-of-usa",
+      "original": "/past-papers/2017/history-of-usa-2017-restored.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Law",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-international-law",
+      "original": "/past-papers/2017/international-law-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-international-relations",
+      "original": "/past-papers/2017/international-relations-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-international-relations",
+      "original": "/past-papers/2017/international-relations-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-islamic-history-culture",
+      "original": "/past-papers/2017/islamic-history-and-culture-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-islamic-studies",
+      "original": "/past-papers/2017/islamic-studies-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-journalism-mass-communication",
+      "original": "/past-papers/2017/journalism-and-mass-communication-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-law",
+      "original": "/past-papers/2017/law-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-mercantile-law",
+      "original": "/past-papers/2017/mercantile-law-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-muslim-law-jurisprudence",
+      "original": "/past-papers/2017/muslim-law-and-jurisprudence-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-pakistan-affairs",
+      "original": "/past-papers/2017/pakistan-affairs-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-pashto",
+      "original": "/past-papers/2017/pashto-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-persian",
+      "original": "/past-papers/2017/persian-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Philosophy",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-philosophy",
+      "original": "/past-papers/2017/philosophy-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-physics",
+      "original": "/past-papers/2017/physics-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-physics",
+      "original": "/past-papers/2017/physics-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2017,
+      "part": "Paper I",
+      "archiveId": "css-2017-political-science",
+      "original": "/past-papers/2017/political-science-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2017,
+      "part": "Paper II",
+      "archiveId": "css-2017-political-science",
+      "original": "/past-papers/2017/political-science-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-precis-composition",
+      "original": "/past-papers/2017/english-precis-and-composition-2017(2).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-psychology",
+      "original": "/past-papers/2017/psychology-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-public-administration",
+      "original": "/past-papers/2017/public-administration-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-punjabi",
+      "original": "/past-papers/2017/punjabi-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-pure-mathematics",
+      "original": "/past-papers/2017/pure-mathematics-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-sindhi",
+      "original": "/past-papers/2017/sindhi-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-sociology",
+      "original": "/past-papers/2017/sociology-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-statistics",
+      "original": "/past-papers/2017/statistics-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-town-planning-urban-management",
+      "original": "/past-papers/2017/town-planning-and-urban-management-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-urdu-literature",
+      "original": "/past-papers/2017/urdu-literature-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2017,
+      "part": "",
+      "archiveId": "css-2017-zoology",
+      "original": "/past-papers/2017/zoology-2017.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-accounting-auditing",
+      "original": "/past-papers/2016/accountancy-and-auditing-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Accounting & Auditing",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-accounting-auditing",
+      "original": "/past-papers/2016/accountancy-and-auditing-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Agriculture & Forestry",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-agriculture-forestry",
+      "original": "/past-papers/2016/agriculture-and-forestry-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Anthropology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-anthropology",
+      "original": "/past-papers/2016/anthropology-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Applied Mathematics",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-applied-mathematics",
+      "original": "/past-papers/2016/applied-mathematics-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Arabic",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-arabic",
+      "original": "/past-papers/2016/arabic-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Balochi",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-balochi",
+      "original": "/past-papers/2016/balochi-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Botany",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-botany",
+      "original": "/past-papers/2016/botany-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "British History",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-british-history",
+      "original": "/past-papers/2016/british-history-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Business Administration",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-business-administration",
+      "original": "/past-papers/2016/business-administration-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-chemistry",
+      "original": "/past-papers/2016/chemistry-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Chemistry",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-chemistry",
+      "original": "/past-papers/2016/chemistry-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-comparative-study-of-major-religions",
+      "original": "/past-papers/2016/comparative-study-of-major-religions-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-computer-science",
+      "original": "/past-papers/2016/computer-science-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Computer Science",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-computer-science",
+      "original": "/past-papers/2016/computer-science-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Constitutional Law",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-constitutional-law",
+      "original": "/past-papers/2016/constitutional-law-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Criminology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-criminology",
+      "original": "/past-papers/2016/criminology-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-economics",
+      "original": "/past-papers/2016/economics-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Economics",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-economics",
+      "original": "/past-papers/2016/economics-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "English Literature",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-english-literature",
+      "original": "/past-papers/2016/english-literature-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Environmental Sciences",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-environmental-sciences",
+      "original": "/past-papers/2016/environmental-sciences-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "European History",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-european-history",
+      "original": "/past-papers/2016/european-history-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Gender Studies",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-gender-studies",
+      "original": "/past-papers/2016/gender-studies-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "General Science & Ability",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-general-science-ability",
+      "original": "/past-papers/2016/general-science-and-ability-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geography",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-geography",
+      "original": "/past-papers/2016/geography-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Geology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-geology",
+      "original": "/past-papers/2016/geology-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Governance & Public Policies",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-governance-public-policies",
+      "original": "/past-papers/2016/governance-and-public-policies-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of Pakistan & India",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-history-of-pakistan-india",
+      "original": "/past-papers/2016/history-of-pakistan-and-india-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "History of USA",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-history-of-usa",
+      "original": "/past-papers/2016/history-of-usa-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Law",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-international-law",
+      "original": "/past-papers/2016/international-law-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-international-relations",
+      "original": "/past-papers/2016/international-relations-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "International Relations",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-international-relations",
+      "original": "/past-papers/2016/international-relations-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic History & Culture",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-islamic-history-culture",
+      "original": "/past-papers/2016/islamic-history-and-culture-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Islamic Studies",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-islamic-studies",
+      "original": "/past-papers/2016/islamic-studies-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Journalism & Mass Communication",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-journalism-mass-communication",
+      "original": "/past-papers/2016/journalism-and-mass-communication-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Law",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-law",
+      "original": "/past-papers/2016/law-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Mercantile Law",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-mercantile-law",
+      "original": "/past-papers/2016/mercantile-law-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Muslim Law & Jurisprudence",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-muslim-law-jurisprudence",
+      "original": "/past-papers/2016/muslim-law-and-jurisprudence-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-pakistan-affairs",
+      "original": "/past-papers/2016/pakistan-affairs-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pashto",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-pashto",
+      "original": "/past-papers/2016/pashto-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Persian",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-persian",
+      "original": "/past-papers/2016/persian-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Philosophy",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-philosophy",
+      "original": "/past-papers/2016/philosophy-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-physics",
+      "original": "/past-papers/2016/physics-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Physics",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-physics",
+      "original": "/past-papers/2016/physics-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2016,
+      "part": "Paper I",
+      "archiveId": "css-2016-political-science",
+      "original": "/past-papers/2016/political-science-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Political Science",
+      "year": 2016,
+      "part": "Paper II",
+      "archiveId": "css-2016-political-science",
+      "original": "/past-papers/2016/political-science-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Precis & Composition",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-precis-composition",
+      "original": "/past-papers/2016/english-precis-and-composition-2016(1).pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Psychology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-psychology",
+      "original": "/past-papers/2016/psychology-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Public Administration",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-public-administration",
+      "original": "/past-papers/2016/public-administration-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Punjabi",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-punjabi",
+      "original": "/past-papers/2016/punjabi-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Pure Mathematics",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-pure-mathematics",
+      "original": "/past-papers/2016/pure-mathematics-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sindhi",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-sindhi",
+      "original": "/past-papers/2016/sindhi-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Sociology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-sociology",
+      "original": "/past-papers/2016/sociology-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Statistics",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-statistics",
+      "original": "/past-papers/2016/statistics-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Town Planning & Urban Management",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-town-planning-urban-management",
+      "original": "/past-papers/2016/town-planning-and-urban-management-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Urdu Literature",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-urdu-literature",
+      "original": "/past-papers/2016/urdu-literature-2016.pdf",
+      "status": "not listed"
+    },
+    {
+      "subject": "Zoology",
+      "year": 2016,
+      "part": "",
+      "archiveId": "css-2016-zoology",
+      "original": "/past-papers/2016/zoology-2016.pdf",
+      "status": "not listed"
+    }
+  ],
+  "partialPapers": [
+    {
+      "subject": "History of Pakistan and India",
+      "subjectId": "history-of-pakistan-and-india",
+      "paper": "2026",
+      "year": 2026,
+      "available": 4,
+      "printed": 20,
+      "missing": 16
+    },
+    {
+      "subject": "International Relations",
+      "subjectId": "international-relations",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 6,
+      "printed": 20,
+      "missing": 14
+    },
+    {
+      "subject": "Accountancy and Auditing",
+      "subjectId": "accountancy-and-auditing",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 7,
+      "printed": 20,
+      "missing": 13
+    },
+    {
+      "subject": "International Law",
+      "subjectId": "international-law",
+      "paper": "2026",
+      "year": 2026,
+      "available": 7,
+      "printed": 20,
+      "missing": 13
+    },
+    {
+      "subject": "Pashto",
+      "subjectId": "pashto",
+      "paper": "2026",
+      "year": 2026,
+      "available": 7,
+      "printed": 20,
+      "missing": 13
+    },
+    {
+      "subject": "Sindhi",
+      "subjectId": "sindhi",
+      "paper": "2026",
+      "year": 2026,
+      "available": 7,
+      "printed": 20,
+      "missing": 13
+    },
+    {
+      "subject": "Agriculture and Forestry",
+      "subjectId": "agriculture-and-forestry",
+      "paper": "2026",
+      "year": 2026,
+      "available": 8,
+      "printed": 20,
+      "missing": 12
+    },
+    {
+      "subject": "Balochi",
+      "subjectId": "balochi",
+      "paper": "2026",
+      "year": 2026,
+      "available": 8,
+      "printed": 20,
+      "missing": 12
+    },
+    {
+      "subject": "Economics",
+      "subjectId": "economics",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 10,
+      "printed": 20,
+      "missing": 10
+    },
+    {
+      "subject": "Geology",
+      "subjectId": "geology",
+      "paper": "2026",
+      "year": 2026,
+      "available": 10,
+      "printed": 20,
+      "missing": 10
+    },
+    {
+      "subject": "Zoology",
+      "subjectId": "zoology",
+      "paper": "2026",
+      "year": 2026,
+      "available": 10,
+      "printed": 20,
+      "missing": 10
+    },
+    {
+      "subject": "Islamic Studies",
+      "subjectId": "islamic-studies",
+      "paper": "2026",
+      "year": 2026,
+      "available": 11,
+      "printed": 20,
+      "missing": 9
+    },
+    {
+      "subject": "Pakistan Affairs",
+      "subjectId": "pakistan-affairs",
+      "paper": "2026",
+      "year": 2026,
+      "available": 13,
+      "printed": 20,
+      "missing": 7
+    },
+    {
+      "subject": "Physics",
+      "subjectId": "physics",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 13,
+      "printed": 20,
+      "missing": 7
+    },
+    {
+      "subject": "Statistics",
+      "subjectId": "statistics",
+      "paper": "2026",
+      "year": 2026,
+      "available": 13,
+      "printed": 20,
+      "missing": 7
+    },
+    {
+      "subject": "Accountancy and Auditing",
+      "subjectId": "accountancy-and-auditing",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "Computer Science",
+      "subjectId": "computer-science",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "European History",
+      "subjectId": "european-history",
+      "paper": "2026",
+      "year": 2026,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "International Relations",
+      "subjectId": "international-relations",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "Islamic History and Culture",
+      "subjectId": "islamic-history-and-culture",
+      "paper": "2026",
+      "year": 2026,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "Botany",
+      "subjectId": "botany",
+      "paper": "2026",
+      "year": 2026,
+      "available": 16,
+      "printed": 20,
+      "missing": 4
+    },
+    {
+      "subject": "Chemistry",
+      "subjectId": "chemistry",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 16,
+      "printed": 20,
+      "missing": 4
+    },
+    {
+      "subject": "Computer Science",
+      "subjectId": "computer-science",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 16,
+      "printed": 20,
+      "missing": 4
+    },
+    {
+      "subject": "English (Precis and Composition)",
+      "subjectId": "english-precis-and-composition",
+      "paper": "2026",
+      "year": 2026,
+      "available": 16,
+      "printed": 20,
+      "missing": 4
+    },
+    {
+      "subject": "Economics",
+      "subjectId": "economics",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 17,
+      "printed": 20,
+      "missing": 3
+    },
+    {
+      "subject": "English Literature",
+      "subjectId": "english-literature",
+      "paper": "2026",
+      "year": 2026,
+      "available": 17,
+      "printed": 20,
+      "missing": 3
+    },
+    {
+      "subject": "Political Science",
+      "subjectId": "political-science",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 17,
+      "printed": 20,
+      "missing": 3
+    },
+    {
+      "subject": "Business Administration",
+      "subjectId": "business-administration",
+      "paper": "2026",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "Comparative Study of Major Religions",
+      "subjectId": "comparative-study-of-major-religions",
+      "paper": "2026",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "Environmental Sciences",
+      "subjectId": "environmental-sciences",
+      "paper": "2026",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "Journalism and Mass Communication",
+      "subjectId": "journalism-and-mass-communication",
+      "paper": "2026",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "Political Science",
+      "subjectId": "political-science",
+      "paper": "2026-paper-ii",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "Public Administration",
+      "subjectId": "public-administration",
+      "paper": "2026",
+      "year": 2026,
+      "available": 18,
+      "printed": 20,
+      "missing": 2
+    },
+    {
+      "subject": "British History",
+      "subjectId": "british-history",
+      "paper": "2026",
+      "year": 2026,
+      "available": 19,
+      "printed": 20,
+      "missing": 1
+    },
+    {
+      "subject": "Physics",
+      "subjectId": "physics",
+      "paper": "2026-paper-i",
+      "year": 2026,
+      "available": 19,
+      "printed": 20,
+      "missing": 1
+    },
+    {
+      "subject": "Current Affairs",
+      "subjectId": "current-affairs",
+      "paper": "2025",
+      "year": 2025,
+      "available": 19,
+      "printed": 20,
+      "missing": 1
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "2024",
+      "year": 2024,
+      "available": 19,
+      "printed": 20,
+      "missing": 1
+    },
+    {
+      "subject": "Statistics",
+      "subjectId": "statistics",
+      "paper": "2023-special-css",
+      "year": 2023,
+      "available": 12,
+      "printed": 20,
+      "missing": 8
+    },
+    {
+      "subject": "Psychology",
+      "subjectId": "psychology",
+      "paper": "2023-special-css",
+      "year": 2023,
+      "available": 15,
+      "printed": 20,
+      "missing": 5
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "2022",
+      "year": 2022,
+      "available": 13,
+      "printed": 20,
+      "missing": 7
+    },
+    {
+      "subject": "Current Affairs",
+      "subjectId": "current-affairs",
+      "paper": "2022",
+      "year": 2022,
+      "available": 14,
+      "printed": 20,
+      "missing": 6
+    },
+    {
+      "subject": "Current Affairs",
+      "subjectId": "current-affairs",
+      "paper": "2018",
+      "year": 2018,
+      "available": 10,
+      "printed": 20,
+      "missing": 10
+    },
+    {
+      "subject": "Current Affairs",
+      "subjectId": "current-affairs",
+      "paper": "2017",
+      "year": 2017,
+      "available": 14,
+      "printed": 20,
+      "missing": 6
+    },
+    {
+      "subject": "Current Affairs",
+      "subjectId": "current-affairs",
+      "paper": "2016",
+      "year": 2016,
+      "available": 5,
+      "printed": 20,
+      "missing": 15
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "2012-everyday-science",
+      "year": 2012,
+      "available": 8,
+      "printed": 50,
+      "missing": 42
+    },
+    {
+      "subject": "Geography",
+      "subjectId": "geography",
+      "paper": "2012-paper-ii",
+      "year": 2012,
+      "available": 4,
+      "printed": 20,
+      "missing": 16
+    },
+    {
+      "subject": "Geography",
+      "subjectId": "geography",
+      "paper": "2012-paper-i",
+      "year": 2012,
+      "available": 11,
+      "printed": 20,
+      "missing": 9
+    },
+    {
+      "subject": "International Relations",
+      "subjectId": "international-relations",
+      "paper": "1994",
+      "year": 1994,
+      "available": 7,
+      "printed": 10,
+      "missing": 3
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "1992-everyday-science",
+      "year": 1992,
+      "available": 5,
+      "printed": 7,
+      "missing": 2
+    },
+    {
+      "subject": "English (Precis and Composition)",
+      "subjectId": "english-precis-and-composition",
+      "paper": "1992-vocabulary",
+      "year": 1992,
+      "available": 7,
+      "printed": 8,
+      "missing": 1
+    },
+    {
+      "subject": "English (Precis and Composition)",
+      "subjectId": "english-precis-and-composition",
+      "paper": "1991-phrasal-verbs",
+      "year": 1991,
+      "available": 2,
+      "printed": 5,
+      "missing": 3
+    },
+    {
+      "subject": "English (Precis and Composition)",
+      "subjectId": "english-precis-and-composition",
+      "paper": "1989-vocabulary",
+      "year": 1989,
+      "available": 7,
+      "printed": 8,
+      "missing": 1
+    },
+    {
+      "subject": "Islamic History and Culture",
+      "subjectId": "islamic-history-and-culture",
+      "paper": "1988-paper-ii",
+      "year": 1988,
+      "available": 4,
+      "printed": 5,
+      "missing": 1
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "1985-everyday-science",
+      "year": 1985,
+      "available": 3,
+      "printed": 5,
+      "missing": 2
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "1983-everyday-science",
+      "year": 1983,
+      "available": 5,
+      "printed": 10,
+      "missing": 5
+    },
+    {
+      "subject": "General Science and Ability",
+      "subjectId": "general-science-and-ability",
+      "paper": "1981-everyday-science",
+      "year": 1981,
+      "available": 5,
+      "printed": 10,
+      "missing": 5
+    }
+  ]
+}
