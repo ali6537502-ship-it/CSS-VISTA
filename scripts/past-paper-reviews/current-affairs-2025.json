@@ -13,5 +13,104 @@
     "url": "https://www.finance.gov.pk/nfc/1st_biannualReport_July_December2013.pdf"
    }
   ]
+ },
+ {
+  "id": "5520f9c8bd130d3d83",
+  "answer": "Azerbaijan",
+  "explanation": "COP29 took place in Baku, Azerbaijan, in November 2024.",
+  "references": [
+   {
+    "label": "UNFCCC — COP sessions",
+    "url": "https://unfccc.int/process/bodies/supreme-bodies/conference-of-the-parties-cop"
+   }
+  ]
+ },
+ {
+  "id": "0466408a67c50168bc",
+  "answer": "2006",
+  "explanation": "Muhammad Yunus and Grameen Bank jointly received the Nobel Peace Prize in 2006.",
+  "references": [
+   {
+    "label": "Norwegian Nobel Institute",
+    "url": "https://www.nobelpeaceprize.org/laureates/2006"
+   }
+  ]
+ },
+ {
+  "id": "c8b9e4d3917301ab42",
+  "answer": "Article 9A",
+  "explanation": "The Twenty-sixth Amendment introduced Article 9A, which guarantees a clean, healthy and sustainable environment.",
+  "references": [
+   {
+    "label": "National Assembly — 26th Amendment",
+    "url": "https://na.gov.pk/uploads/documents/671f74b8da9e0_263.pdf"
+   }
+  ]
+ },
+ {
+  "id": "088fa642027cf1fdd5",
+  "answer": "July 31, 2024",
+  "explanation": "Ismail Haniyeh was killed in Tehran on 31 July 2024, as contemporaneously reported by Reuters.",
+  "references": [
+   {
+    "label": "Reuters, 31 July 2024",
+    "url": "https://www.reuters.com/world/middle-east/what-we-know-so-far-about-assassination-hamas-leader-2024-07-31/"
+   }
+  ]
+ },
+ {
+  "id": "156e3722cb662d3b2d",
+  "answer": "None of these",
+  "explanation": "World Athletics records his Olympic gold-winning throw as 92.97 metres on 8 August 2024. None of the three distances printed in the paper is correct.",
+  "references": [
+   {
+    "label": "World Athletics official results",
+    "url": "https://www.worldathletics.org/competitions/olympic-games/the-xxxi-olympic-games-7153115/country/pakistan"
+   }
+  ]
+ },
+ {
+  "id": "471ffde3fb99ebe170",
+  "answer": "Investment",
+  "explanation": "The Special Investment Facilitation Council is a single-window platform to facilitate domestic and foreign investment.",
+  "references": [
+   {
+    "label": "SIFC official mandate",
+    "url": "https://www.sifc.gov.pk/about"
+   }
+  ]
+ },
+ {
+  "id": "967269ea76a31def03",
+  "answer": "Rio de Janeiro",
+  "explanation": "The G20 leaders met in Rio de Janeiro, Brazil, on 18–19 November 2024.",
+  "references": [
+   {
+    "label": "G20 Brazil leaders' declaration",
+    "url": "https://www.gov.br/g20/pt-br/documentos/declaracao-de-lideres-do-g20-brasil"
+   }
+  ]
+ },
+ {
+  "id": "81aa68a319a4cce2e9",
+  "answer": "None of these",
+  "explanation": "AUKUS was announced on 15 September 2021. None of the dates listed in the paper matches that announcement.",
+  "references": [
+   {
+    "label": "UK government — AUKUS announcement",
+    "url": "https://www.gov.uk/government/news/uk-us-and-australia-launch-new-security-partnership"
+   }
+  ]
+ },
+ {
+  "id": "7726a79ea0b0658a75",
+  "answer": "December 03, 2024",
+  "explanation": "South Korea's president declared martial law on 3 December 2024; the decree was lifted hours later.",
+  "references": [
+   {
+    "label": "Reuters — martial law decree",
+    "url": "https://www.reuters.com/world/asia-pacific/full-text-south-koreas-martial-law-decree-2024-12-03/"
+   }
+  ]
  }
 ]
