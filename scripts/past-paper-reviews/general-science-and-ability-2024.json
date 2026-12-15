@@ -1,0 +1,178 @@
+[
+ {
+  "id": "1814f182d19baba904",
+  "answer": "Vitamin A and Vitamin D",
+  "explanation": "Fish liver oils such as cod liver oil are characteristic sources of both fat-soluble vitamins A and D.",
+  "references": [
+   {
+    "label": "NIH Office of Dietary Supplements",
+    "url": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+   }
+  ]
+ },
+ {
+  "id": "6c2daca0f1bd60de30",
+  "answer": "21st march and 23rd September",
+  "explanation": "The intended textbook answer is the March and September equinoxes, traditionally approximated as 21 March and 23 September. Actual equinox dates vary, and daylight is only approximately equal to nighttime because of atmospheric refraction and the Sun's apparent size.",
+  "references": [
+   {
+    "label": "Time and Date — equinox explanation",
+    "url": "https://www.timeanddate.com/astronomy/equinox-not-equal.html"
+   }
+  ]
+ },
+ {
+  "id": "5a76d9e80e1b5714b1",
+  "answer": "84",
+  "explanation": "The combination formula gives 9!/(3!6!) = (9 × 8 × 7)/(3 × 2 × 1) = 84.",
+  "references": [
+   {
+    "label": "OpenStax — counting principles",
+    "url": "https://openstax.org/books/precalculus-2e/pages/11-5-counting-principles"
+   }
+  ]
+ },
+ {
+  "id": "bf9651b75b47bce5d4",
+  "answer": "KAl(SO₄)₂·12 H₂O",
+  "explanation": "Potash alum is potassium aluminium sulfate dodecahydrate, containing 12 waters of crystallization per formula unit.",
+  "references": [
+   {
+    "label": "NIH PubChem — potassium alum",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Potassium-alum"
+   }
+  ]
+ },
+ {
+  "id": "6cee0fefea7a19709b",
+  "answer": "Nine times",
+  "explanation": "Tripling the radius gives A' = π(3r)² = 9πr². Thus the new area is nine times the original (a net increase of eight times the original).",
+  "references": [
+   {
+    "label": "OpenStax — area",
+    "url": "https://openstax.org/books/contemporary-mathematics/pages/10-6-area"
+   }
+  ]
+ },
+ {
+  "id": "0bd90fe99edf68694e",
+  "answer": "Long range chain of amino acids",
+  "explanation": "Proteins contain one or more polypeptide chains composed of amino acid residues linked by peptide bonds.",
+  "references": [
+   {
+    "label": "OpenStax — proteins",
+    "url": "https://openstax.org/books/biology-ap-courses/pages/3-4-proteins"
+   }
+  ]
+ },
+ {
+  "id": "576335189e58520339",
+  "answer": "Vitamin C",
+  "explanation": "Vitamin C is water-soluble and has limited body stores, unlike the fat-soluble vitamins A, D and E. The question refers to storage characteristics rather than a literal universal mass ranking.",
+  "references": [
+   {
+    "label": "MedlinePlus — vitamin C",
+    "url": "https://medlineplus.gov/ency/article/002404.htm"
+   }
+  ]
+ },
+ {
+  "id": "b1e5fa3713b26cbfe8",
+  "answer": "Lime stone",
+  "explanation": "Agricultural limestone neutralizes soil acidity, increasing soil pH.",
+  "references": [
+   {
+    "label": "University of Illinois Extension — soil pH",
+    "url": "https://extension.illinois.edu/crops/soil-ph"
+   }
+  ]
+ },
+ {
+  "id": "9485fe11f41eb6df69",
+  "answer": "Ethanol",
+  "explanation": "Ethanol (C₂H₆O) contains two carbon atoms per molecule, compared with one in chloroform (CHCl₃) and methanol (CH₄O), and none in water.",
+  "references": [
+   {
+    "label": "NIH PubChem — ethanol",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/702"
+   }
+  ]
+ },
+ {
+  "id": "adfe99e6861f41de82",
+  "answer": "Non-absorption of oxygen",
+  "explanation": "Most aquatic fish rely on water flowing across the gills to absorb dissolved oxygen. Out of water, ordinary gill function fails; air-breathing species are exceptions.",
+  "references": [
+   {
+    "label": "American Museum of Natural History — breathing in water",
+    "url": "https://www.amnh.org/learn-teach/resources-for-learning/hall-of-ocean-life/water-vertebrates-breathing"
+   }
+  ]
+ },
+ {
+  "id": "f899f981d51e858f93",
+  "answer": "Loses thinking, remembering, and reasoning",
+  "explanation": "Dementia involves a decline in thinking, memory and reasoning sufficiently severe to interfere with daily functioning.",
+  "references": [
+   {
+    "label": "NIH — dementia",
+    "url": "https://health.nih.gov/health-topics-a-z/dementia"
+   }
+  ]
+ },
+ {
+  "id": "247876cd3009d82beb",
+  "answer": "Seismograph",
+  "explanation": "A seismograph records ground motion caused by seismic waves. Magnitude is calculated from the recorded signals.",
+  "references": [
+   {
+    "label": "US Geological Survey — seismographs",
+    "url": "https://www.usgs.gov/programs/earthquake-hazards/seismographs-keeping-track-earthquakes"
+   }
+  ]
+ },
+ {
+  "id": "792b38ef3bd76b1b9d",
+  "answer": "When warm, moist air rises upward over the ocean",
+  "explanation": "Tropical cyclones draw energy from warm oceans and rising moist air. Other necessary conditions include low wind shear and an existing disturbance.",
+  "references": [
+   {
+    "label": "NOAA — tropical cyclone formation",
+    "url": "https://oceanservice.noaa.gov/facts/how-hurricanes-form.html"
+   }
+  ]
+ },
+ {
+  "id": "760f2b6120acd7bb27",
+  "answer": "It has long wavelength and short frequency",
+  "explanation": "Red has the longest visible wavelength and correspondingly lowest frequency (the printed phrase 'short frequency' is nonstandard). The longer wavelength also undergoes less Rayleigh scattering; traffic-signal color is standardized by convention.",
+  "references": [
+   {
+    "label": "NASA — visible light",
+    "url": "https://science.nasa.gov/ems/09_visiblelight/"
+   }
+  ]
+ },
+ {
+  "id": "87b27ba9cba60acd3f",
+  "answer": "Denoted by D₂O and contains deuterium",
+  "explanation": "Heavy water in its fully deuterated form is D₂O, with deuterium (hydrogen-2) replacing ordinary hydrogen.",
+  "references": [
+   {
+    "label": "IUPAC Gold Book — heavy water",
+    "url": "https://goldbook.iupac.org/terms/view/H02758"
+   }
+  ]
+ },
+ {
+  "id": "aba99b57fe95d636e6",
+  "answer": "None of the above",
+  "explanation": "NASA describes the ionosphere as spanning about 48–965 km and overlapping the mesosphere and thermosphere. Its height varies, but none of the three proposed ranges represents its full extent.",
+  "references": [
+   {
+    "label": "NASA — atmospheric layers",
+    "url": "https://www.nasa.gov/image-article/earths-atmospheric-layers-3/"
+   }
+  ]
+ }
+]
