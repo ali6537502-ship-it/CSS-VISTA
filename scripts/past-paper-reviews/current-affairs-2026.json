@@ -1,0 +1,32 @@
+[
+ {
+  "id": "18b01c8c962f8fa3a4",
+  "answer": "Australia and Turkey",
+  "explanation": "The intended option is Australia and Turkey. The 2025 agreement specified Türkiye as the COP31 host and presidency, with Australia leading negotiations. They were partners rather than two physical hosts. COP31 took place in 2026, despite the question's wording 'next year'.",
+  "references": [
+   {
+    "label": "Australian Foreign Minister — 23 November 2025 agreement",
+    "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/cop-be-hosted-turkiye-australia-leading-negotiations"
+   },
+   {
+    "label": "Türkiye climate authority",
+    "url": "https://iklim.gov.tr/en/turkiye-to-host-and-preside-over-cop31-news-4598"
+   }
+  ]
+ },
+ {
+  "id": "1d7692a7b5fa0764ce",
+  "answer": "Amnesty International",
+  "explanation": "Amnesty International's November 2025 report Extraction Extinction examined fossil-fuel infrastructure and its threats to human rights. The question echoes the 12 November Al Jazeera report on that publication, not an IPCC report.",
+  "references": [
+   {
+    "label": "Amnesty International — Extraction Extinction",
+    "url": "https://www.amnesty.org/en/documents/pol30/0438/2025/en/"
+   },
+   {
+    "label": "Al Jazeera — 12 November 2025",
+    "url": "https://www.aljazeera.com/news/2025/11/12/worlds-fossil-fuel-obsession-threatens-billions-of-lives-amnesty"
+   }
+  ]
+ }
+]
