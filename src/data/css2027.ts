@@ -27,10 +27,26 @@ export const css2027ScheduleSource = {
   title: 'FPSC Advance Public Notice - CSS Competitive Examination 2027',
   url: 'https://www.fpsc.gov.pk/uploads/content/1783075774884_Advance_Public_Notice_-_CSS_Competitive_Examination-2027.pdf',
   published: '2026-07-05',
-  lastVerified: '2026-08-20',
+  lastVerified: '2026-12-17',
 }
 
 export const notifications2027: FpscNotification2027[] = [
+  {
+    id: 'css-ce-2027-centre-change-cutoff',
+    title: 'CSS 2027: Examination centre change window closed',
+    date: '2026-12-16',
+    category: 'Written Examination',
+    summary: 'FPSC is no longer accepting requests to change examination centres or cities after 16 December 2026. Candidates should appear at their allotted centre.',
+    officialUrl: 'https://www.fpsc.gov.pk/uploads/content/1797417868660_Public_Notice_--_CSS-2027_Change_of_Center.pdf',
+  },
+  {
+    id: 'css-ce-2027-written-admission-certificates',
+    title: 'CSS 2027 written examination: Admission certificates',
+    date: '2026-11-08',
+    category: 'Admission Certificate',
+    summary: 'FPSC says it will upload written-examination admission certificates by 8 January 2027. Candidates must download their own certificates from FPSC; no separate postal notice will be sent. The written examination is tentatively scheduled to start on 27 January 2027.',
+    officialUrl: 'https://www.fpsc.gov.pk/uploads/content/1794127244067_CSS_2027_Advertisement.pdf',
+  },
   {
     id: 'mpt-ce-2027-rescheduled',
     title: 'Revised date - MPT for CSS Competitive Examination 2027',
@@ -74,8 +90,8 @@ export interface CssDate {
   status: DateStatus
 }
 
-// Future schedule dates below are officially published by FPSC but expressly tentative.
-// Items omitted from the advance notice remain unannounced.
+// Dates reflect the recorded FPSC notices. Tentative dates remain subject to change.
+// A blank date means this archive has not recorded one.
 export const css2027Dates: CssDate[] = [
   { id: 'd0', item: 'Advance public notice published', date: '2026-07-05', status: 'Official' },
   { id: 'd1', item: 'MPT public notice', date: '2026-08-02', status: 'Official' },
@@ -93,7 +109,8 @@ export const css2027Dates: CssDate[] = [
   { id: 'd11', item: 'MPT admission certificate availability', date: '', status: 'To Be Announced' },
   { id: 'd12', item: 'Written examination fee deadline', date: '', status: 'To Be Announced' },
   { id: 'd13', item: 'CSS 2027 eligibility cut-off details', date: '', status: 'To Be Announced' },
-  { id: 'd14', item: 'Written examination admission certificates', date: '', status: 'To Be Announced' },
+  { id: 'd14', item: 'Written examination admission certificates (FPSC upload by this date)', date: '2027-01-08', status: 'Official' },
+  { id: 'd14a', item: 'Examination centre change request cutoff (closed)', date: '2026-12-16', status: 'Official' },
   { id: 'd15', item: 'Written examination result', date: '', status: 'To Be Announced' },
   { id: 'd16', item: 'Medical examination schedule', date: '', status: 'To Be Announced' },
   { id: 'd17', item: 'Psychological assessment schedule', date: '', status: 'To Be Announced' },
